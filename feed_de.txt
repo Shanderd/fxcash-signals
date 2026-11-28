@@ -569,3 +569,27 @@ Nur <b>1 valides Setup</b>: Alle anderen Coins sind >3% von guten Retracement-Le
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
+===1795889325===crypto_expanded
+🔴 <b>Chainlink</b> -- Short
+📊 <code>9.11</code> | RSI <code>54.1</code>
+📍 Entry: <code>9.31</code> → Stop: <code>9.85</code> → TP: <code>7.02</code>
+⚖️ R:R = 1:4.2
+💡 <i>Kurs unter SMA20/SMA50 mit Retracement an die SMA20 bei 9.31 als Widerstand.</i>
+⚠️ Risiko: Bruch über 9.85 negiert das Abwärtsszenario Richtung 52w-Tief.
+
+🔴 <b>Bitcoin Cash</b> -- Short
+📊 <code>205.87</code> | RSI <code>54.3</code>
+📍 Entry: <code>210.41</code> → Stop: <code>218.00</code> → TP: <code>180.95</code>
+⚖️ R:R = 1:3.9
+💡 <i>Abpraller an der SMA20 (210.41) passt zum fortbestehenden Abwärtstrend unter der SMA50.</i>
+⚠️ Risiko: Kurs unter 205.87 beschleunigt, ohne die Limit-Order zu füllen.
+
+🔴 <b>Litecoin</b> -- Short
+📊 <code>43.57</code> | RSI <code>47.5</code>
+📍 Entry: <code>44.77</code> → Stop: <code>46.50</code> → TP: <code>37.73</code>
+⚖️ R:R = 1:4.1
+💡 <i>Erholung zur SMA20 (44.77) wäre der technisch saubere Einstieg Richtung 52w-Tief.</i>
+⚠️ Risiko: Nachhaltiger Anstieg über 46.50 deutet auf Umkehr über die SMA20 hin.
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
