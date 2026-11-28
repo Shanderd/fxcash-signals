@@ -564,3 +564,24 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 📍 Entry: <code>3740.00</code> → Stop: <code>3855.00</code> → TP: <code>3425.20</code>
 ⚖️ R:R = 1:2.7
 💡 <i>Downtrend below both SMAs with gold down <code>35.4%</code> from its record as retail bullion positions bleed out, though RSI near <code>30</code> warns of an oversold bounce risk.</i>
+===1795879515===crypto_expanded
+🔴 <b>LINK/USD</b> -- Short
+📊 <code>9.158</code> | RSI <code>55.0</code>
+📍 Entry: <code>9.32</code> (SMA20) → Stop: <code>9.80</code> → TP: <code>7.02</code> (52w low)
+⚖️ R:R = 1:4.8
+💡 <i>Price below SMA20/SMA50 with ETF outflows and liquidity contraction favoring further downside after a bounce to the SMA20.</i>
+
+🔴 <b>LTC/USD</b> -- Short
+📊 <code>44.158</code> | RSI <code>49.3</code>
+📍 Entry: <code>44.80</code> (SMA20) → Stop: <code>46.50</code> → TP: <code>37.73</code> (52w low)
+⚖️ R:R = 1:4.2
+💡 <i>Trading under both SMAs in a broad risk-off tape; rejection at SMA20 opens path toward the yearly low.</i>
+
+🔴 <b>TRX/USD</b> -- Short
+📊 <code>0.3001</code> | RSI <code>40.1</code>
+📍 Entry: <code>0.308</code> (SMA20) → Stop: <code>0.316</code> → TP: <code>0.270</code> (52w low)
+⚖️ R:R = 1:4.8
+💡 <i>Justin Sun-related WLFI controversy adds idiosyncratic pressure on top of a below-SMA structure.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
