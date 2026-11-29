@@ -593,3 +593,28 @@ Nur <b>1 valides Setup</b>: Alle anderen Coins sind >3% von guten Retracement-Le
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1795977803===crypto_expanded
+📊 <b>Krypto-Marktanalyse 30.11.2026</b>
+
+<i>Breiter Abwärtstrend: fast alle Coins unter SMA20/SMA50, BTC-ETFs mit Rekordabflüssen ($5,5 Mrd. im November). Nur LINK und BCH zeigen relative Stärke.</i>
+
+🟢 <b>Chainlink</b> -- Long
+📊 <code>9.27</code> | RSI <code>49.8</code>
+📍 Entry: <code>9.24</code> → Stop: <code>8.70</code> → TP: <code>10.71</code>
+⚖️ R:R = 1:2.7
+💡 <i>Als stärkster Coin über SMA20 mit Aufwärtsmomentum (+2.59%) -- Korrektur an SMA20 als Long-Einstieg Richtung SMA50. Downtrend-Gegenwind: SMA50 noch weit entfernt.</i>
+
+🟢 <b>Bitcoin Cash</b> -- Long
+📊 <code>212.49</code> | RSI <code>51.9</code>
+📍 Entry: <code>209.40</code> → Stop: <code>200.00</code> → TP: <code>248.89</code>
+⚖️ R:R = 1:4.2
+💡 <i>Stabil über SMA20 mit neutralem RSI -- Retracement an SMA20 als Einstieg vor SMA50-Ziel. Gesamtmarktabschwung kann SMA20-Support brechen.</i>
+
+🔴 <b>Tron</b> -- Short
+📊 <code>0.2994</code> | RSI <code>40.9</code>
+📍 Entry: <code>0.3071</code> → Stop: <code>0.3187</code> → TP: <code>0.2700</code>
+⚖️ R:R = 1:3.2
+💡 <i>Doppelter Widerstand aus SMA20/SMA50 über dem Kurs -- Retest der SMA20 von unten als Short zum 52w-Tief, Stop an SMA50. Krypto-Erholung könnte SMA50 auslösen.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
