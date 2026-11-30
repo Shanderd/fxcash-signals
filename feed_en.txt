@@ -627,3 +627,20 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796083094===stocks_expanded
+🟢 <b>Amazon</b> -- Long
+📊 <code>258.74</code> | RSI <code>45.1</code>
+📍 Entry: <code>255.28</code> → Stop: <code>250.00</code> → TP: <code>287.20</code>
+⚖️ R:R = 1:6.0
+💡 <i>Price holds above SMA20 and SMA50 after the November sell-off cooled, so a pullback to the SMA50 zone at 255.28 is a retracement entry toward the 52-week high 287.20.</i>
+⚠️ <i>A close below 250.00 breaks the SMA50 support cluster and invalidates the long bias.</i>
+
+🔴 <b>Broadcom</b> -- Short
+📊 <code>324.30</code> | RSI <code>51.3</code>
+📍 Entry: <code>325.27</code> → Stop: <code>339.19</code> → TP: <code>278.00</code>
+⚖️ R:R = 1:3.3
+💡 <i>Broadcom stays below both SMAs despite the +3.83% bounce, so a rebound into SMA20 325.27 is a sell-the-rally setup targeting the 52-week low 278.00.</i>
+⚠️ <i>A push through SMA50 339.19 restores the uptrend structure and stops the short.</i>
+
+<i>⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade →</i> <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
