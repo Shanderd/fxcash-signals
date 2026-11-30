@@ -642,3 +642,28 @@ Nur <b>1 valides Setup</b>: Alle anderen Coins sind >3% von guten Retracement-Le
 
 <i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
 <i>💡 Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1796068783===stocks_expanded
+⚠️ <b>Marktlage:</b> Alle US-Indizes unter SMA20/SMA50, Erholung nach schwächstem November seit 2008 -- nur selektive Long-Ideen.
+
+🟢 <b>Broadcom</b> -- Long
+📊 <code>326.80</code> | RSI <code>51.9</code>
+📍 Entry: <code>325.39</code> → Stop: <code>320.00</code> → TP: <code>339.24</code>
+⚖️ R:R = 1:2.6
+💡 <i>Kurs zurück über den SMA20 mit Retracement genau dorthin, Ziel ist der SMA50 bei 339.24; Stop knapp unter dem SMA20, ein Schluss darunter widerlegt den Ausbruch.</i>
+
+🟢 <b>FTSE 100</b> -- Long
+📊 <code>10695.16</code> | RSI <code>47.6</code>
+📍 Entry: <code>10667.98</code> → Stop: <code>10600.00</code> → TP: <code>10989.50</code>
+⚖️ R:R = 1:4.7
+💡 <i>Einziger Index über SMA20 und SMA50, Retracement an den SMA20 als Einstieg, Fernziel das 52w-Hoch; Stop unter beiden Gleitdurchschnitten, Verlust der 10600er-Zone negiert das Muster.</i>
+
+🔴 <b>CAC 40</b> -- Short
+📊 <code>8150.11</code> | RSI <code>42.8</code>
+📍 Entry: <code>8166.13</code> → Stop: <code>8220.00</code> → TP: <code>8016.57</code>
+⚖️ R:R = 1:2.8
+💡 <i>Kurs unter dem SMA20 bei gleichzeitigem Abstand zur SMA50, jede Rallye bis 8166 ist eine Verkaufschance mit Ziel am SMA50; Stop über dem SMA20, Ausbruch darüber widerlegt die Short-Idee.</i>
+
+🔎 <b>Hinweise:</b> Microsoft mit RSI <code>20.2</code> übersverkauft (kein sauberes Retracement-Level), Apple am 52w-Hoch -- vor Umkehrwarnung beachten. Google +6.34% -- kein Einstieg nach Sprung.
+
+⚠️ <i>Analysen, keine Anlageberatung. Risikomanagement beachten.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
