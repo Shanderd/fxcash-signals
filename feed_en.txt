@@ -597,3 +597,9 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796065330===crypto_expanded
+🔴 <b>Chainlink (LINK/USD)</b> -- Short
+📊 <code>9.026</code> | RSI <code>48.2</code>
+📍 Entry: <code>9.17</code> → Stop: <code>9.75</code> → TP: <code>7.02</code>
+⚖️ R:R = 1:3.7
+💡 <i>Price capped under both SMAs, retracement to SMA20 9.17 offers a continuation entry toward the 52-week low 7.02.</i>
