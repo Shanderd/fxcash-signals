@@ -603,3 +603,27 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 📍 Entry: <code>9.17</code> → Stop: <code>9.75</code> → TP: <code>7.02</code>
 ⚖️ R:R = 1:3.7
 💡 <i>Price capped under both SMAs, retracement to SMA20 9.17 offers a continuation entry toward the 52-week low 7.02.</i>
+===1796076514===forex_expanded
+🔴 <b>EUR/USD</b> -- Short
+📊 <code>1.0890</code> | RSI <code>14.2</code>
+📍 Entry: <code>1.1059</code> → Stop: <code>1.1120</code> → TP: <code>1.0800</code>
+⚖️ R:R = 1:4.2
+💡 <i>Downtrend below both SMAs with price pinned at the 52-week low - shorting the pullback into SMA20 (1.55% away) inside the broader bear structure.</i>
+⚠️ <i>Risk: RSI 14.2 is severely oversold and price is at the 52-week floor - a sharp capitulation bounce is a real threat, keep size small.</i>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.3042</code> | RSI <code>17.4</code>
+📍 Entry: <code>1.3239</code> → Stop: <code>1.3320</code> → TP: <code>1.3000</code>
+⚖️ R:R = 1:3.0
+💡 <i>Price sits below SMA20/SMA50 and at the 52-week low - limit sell on a retest of the SMA20 cluster at 1.3239 (1.50% above).</i>
+⚠️ <i>Risk: deeply oversold RSI 17.4 near 1.30 round number and 52w low - reversal risk if USD cools off.</i>
+
+🟢 <b>USD/CAD</b> -- Long
+📊 <code>1.4276</code> | RSI <code>66.9</code>
+📍 Entry: <code>1.4208</code> → Stop: <code>1.4150</code> → TP: <code>1.4400</code>
+⚖️ R:R = 1:3.3
+💡 <i>Uptrend above both SMAs and pressing the 52-week high - buying the dip into SMA20 at 1.4208 (0.48% below) with the 1.4400 52w extreme as target.</i>
+⚠️ <i>Risk: RSI 66.9 approaching overbought and price near the 52w top - momentum can exhaust quickly at extremes.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
