@@ -688,3 +688,20 @@ Nur <b>1 valides Setup</b>: Alle anderen Coins sind >3% von guten Retracement-Le
 
 ⚠️ <i>Marktumfeld stark belastet: Bitcoin schloss den schwächsten Monat seit 2022 (−25 % im November). Alle Setups sind trendfolgende Shorts an SMA20-Widerständen. Enges Risikomanagement, Positionierung klein halten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1796103606===commodities
+📊 <b>Rohstoff-Check 01.12.2026 - kein valides Entry-Setup</b>
+
+<b>Gold</b> - <code>3661.30</code> | RSI <code>30.1</code>
+Unter SMA20 <code>3824.72</code> und SMA50 <code>4019.56</code>, SMA20 ist <code>4.5%</code> entfernt → Entry-Limit überschritten.
+<i>RSI nahe Überverkauf deutet auf Erholung hin, aber nächstes Level (52w-Tief <code>3425.20</code>) liegt <code>6.4%</code> entfernt - kein Entry im 2%-Fenster.</i>
+
+<b>Brent</b> - <code>89.40</code> | RSI <code>46.0</code>
+Tagseinbruch <code>-6.54%</code>, Preis unter SMA20 <code>94.06</code> und SMA50 <code>101.88</code>; Short-Entry am SMA20 wäre <code>5.2%</code> vom Kurs entfernt → kein Signal.
+<i>Ölpreisverfall stützt Aktien und Spritpreise unter <code>4 USD</code>/Gallon, doch ohne Level im 2%-Bereich ist jeder Einstieg rein spekulativ.</i>
+
+<b>Silber</b> - <code>43.82</code> | RSI <code>33.5</code>
+Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</code> entfernt) - kein Retracement-Entry möglich.
+<i>Silber bleibt im Abwärtstrend übergeordnet, das 52w-Tief bei <code>40.05</code> ist die nächste reale Marke.</i>
+
+⚠️ <i>Keine Signale: alle wichtigen Levels liegen außerhalb der 2%-Entry-Regel - Disziplin vor Trade.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
