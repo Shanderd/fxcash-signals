@@ -705,3 +705,24 @@ Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</c
 
 ⚠️ <i>Keine Signale: alle wichtigen Levels liegen außerhalb der 2%-Entry-Regel - Disziplin vor Trade.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796167596===forex_expanded
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.8468</code> | RSI <code>72.5</code>
+📍 Entry: <code>0.8490</code> → Stop: <code>0.8555</code> → TP: <code>0.8300</code>
+⚖️ R:R = 1:2.8
+💡 <i>RSI überkauft direkt am 52w-Hoch 0.85 - Warnung vor Umkehr; Retracement an die 0.8490-Marke abwarten.</i>
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.3020</code> | RSI <code>19.7</code>
+📍 Entry: <code>1.3000</code> → Stop: <code>1.2940</code> → TP: <code>1.3222</code>
+⚖️ R:R = 1:3.7
+💡 <i>RSI stark überverkauft am 52w-Tief 1.30, Ziel ist der SMA20 bei 1.3222 - Warnung: Trend ist klar abwärts gerichtet.</i>
+
+🔴 <b>NZD/USD</b> -- Short
+📊 <code>1.8443</code> | RSI <code>86.1</code>
+📍 Entry: <code>1.8480</code> → Stop: <code>1.8570</code> → TP: <code>1.8108</code>
+⚖️ R:R = 1:4.2
+💡 <i>RSI 86.1 ist extrem überkauft am 52w-Hoch 1.85 - Warnung vor Umkehr, Ziel ist der SMA20 bei 1.8108.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
