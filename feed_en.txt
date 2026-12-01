@@ -644,3 +644,24 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 <i>⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade →</i> <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
+===1796115305===commodities
+🔴 <b>XAU/USD</b> -- Short
+📊 <code>3676.90</code> | RSI <code>31.0</code>
+📍 Entry: <code>3700.00</code> → Stop: <code>3825.50</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:2.2
+💡 <i>Breakdown below SMA20/SMA50 with fresh mining supply news (Mali permit, Fiji stake deal), while near-oversold RSI 31 keeps a short-covering bounce risk.</i>
+
+🔴 <b>Brent</b> -- Short
+📊 <code>89.16</code> | RSI <code>45.6</code>
+📍 Entry: <code>90.00</code> → Stop: <code>94.05</code> → TP: <code>58.72</code>
+⚖️ R:R = 1:7.7
+💡 <i>Sharp 6.79% breakdown below both SMAs as forecasts of falling fuel prices pressure crude, though a fast rebound risk rises after such an outsized daily drop.</i>
+
+🔴 <b>XAG/USD</b> -- Short
+📊 <code>44.1750</code> | RSI <code>34.6</code>
+📍 Entry: <code>44.80</code> → Stop: <code>46.95</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:2.2
+💡 <i>Lower-highs under declining SMA20/SMA50 fit cooling manufacturing data (Russia PMI 48.9), while RSI near 35 flags a rebound risk into the 52w low zone.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
