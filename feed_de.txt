@@ -726,3 +726,24 @@ Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</c
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1796184240===stocks_expanded
+🟢 <b>Amazon</b> -- Long
+📊 <code>262.48</code> | RSI <code>45.0</code>
+📍 Entry: <code>259.47</code> → Stop: <code>254.00</code> → TP: <code>287.20</code>
+⚖️ R:R = 1:5.1
+💡 <i>Kurs über SMA20 und SMA50, Retracement an den SMA20 als Einstieg. Risiko: Abwärtswende unter den SMA50 bei 255.36.</i>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8217.69</code> | RSI <code>43.7</code>
+📍 Entry: <code>8176.00</code> → Stop: <code>7995.00</code> → TP: <code>8755.03</code>
+⚖️ R:R = 1:3.2
+💡 <i>Preis über SMA20 und SMA50 mit Raum bis zum 52w-Hoch, Rücksetzer auf den SMA20 als Chance. Risiko: Bruch der SMA50-Zone 8017.83 schwächt das Setup.</i>
+
+🟢 <b>Nasdaq</b> -- Long
+📊 <code>24800.05</code> | RSI <code>48.0</code>
+📍 Entry: <code>24543.66</code> → Stop: <code>24250.00</code> → TP: <code>25845.61</code>
+⚖️ R:R = 1:4.4
+💡 <i>Erholung über den SMA20 mit Korrekturziel SMA50 als Fernziel, Einstieg an der SMA20-Marke. Risiko: Laut News drückt die AI-Korrektur (−37%) auf Tech-Werte.</i>
+
+⚠️ <i>Keine Anlageberatung - nur Analyse der Marktdaten. Positionierung und Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
