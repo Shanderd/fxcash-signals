@@ -747,3 +747,26 @@ Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</c
 
 ⚠️ <i>Keine Anlageberatung - nur Analyse der Marktdaten. Positionierung und Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796197949===crypto_expanded
+📊 <b>Krypto-Analyse 02.12.2026</b> -- Retracement-Setups
+
+🔴 <b>BTC/USD</b> -- Short
+📊 <code>60008.71</code> | RSI <code>37.1</code>
+📍 Entry: <code>61626</code> → Stop: <code>62800</code> → TP: <code>55150</code>
+⚖️ R:R = 1:5.5
+💡 <i>Doppelt unter SMA20/SMA50 mit Erholung bis 61.6k als perfektes Retracement, aber Kurs bereits knapp über dem 52w-Tief birgt Abpraller-Gefahr.</i>
+
+🟢 <b>SOL/USD</b> -- Long
+📊 <code>72.64</code> | RSI <code>46.9</code>
+📍 Entry: <code>71.88</code> → Stop: <code>68.50</code> → TP: <code>86.85</code>
+⚖️ R:R = 1:4.4
+💡 <i>Preis über SMA20 mit Rücksetzer als Entry, doch SMA50 deutlich über dem Kurs erfordert starken Umkehrschub.</i>
+
+🟢 <b>DOGE/USD</b> -- Long
+📊 <code>0.0595</code> | RSI <code>52.4</code>
+📍 Entry: <code>0.0578</code> → Stop: <code>0.0540</code> → TP: <code>0.0687</code>
+⚖️ R:R = 1:2.9
+💡 <i>Stabilisierung über SMA20 mit neutral-positivem RSI, allerdings Widerstand an SMA50 und übergeordneter Abwärtstrend.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
