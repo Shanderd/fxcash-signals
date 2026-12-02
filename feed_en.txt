@@ -1,27 +1,3 @@
-===1794815125===crypto_expanded
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-
-🟢 <b>BTC/USD</b> -- Long
-📊 <code>64880.79</code> | RSI <code>24.8</code>
-📍 Entry: <code>63000.00</code> → Stop: <code>57747.77</code> → TP: <code>74259.35</code>
-⚖️ R:R = 1:2.1
-💡 <i>RSI deeply oversold near the 62K swing low, a technical bounce toward SMA20 is possible, but the price is below both SMAs so this is only a counter-trend mean-reversion with stop at the 52w low.</i>
-
-🟢 <b>BCH/USD</b> -- Long
-📊 <code>207.73</code> | RSI <code>16.5</code>
-📍 Entry: <code>202.00</code> → Stop: <code>181.24</code> → TP: <code>252.12</code>
-⚖️ R:R = 1:2.4
-💡 <i>RSI 16.5 is extreme oversold just above the 52w low 181.24, a retracement entry offers a pullback toward SMA20.</i>
-🔴 Risk: downtrend below SMA20/SMA50 and persistent ETF outflows can push price straight to the 52w low without any bounce.
-
-🟢 <b>SOL/USD</b> -- Long
-📊 <code>71.15</code> | RSI <code>20.9</code>
-📍 Entry: <code>69.50</code> → Stop: <code>65.00</code> → TP: <code>87.30</code>
-⚖️ R:R = 1:4.0
-💡 <i>RSI 20.9 is the second most oversold in the list, a pullback to 69.50 gives a wide room toward SMA20 87.30.</i>
-🔴 Risk: full breakdown structure below all SMAs - no confirmation of a bottom yet, position size should be minimal.
-
-💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1794858520===forex_expanded
 🔴 <b>EUR/USD</b> -- Short
 📊 <code>1.1010</code> | RSI <code>35.8</code>
@@ -712,3 +688,16 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1796225557===commodities
+🔴 <b>Brent</b> -- Short
+📊 <code>93.53</code> | RSI <code>51.9</code>
+📍 Entry: <code>93.83</code> (SMA20 retest) → Stop: <code>95.60</code> → TP: <code>85.00</code>
+⚖️ R:R = 1:5
+💡 <i>Price is pinned below SMA20 and SMA50 in a lower-high structure, pressured by falling crude prices and the new US energy permitting bill, but a surprise inventory draw or OPEC headline could squeeze shorts back above the 50-day average.</i>
+
+<b>Skipped instruments:</b>
+• <b>Gold</b> <code>3673.00</code> (RSI <code>33.2</code>) - nearest entry level SMA20 <code>3809.67</code> is <code>3.7%</code> away, beyond the <code>2%</code> limit; price sits below SMA20 and SMA50 after bouncing off the <code>3425.20</code> 52w low zone.
+• <b>Silver</b> <code>44.5550</code> (RSI <code>33.6</code>) - SMA20 <code>46.63</code> is <code>4.6%</code> away, no valid retracement entry inside the <code>2%</code> window; <i>both metals are deeply below their moving averages, so any bounce is counter-trend and reversal-sensitive near oversold RSI.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
