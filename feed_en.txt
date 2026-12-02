@@ -665,3 +665,25 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796177083===crypto_expanded
+🔴 <b>SOL/USDT</b> -- Short
+📊 <code>72.16</code> | RSI <code>41.5</code>
+📍 Entry: <code>72.32</code> → Stop: <code>75.50</code> → TP: <code>60.41</code>
+⚖️ R:R = 1:3.7
+💡 <i>Solana keeps rejecting the falling SMA20 inside a lower-high structure below both moving averages, with the 52w low as the only major demand zone.</i>
+
+🔴 <b>XRP/USDT</b> -- Short
+📊 <code>0.9427</code> | RSI <code>37.6</code>
+📍 Entry: <code>0.9513</code> → Stop: <code>0.9850</code> → TP: <code>0.8700</code>
+⚖️ R:R = 1:2.4
+💡 <i>XRP is capped under the SMA20 (0.9513) while trading below the SMA50 (1.136), so a bounce into that average offers a short with the 52w low 0.87 as target.</i>
+
+🔴 <b>LTC/USDT</b> -- Short
+📊 <code>42.84</code> | RSI <code>41.7</code>
+📍 Entry: <code>43.68</code> → Stop: <code>45.90</code> → TP: <code>37.73</code>
+⚖️ R:R = 1:2.7
+💡 <i>Litecoin is pressing lower beneath the SMA20 (43.68) and SMA50 (51.24), so a retest of the SMA20 aligns with the downtrend toward the 52w low 37.73.</i>
+
+⚠️ <i>Risk: majors sit below both SMAs with BTC/ETH RSI near 30, so an oversold bounce can easily spike through SMA20 stops -- keep size small and wait for the pullback entry.</i>
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
