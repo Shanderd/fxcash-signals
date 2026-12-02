@@ -770,3 +770,24 @@ Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</c
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1796216567===commodities
+🔴 <b>Gold</b> -- Short
+📊 <code>3667.70</code> | RSI <code>32.8</code>
+📍 Entry: <code>3740.00</code> → Stop: <code>3815.00</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:4.2
+💡 <i>Fortsetzungsdreieck unter SMA20/SMA50 mit Retracement-Einstieg vor SMA20, doch Kursgewinne am Goldmarkt als Stütze und RSI nahe Überverkauft lassen eine Erholung riskant.</i>
+
+🟢 <b>Brent</b> -- Long (gemischtes Signal, Kurs noch unter SMA50)
+📊 <code>96.25</code> | RSI <code>58.4</code>
+📍 Entry: <code>95.00</code> → Stop: <code>93.70</code> → TP: <code>101.93</code>
+⚖️ R:R = 1:5.3
+💡 <i>Aufwärtstreue über SMA20 mit Retracement auf 95.00 vor SMA50 als Ziel, aber <i>Berichte über sinkende Ölpreise</i> und der Widerstand bei <code>101.93</code> gefährden den Anstieg.</i>
+
+🔴 <b>Silber</b> -- Short
+📊 <code>44.12</code> | RSI <code>32.3</code>
+📍 Entry: <code>44.90</code> → Stop: <code>46.75</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:2.6
+💡 <i>Abwärtsstruktur unter beiden SMAs mit Korrektur in Richtung SMA20 als Einstieg, doch <i>RSI bei 32.3 nahe Überverkauft</i> und die Nähe zum 52-Wochen-Tief <code>40.05</code> erhöhen das Abprallrisiko.</i>
+
+⚠️ <i>Keine Anlageberatung - Stop-Loss und Positionsgröße konsequent beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
