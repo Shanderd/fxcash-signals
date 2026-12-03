@@ -1,27 +1,3 @@
-===1794941056===forex_expanded
-🔴 <b>GBP/USD</b> -- Short
-📊 <code>1.3222</code> | RSI <code>42.9</code>
-📍 Entry: <code>1.3358</code> → Stop: <code>1.3425</code> → TP: <code>1.3050</code>
-⚖️ R:R = 1:5.2
-💡 <i>Price capped below both SMAs with dollar strength pointing to a test of the 1.3050 area near 52w lows.</i>
-⚠️ <i>Risk: renewed GBP buying on UK data could send price back through SMA20 toward 1.34.</i>
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>159.2750</code> | RSI <code>61.3</code>
-📍 Entry: <code>158.22</code> → Stop: <code>157.20</code> → TP: <code>163.50</code>
-⚖️ R:R = 1:5.2
-💡 <i>Higher lows above SMA20/50 suggest trend continuation toward the 163.98 52w high on dollar demand.</i>
-⚠️ <i>Risk: MoF intervention risk rises near 160+, a sharp reversal can hit the stop quickly.</i>
-
-🔴 <b>EUR/USD</b> -- Short
-📊 <code>1.1016</code> | RSI <code>39.2</code>
-📍 Entry: <code>1.1164</code> → Stop: <code>1.1240</code> → TP: <code>1.0952</code>
-⚖️ R:R = 1:2.1
-💡 <i>Dollar at 19-month highs keeps EUR below both SMAs with 1.0952 as the next downside focus.</i>
-⚠️ <i>Risk: DXY is easing off its high and RSI is near oversold - a dollar pullback could invalidate.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1794942485===crypto_expanded
 🟢 <b>BTC/USD</b> -- Long
 📊 <code>63725.12</code> | RSI <code>21.5</code>
@@ -709,3 +685,10 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1796304057===stocks_expanded
+🟢 <b>Amazon</b> -- Long
+📊 <code>262.47</code> | RSI <code>47.7</code>
+📍 Entry: <code>260.06</code> → Stop: <code>255.51</code> → TP: <code>287.20</code>
+⚖️ R:R = 1:6
+💡 <i>Bullish SMA20 &gt; SMA50 alignment with price holding above both averages, pullback to SMA20 targets the 52w high at 287.20.</i>
+⚠️ <i>Break below SMA50 at 255.51 invalidates the bullish structure.</i>
