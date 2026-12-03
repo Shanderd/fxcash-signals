@@ -791,3 +791,20 @@ Erholung <code>+2.10%</code>, aber unter SMA20 <code>46.93</code> (<code>7.1%</c
 
 ⚠️ <i>Keine Anlageberatung - Stop-Loss und Positionsgröße konsequent beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1796272530===forex_expanded
+⚠️ <b>Analyse 03.12.2026 -- Keine Signale, nur Setups</b>
+DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz, aber Überhitzung. Mehrere Paare an Extremen (RSI 13-22, 18, 83).
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>160.80</code> | RSI <code>63.0</code>
+📍 Entry: <code>159.32</code> (SMA20) → Stop: <code>158.48</code> (SMA50) → TP: <code>163.98</code> (52w MAX)
+⚖️ R:R = 1:5.5
+💡 <i>Trend über SMA20/SMA50, Retracement an den SMA20 als Einstieg.</i>
+⚠️ <i>Nahe 52w-Hoch plus geplantes Treffen der Finanzchefs JP/US -- Interventionsrisiko für Yen!</i>
+
+🟢 <b>USD/CAD</b> -- Long
+📊 <code>1.4263</code> | RSI <code>50.3</code>
+📍 Entry: <code>1.4250</code> (SMA20) → Stop: <code>1.4176</code> (SMA50) → TP: <code>1.4400</code> (52w MAX)
+⚖️ R:R = 1:2.0
+💡 <i>Preis knapp über beiden SMAs, der SMA20 bietet den Retracement-Einstieg.</i>
+⚠️ <i>TP liegt am 52w-Maximum und R:R ist minimal -- nur für sauberen Trend-Fortschritt.</i>
