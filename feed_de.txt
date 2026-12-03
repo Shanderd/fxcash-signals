@@ -1,29 +1,3 @@
-===1794941066===forex_expanded
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4286</code> | RSI <code>75.6</code>
-📍 Entry: <code>1.4300</code> → Stop: <code>1.4355</code> → TP: <code>1.4080</code>
-⚖️ R:R = 1:4
-💡 <i>RSI überkauft am 52-Wochen-Maximum 1.43 - Rücksetzer dorthin bietet Verkaufszone.</i>
-⚠️ Risiko: Bruch über 1.4355 ignoriert die Extremzone.
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8172</code> | RSI <code>72.2</code>
-📍 Entry: <code>1.8200</code> → Stop: <code>1.8290</code> → TP: <code>1.7796</code>
-⚖️ R:R = 1:5
-💡 <i>RSI überkauft direkt am 52-Wochen-Hoch 1.82 - Retracement nach oben in die Verkaufszone.</i>
-⚠️ Risiko: Kurs über 1.8290 bedeutet Trendfortsetzung.
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.1016</code> | RSI <code>39.2</code>
-📍 Entry: <code>1.1000</code> → Stop: <code>1.0948</code> → TP: <code>1.1164</code>
-⚖️ R:R = 1:3
-💡 <i>Kurs direkt am 52-Wochen-Minimum 1.10 - Abpraller Richtung SMA20 als Fernziel.</i>
-⚠️ Risiko: News sehen 1.0952 als mögliches Ziel - Stop liegt knapp darunter.
-
-<i>Dollar-Indikator DXY steht am 52-Wochen-Maximum 103.78 mit RSI 64.3 - Umkehrgefahr für USD-Stärke beachten.</i>
-
-⚠️ <i>Keine Anlageberatung. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
 ===1794942385===crypto_expanded
 ⚠️ <b>Krypto-Übersicht 18.11.2026</b>
 Alle Top-Coins unter SMA20/SMA50, RSI <code>16-26</code> (extrem übersold) an 52w-Tiefs - mögliche Bounce-Zonen.
@@ -810,3 +784,18 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 🔴 <i>Risiko:</i> <i>Quantum-/Verschlüsselungs-Alarm als systemischer Katalysator - 52w-Tiefs können brechen, engere Stops und kleine Positionsgrößen zwingend.</i>
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796317862===commodities
+🔴 <b>Gold</b> -- Short
+📊 <code>3764.60</code> | RSI <code>43.7</code>
+📍 Entry: <code>3794.58</code> → Stop: <code>3900.00</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:3.5
+💡 <i>Retracement-Short am SMA20 <code>3794.58</code> im Abwärtstrend, Katalysator bleibt der Ölpreisverfall als Deflationsimpuls, doch die Gold-Rally-Nachrichten bergen Umkehrrisiko.</i>
+
+🟢 <b>Silver</b> -- Long
+📊 <code>46.38</code> | RSI <code>41.9</code>
+📍 Entry: <code>46.32</code> → Stop: <code>45.00</code> → TP: <code>52.87</code>
+⚖️ R:R = 1:5
+💡 <i>Silber springt nach dem <code>+4.84%</code>-Rally sauber am SMA20 <code>46.32</code> ab, Katalysator ist die Gold-Stärke, aber der Kurs liegt noch unter dem SMA50 <code>52.87</code> = gemischtes Signal mit Umkehrrisiko.</i>
+
+<i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
+<i>💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
