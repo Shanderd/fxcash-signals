@@ -1,21 +1,3 @@
-===1794860242===crypto_expanded
-⚠️ <b>Marktlage 17.11.2026</b> -- Keine gültigen Setups (Entry-Distanz &gt; 3%)
-
-📉 <i>Breiter Krypto-Crash: alle Top-Coins unter SMA20 und SMA50, RSI überwiegend &lt; 30. Marktkapitalisierung laut News ~330 Mrd. USD in einer Woche verloren.</i>
-
-<b>Warum heute kein Signal:</b> Jedes Retracement-Level liegt zu weit vom aktuellen Preis entfernt.
-
-📏 <code>Watchlist</code> (Distanz zum Entry):
-• <b>Tron</b> -- Short-Watch: SMA20 <code>0.3177</code> = +3,9% (über Limit)
-• <b>Polkadot</b> -- Long-Watch: 52w Tief <code>0.69</code> = −5,4%, RSI <code>17.4</code> (über Limit)
-• <b>XRP</b> -- Long-Watch: 52w Tief <code>0.89</code> = −7,1%, RSI <code>22.5</code> (über Limit)
-
-⚠️ <b>Risiko:</b> RSI-Werte von <code>16.6</code> (BCH) bis <code>29.8</code> (UNI) zeigen extreme Übersverkauft-Situation -- Shorts in diese Schwäche hinein sind gefährlich, Longs ohne gehaltenes Support-Level ebenfalls.
-
-💡 <i>Warten auf Rücksetzer an die nächsten Level oder auf Stabilisierung -- kein FOMO in einen fallenden Markt.</i>
-
-<i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1794941066===forex_expanded
 🔴 <b>USD/CAD</b> -- Short
 📊 <code>1.4286</code> | RSI <code>75.6</code>
@@ -804,3 +786,27 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten - Marktkontext bleibt durch Korrekturwarnungen (Buffett-Muster, Eisman) und die Nvidia-Senatsanhörung angespannt.</i>
 💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796301066===crypto_expanded
+⚠️ <b>Marktlage:</b> Krypto-Massaker durch NSA-/Quantum-Warnung - Bitcoin auf 2-Jahres-Tief, breite Übertreibung (RSI 21-30). Nur tiefe Retracement-Longs an 52w-Tiefs.
+
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>51732.73</code> | RSI <code>21.7</code>
+📍 Entry: <code>51247.00</code> (52w-Tief) → Stop: <code>49500.00</code> → TP: <code>60743.00</code> (SMA20)
+⚖️ R:R = 1:5.4
+💡 <i>Preis sitzt direkt auf dem 52w-Minimum mit RSI 21.7 - extreme Kapitulation, Chance auf Rücklauf zur SMA20.</i>
+
+🟢 <b>ETH/USD</b> -- Long
+📊 <code>1504.58</code> | RSI <code>25.6</code>
+📍 Entry: <code>1487.39</code> (52w-Tief) → Stop: <code>1440.00</code> → TP: <code>1700.03</code> (SMA20)
+⚖️ R:R = 1:4.5
+💡 <i>Nur 1.1% über dem 52w-Minimum, RSI übersverkauft - Retracement-Long an der Extremmarke.</i>
+
+🟢 <b>DOT/USD</b> -- Long
+📊 <code>0.5953</code> | RSI <code>28.7</code>
+📍 Entry: <code>0.5900</code> (52w-Tief) → Stop: <code>0.5650</code> → TP: <code>0.6751</code> (SMA20)
+⚖️ R:R = 1:3.4
+💡 <i>Preis haart am 52w-Tief 0.59 mit RSI 28.7 - knappes Retracement-Setup mit SMA20 als Fernziel.</i>
+
+🔴 <i>Risiko:</i> <i>Quantum-/Verschlüsselungs-Alarm als systemischer Katalysator - 52w-Tiefs können brechen, engere Stops und kleine Positionsgrößen zwingend.</i>
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
