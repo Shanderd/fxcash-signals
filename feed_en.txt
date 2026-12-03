@@ -1,27 +1,3 @@
-===1794858520===forex_expanded
-🔴 <b>EUR/USD</b> -- Short
-📊 <code>1.1010</code> | RSI <code>35.8</code>
-📍 Entry: <code>1.1174</code> → Stop: <code>1.1240</code> → TP: <code>1.0950</code>
-⚖️ R:R = 1:3.4
-💡 <i>Dollar strength drives euro to a one-year low, a pullback to SMA20 offers a short entry toward the 1.0952 focus level.</i>
-⚠️ <i>Price sits at the 52-week floor with RSI softening, so a bounce off 1.10 is a real reversal risk.</i>
-
-🔴 <b>GBP/USD</b> -- Short
-📊 <code>1.3191</code> | RSI <code>38.3</code>
-📍 Entry: <code>1.3361</code> → Stop: <code>1.3435</code> → TP: <code>1.3050</code>
-⚖️ R:R = 1:4.2
-💡 <i>Cable trades below both moving averages on broad USD demand, a retest of SMA20 keeps the path open toward the 1.30 handle.</i>
-⚠️ <i>Pair is close to its 52-week low, so a USD pullback could squeeze shorts quickly.</i>
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>159.3890</code> | RSI <code>65.4</code>
-📍 Entry: <code>158.16</code> → Stop: <code>157.30</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:6.8
-💡 <i>Uptrend holds above SMA20 and SMA50 with the Treasury-driven dollar bid, a dip to SMA20 aligns with the move toward the 52-week high.</i>
-⚠️ <i>RSI at 65.4 is stretched and the 160 area has capped rallies before, so size the target realistically.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade →</i> <b><a href="https://fxcash.net/en/?id=homepage">FXCash</a></b>
 ===1794860532===crypto_expanded
 ⚠️ <b>Market analysis</b> - no valid signals today.
 
@@ -700,4 +676,23 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 • <b>Silver</b> <code>44.5550</code> (RSI <code>33.6</code>) - SMA20 <code>46.63</code> is <code>4.6%</code> away, no valid retracement entry inside the <code>2%</code> window; <i>both metals are deeply below their moving averages, so any bounce is counter-trend and reversal-sensitive near oversold RSI.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796281177===crypto_expanded
+🔴 <b>DOGE/USDT</b> -- Short
+📊 <code>0.0560</code> | RSI <code>41.6</code>
+📍 Entry: <code>0.0576</code> → Stop: <code>0.0600</code> → TP: <code>0.0500</code>
+⚖️ R:R = 1:3.2
+💡 <i>Price is capped below SMA20/SMA50 in a broad crypto sell-off, so a bounce into the falling SMA20 near 0.0576 offers a short entry toward the 52-week low at 0.05.</i>
+⚠️ Risk: stop sits just above the SMA20 cluster, so a sharp relief rally through 0.06 would invalidate the bearish continuation.
+
+🔴 <b>BCH/USDT</b> -- Short
+📊 <code>203.30</code> | RSI <code>45.1</code>
+📍 Entry: <code>206.53</code> → Stop: <code>212.00</code> → TP: <code>180.95</code>
+⚖️ R:R = 1:4.7
+💡 <i>BCH remains below both SMAs with RSI still mid-range, and the SMA20 at 206.53 is a nearby retracement level for shorts aiming at the 52-week low.</i>
+⚠️ Risk: RSI 45 leaves room for a deeper squeeze higher before the downtrend resumes.
+
+<b>Market context</b>: BTC <code>56911</code> (RSI <code>28.1</code>), ETH <code>1592</code> (RSI <code>29.6</code>), AVAX RSI <code>27.7</code>, TRX RSI <code>24.1</code> -- broad market is oversold below all SMAs, so counter-trend bounce risk is elevated and shorts should use tight stops.
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
