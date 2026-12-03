@@ -1,24 +1,3 @@
-===1794858496===forex_expanded
-🔴 <b>EUR/USD</b> -- Short
-📊 <code>1.1010</code> | RSI <code>35.8</code>
-📍 Entry: <code>1.1174</code> (SMA20) → Stop: <code>1.1230</code> → TP: <code>1.0952</code>
-⚖️ R:R = 1:4
-💡 <i>Preis unter SMA20/SMA50 an der 52w-Marke, Ziel laut Prognose 1.0952; Risiko: Noten direkt am 52w-Tief, Umkehrgefahr bei USD-Schwäche.</i>
-
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4293</code> | RSI <code>77.7</code>
-📍 Entry: <code>1.4320</code> → Stop: <code>1.4380</code> → TP: <code>1.4083</code> (SMA50)
-⚖️ R:R = 1:4
-💡 <i>RSI überkauft direkt am 52w-Hoch, Rücksetzer zur SMA50 erwartet; Risiko: RSI 77.7 zeigt starken Aufwärtsmomentum, Trend kann weiterlaufen.</i>
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>159.3960</code> | RSI <code>65.5</code>
-📍 Entry: <code>158.17</code> (SMA20) → Stop: <code>157.30</code> (SMA50) → TP: <code>163.98</code> (52w MAX)
-⚖️ R:R = 1:7
-💡 <i>Kurs über SMA20 und SMA50 im Aufwärtstrend, Kaufzone an der SMA20; Risiko: Einstieg nur bei echtem Rücksetzer, sonst ungenutzt verpasst.</i>
-
-⚠️ <i>Analysen, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1794860242===crypto_expanded
 ⚠️ <b>Marktlage 17.11.2026</b> -- Keine gültigen Setups (Entry-Distanz &gt; 3%)
 
@@ -808,3 +787,20 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 ⚖️ R:R = 1:2.0
 💡 <i>Preis knapp über beiden SMAs, der SMA20 bietet den Retracement-Einstieg.</i>
 ⚠️ <i>TP liegt am 52w-Maximum und R:R ist minimal -- nur für sauberen Trend-Fortschritt.</i>
+===1796287594===stocks_expanded
+🟢 <b>DAX</b> -- Long
+📊 <code>25928.73</code> | RSI <code>40.8</code>
+📍 Entry: <code>25782</code> (SMA20) → Stop: <code>25595</code> (SMA50) → TP: <code>27002</code> (52w High)
+⚖️ R:R = 1:6.5
+💡 <i>Kurs läuft über SMA20 und SMA50, der Einstieg liegt als Limit-Order knapp unter dem aktuellen Kurs an der SMA20.</i>
+⚠️ <i>Risiko: Ein Bruch unter die SMA50 bei 25595 signalisiert Trendumkehr und stoppt die Long-Idee.</i>
+
+🟢 <b>Amazon</b> -- Long
+📊 <code>262.47</code> | RSI <code>47.7</code>
+📍 Entry: <code>260.06</code> (SMA20) → Stop: <code>255.51</code> (SMA50) → TP: <code>287.20</code> (52w High)
+⚖️ R:R = 1:6.0
+💡 <i>Preis hält über SMA20 und SMA50 mit neutralem RSI, das Retracement an die SMA20 liefert den Long-Einstieg.</i>
+⚠️ <i>Risiko: Fällt Amazon unter die SMA50 bei 255.51, ist die Aufwärtsstruktur gebrochen.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten - Marktkontext bleibt durch Korrekturwarnungen (Buffett-Muster, Eisman) und die Nvidia-Senatsanhörung angespannt.</i>
+💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
