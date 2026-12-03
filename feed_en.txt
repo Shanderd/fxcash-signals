@@ -1,16 +1,3 @@
-===1794860532===crypto_expanded
-⚠️ <b>Market analysis</b> - no valid signals today.
-
-<b>Why:</b> broad crypto capitulation - every coin is below SMA20 and SMA50 with RSI <code>16.6-36.2</code>, but all retracement levels sit too far: nearest resistance is TRX SMA20 <code>0.3177</code> at +4.0% (outside the 3% cap), the rest are +14% to +28% away.
-
-<b>Watch list:</b>
-📊 <code>DOGE 0.0595</code> - retest of 52w low <code>0.06</code> (only +0.8% away), but no lower data level exists for a TP, so R:R cannot be validated.
-📊 <code>TRX 0.3056</code> - short setup only if price bounces into <code>0.3177</code> (SMA20) → stop <code>0.3265</code> (SMA50) → TP <code>0.27</code> (52w low), R:R ≈ 1:5.4, entry currently 4% above price.
-
-💡 <i>Risk: RSI 16-30 across the board means extreme oversold conditions - a sharp rebound can squeeze shorts at any time; wait for the bounce instead of chasing.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1794941056===forex_expanded
 🔴 <b>GBP/USD</b> -- Short
 📊 <code>1.3222</code> | RSI <code>42.9</code>
@@ -696,3 +683,29 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796295928===forex_expanded
+🔍 <b>Market Overview 03.12.2026</b> -- Analysis, not signals
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>160.418</code> | RSI <code>57.2</code>
+📍 Entry: <code>159.30</code> → Stop: <code>158.20</code> → TP: <code>163.98</code>
+⚖️ R:R = 1:4.3
+💡 <i>Uptrend above SMA20/50, pullback into SMA20 zone offers continuation entry toward 52w high.</i>
+⚠️ <i>Risk: Tokyo intervention alert on yen weakness can spike volatility instantly.</i>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0838</code> | RSI <code>19.1</code>
+📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.1008</code>
+⚖️ R:R = 1:4.2
+💡 <i>RSI deeply oversold at 52w low 1.08, retracement entry at the floor targets SMA20 recovery.</i>
+⚠️ <i>Risk: Fed hike bets keep pressure on the euro -- this is a counter-trend fade, not trend-following.</i>
+
+🔴 <b>GBP/JPY</b> -- Short
+📊 <code>208.331</code> | RSI <code>32.9</code>
+📍 Entry: <code>209.90</code> → Stop: <code>211.00</code> → TP: <code>205.79</code>
+⚖️ R:R = 1:3.7
+💡 <i>Trading below both SMAs near 52w low, bounce into SMA20 cluster ~209.90 gives a lower-risk short.</i>
+⚠️ <i>Risk: RSI already near oversold -- a broad dollar pullback would squeeze this short quickly.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
