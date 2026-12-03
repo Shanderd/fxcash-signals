@@ -1,27 +1,3 @@
-===1794942485===crypto_expanded
-🟢 <b>BTC/USD</b> -- Long
-📊 <code>63725.12</code> | RSI <code>21.5</code>
-📍 Entry: <code>62000</code> → Stop: <code>57600</code> → TP: <code>73380</code>
-⚖️ R:R = 1:2.6
-💡 <i>Price collapsed 15% below SMA20 with RSI at 21.5, so a deep oversold rebound toward the SMA20 mean is the only clean setup.</i>
-⚠️ <i>Downtrend is violent and 52w low at 57747 is the only real support below.</i>
-
-🟢 <b>XRP/USD</b> -- Long
-📊 <code>0.9574</code> | RSI <code>18.2</code>
-📍 Entry: <code>0.9300</code> → Stop: <code>0.8880</code> → TP: <code>1.1265</code>
-⚖️ R:R = 1:4.7
-💡 <i>RSI 18.2 is extreme exhaustion just above the 52w low 0.89, favoring a snap-back to SMA20 1.1265.</i>
-⚠️ <i>A close below 0.89 wipes out the last yearly support and invalidates the bounce idea.</i>
-
-🟢 <b>LTC/USD</b> -- Long
-📊 <code>44.237</code> | RSI <code>25.6</code>
-📍 Entry: <code>43.00</code> → Stop: <code>39.20</code> → TP: <code>51.13</code>
-⚖️ R:R = 1:2.1
-💡 <i>Sellers pressed price into the 52w low zone 39.39-43 while RSI sits at 25.6, so a pullback entry targets the SMA20 at 51.13.</i>
-⚠️ <i>Both SMAs are steeply above price, so any bounce is counter-trend and can fail fast.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795026127===forex_expanded
 ⚠️ <b>Analysis</b> | 19.11.2026 - Dollar strength regime: DXY at 52w high (RSI 69.3), so fading USD requires care.
 
@@ -692,3 +668,21 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 ⚖️ R:R = 1:6
 💡 <i>Bullish SMA20 &gt; SMA50 alignment with price holding above both averages, pullback to SMA20 targets the 52w high at 287.20.</i>
 ⚠️ <i>Break below SMA50 at 255.51 invalidates the bullish structure.</i>
+===1796328548===commodities
+⚠️ Analysis, not signals. Manage your risk.
+
+🔴 <b>Gold</b> -- Short
+📊 <code>3788.90</code> | RSI <code>45.1</code>
+📍 Entry: <code>3795.79</code> → Stop: <code>3835.00</code> → TP: <code>3600.00</code>
+⚖️ R:R = 1:5
+💡 <i>Price rejected at SMA20 while below both SMAs after the sharp +2.97% bounce, though reports of shifting gold buyer dynamics add reversal risk.</i>
+
+🟢 <b>Silver</b> -- Long (mixed signal)
+📊 <code>46.6350</code> | RSI <code>42.6</code>
+📍 Entry: <code>46.34</code> → Stop: <code>45.00</code> → TP: <code>52.87</code>
+⚖️ R:R = 1:4.9
+💡 <i>Price bounced above SMA20 with strong +5.42% momentum targeting SMA50, though staying below SMA50 keeps this a mixed setup with reversal risk.</i>
+
+<i>Brent skipped - SMA20 entry sits nearly 4% away, exceeding the 2% limit.</i>
+
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
