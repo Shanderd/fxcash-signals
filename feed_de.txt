@@ -1,21 +1,3 @@
-===1795082054===crypto_expanded
-📊 <b>Рынок криптовалют 19.11.2026</b> - глубокая перепроданность, лонги от поддержек
-
-🟢 <b>BTC/USD</b> - Лонг
-📊 <code>63826.08</code> | RSI <code>16.3</code>
-📍 Вход: <code>62000</code> → Стоп: <code>59500</code> → TP: <code>72031</code> (SMA20)
-⚖️ R:R = 1:4
-💡 <i>Цена отскочила от $62K (новость о бounce), RSI 16.3 - экстремальная перепроданность, вход на повторный тест поддержки.</i>
-
-🟢 <b>DOT/USD</b> - Лонг
-📊 <code>0.7207</code> | RSI <code>17.2</code>
-📍 Вход: <code>0.70</code> → Стоп: <code>0.665</code> → TP: <code>0.8425</code> (SMA20)
-⚖️ R:R = 1:4.1
-💡 <i>Цена почти у 52-недельного минимума 0.69 при RSI 17.2 - зона максимального перепроданного давления.</i>
-
-⚠️ <i>Рынок в состоянии шока: BTC -12% за неделю, редкий нисходящий сигнал - любые лонги только с жёстким стопом и малой долей.</i>
-
-💡 Кешбэк с каждой сделки → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795165028===forex_expanded
 🔴 <b>USD/CAD</b> -- Short
 📊 <code>1.4328</code> | RSI <code>91.7</code>
@@ -820,3 +802,20 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1796423158===commodities
+🟢 <b>Gold</b> -- Long <i>(gemischtes Signal: Preis unter SMA50)</i>
+📊 <code>3820.10</code> | RSI <code>46.7</code>
+📍 Entry: <code>3780.22</code> → Stop: <code>3745.00</code> → TP: <code>3984.45</code>
+⚖️ R:R = 1:5.8
+💡 <i>SMA20-Retracement nach Erholung über dem SMA20, Katalysator sind die überraschend schwachen US-Arbeitsmarktdaten mit Gold-Rally, Risiko bleibt der Abpraller am SMA50 als Widerstand.</i>
+
+🟢 <b>Silber</b> -- Long <i>(gemischtes Signal: Preis unter SMA50)</i>
+📊 <code>46.50</code> | RSI <code>44.1</code>
+📍 Entry: <code>46.01</code> → Stop: <code>44.90</code> → TP: <code>52.52</code>
+⚖️ R:R = 1:5.4
+💡 <i>SMA20-Retracement innerhalb der Erholung über dem SMA20, Katalysator ist die Edelmetall-Stärke nach dem Gold-Rebound, Risiko ist der große Abstand zum SMA50 als Fernziel.</i>
+
+<b>Brent</b>: <i>Kein Signal - das SMA20-Retracement bei <code>93.49</code> läge <code>2.24%</code> über dem aktuellen Preis und verstößt damit gegen die 2%-Distanzregel, zudem bleibt das Setup unter beiden SMAs rein bärisch ohne sauberen Retracement-Einstieg.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
