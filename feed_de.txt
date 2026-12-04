@@ -1,6 +1,3 @@
-===1795026075===forex_expanded
-🔴 <b>EUR/USD</b> -- Short
-🔴 <b>GBP/USD</b> -- Short
 ===1795079586===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0999</code> | RSI <code>31.7</code>
@@ -798,3 +795,29 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796398979===stocks_expanded
+⚠️ <b>Marktlage:</b> US-Indizes unter Druck (Nasdaq -2.27%, Halbleiter -8%),europäische Indizes halten sich besser. Nur Long-Setups an Support-Levels.
+
+🟢 <b>DAX</b> -- Long
+📊 <code>25941.44</code> | RSI <code>42.4</code>
+📍 Entry: <code>25782.39</code> → Stop: <code>25500.00</code> → TP: <code>27001.67</code>
+⚖️ R:R = 1:4.3
+💡 <i>Kurs über SMA20 und SMA50, Rücksetzer an den SMA20 als Einstieg ins übergeordnete Aufwärtstrend.</i>
+⚠️ Risiko: Bruch unter SMA50 (25603) würde das Muster negieren.
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8370.64</code> | RSI <code>50.9</code>
+📍 Entry: <code>8204.65</code> → Stop: <code>8034.08</code> → TP: <code>8755.03</code>
+⚖️ R:R = 1:3.2
+💡 <i>Struktur über beiden SMAs, Retracement an den SMA20 mit Blick auf das 52w-Hoch.</i>
+⚠️ Risiko: Entry liegt ~2% unter Kurs -- bei Erreichen ist der kurzfristige Aufwärtsimpuls geschwächt.
+
+🟢 <b>Apple</b> -- Long
+📊 <code>347.44</code> | RSI <code>39.7</code>
+📍 Entry: <code>344.73</code> → Stop: <code>340.00</code> → TP: <code>360.83</code>
+⚖️ R:R = 1:3.4
+💡 <i>Kurs testet den SMA50 als dynamische Unterstützung, Ziel ist das 52w-Hoch bei 360.83.</i>
+⚠️ Risiko: Kurs liegt unter dem SMA20 -- bei Schluss unter 344.73 droht Abverkauf Richtung 52w-Bereich.
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
