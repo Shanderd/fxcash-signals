@@ -1,18 +1,3 @@
-===1795080560===forex_expanded
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>159.845</code> | RSI <code>68.2</code>
-📍 Entry: <code>158.38</code> → Stop: <code>157.50</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:6
-💡 <i>Uptrend above SMA20/SMA50 with dollar strength from hawkish Fed, buy the pullback to SMA20 toward the 52w high; risk: RSI near 70 and price close to 52w max raise reversal odds.</i>
-
-🔴 <b>GBP/JPY</b> -- Short
-📊 <code>210.106</code> | RSI <code>44.2</code>
-📍 Entry: <code>211.19</code> → Stop: <code>212.20</code> → TP: <code>203.99</code>
-⚖️ R:R = 1:7
-💡 <i>Price slipped below SMA20 and is pinned under the descending SMA50 zone, sell the bounce back to SMA20 toward the 52w low; risk: stop sits just above SMA20, so a sharp pound rebound invalidates the setup.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1795083195===crypto_expanded
 📊 <i>Market note: almost all majors sit 10-17% below SMA20 - no valid retracement level within the 3% distance cap, so they are skipped.</i>
 
@@ -691,3 +676,24 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
+===1796406494===forex_expanded
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>160.67</code> | RSI <code>62.4</code>
+📍 Entry: <code>159.47</code> → Stop: <code>158.50</code> → TP: <code>163.98</code>
+⚖️ R:R = 1:4.6
+💡 <i>Uptrend above SMA20/50, buying the pullback to SMA20 toward the 52w high at 163.98.</i>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0833</code> | RSI <code>20.4</code>
+📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.0989</code>
+⚖️ R:R = 1:3.8
+💡 <i>Deeply oversold RSI at the 52w low 1.0800 favors a bounce back to SMA20 1.0989.</i>
+
+🔴 <b>NZD/USD</b> -- Short
+📊 <code>1.8567</code> | RSI <code>79.1</code>
+📍 Entry: <code>1.8600</code> → Stop: <code>1.8700</code> → TP: <code>1.8202</code>
+⚖️ R:R = 1:4.0
+💡 <i>Overbought RSI at the 52w high 1.8600 sets up a pullback toward SMA20 1.8202.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
