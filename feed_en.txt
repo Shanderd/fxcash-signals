@@ -1,17 +1,3 @@
-===1795083195===crypto_expanded
-📊 <i>Market note: almost all majors sit 10-17% below SMA20 - no valid retracement level within the 3% distance cap, so they are skipped.</i>
-
-🔴 <b>TRX/USDT</b> -- Short
-📊 <code>0.3119</code> | RSI <code>37.5</code>
-📍 Entry: <code>0.3137</code> → Stop: <code>0.3249</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.9
-💡 <i>Price is pinned under both SMA20 (0.3137) and SMA50 (0.3249) inside the 0.27-0.38 range, so a bounce into SMA20 offers a low-risk short toward the 52-week low.</i>
-⚠️ Risk: a squeeze above 0.3250 invalidates the structure and opens the range top at 0.38.
-
-<i>Everything else (BTC, ETH, SOL, XRP, ADA, LTC, BCH, UNI) has its nearest level 9%+ away - entries there would violate the distance cap. RSI 14-30 on those names signals oversold conditions, so chasing shorts here is risky.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795165780===forex_expanded
 🔴 <b>USD/CAD</b> -- Short
 📊 <code>1.4322</code> | RSI <code>90.4</code>
@@ -697,3 +683,24 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796413151===stocks_expanded
+🔴 <b>S&amp;P 500</b> -- Short
+📊 <code>7306.81</code> | RSI <code>40.6</code>
+📍 Entry: <code>7358.48</code> → Stop: <code>7415.00</code> → TP: <code>7180.00</code>
+⚖️ R:R = 1:3.2
+💡 <i>Index broke below both SMAs and retest of falling SMA20 offers short entry with 0.7% distance.</i>
+
+🟢 <b>Google</b> -- Long
+📊 <code>285.81</code> | RSI <code>45.1</code>
+📍 Entry: <code>285.30</code> → Stop: <code>278.00</code> → TP: <code>311.36</code>
+⚖️ R:R = 1:3.5
+💡 <i>Price holding just above SMA20 while SMA50 at 311.36 remains the upside magnet.</i>
+
+🔴 <b>Apple</b> -- Short
+📊 <code>345.88</code> | RSI <code>38.0</code>
+📍 Entry: <code>351.17</code> → Stop: <code>358.00</code> → TP: <code>332.00</code>
+⚖️ R:R = 1:2.8
+💡 <i>Price lost SMA20 with weak RSI, bounce into 351.17 resistance keeps the bearish structure intact.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
