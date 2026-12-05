@@ -1,24 +1,3 @@
-===1795165028===forex_expanded
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4328</code> | RSI <code>91.7</code>
-📍 Entry: <code>1.4390</code> → Stop: <code>1.4470</code> → TP: <code>1.4123</code>
-⚖️ R:R = 1:3.3
-💡 <i>RSI 91.7 und Marke am 52w-Hoch deuten auf Umkehr nach unten; Risiko: Überkauf kann länger anhalten.</i>
-
-🔴 <b>GBP/USD</b> -- Short
-📊 <code>1.3101</code> | RSI <code>28.8</code>
-📍 Entry: <code>1.3321</code> → Stop: <code>1.3395</code> → TP: <code>1.3000</code>
-⚖️ R:R = 1:4.3
-💡 <i>Rücksetzer an die SMA20 als Widerstanszone im klaren Abwärtstrend; Risiko: RSI 28.8 überverkauft, Rücksetzer nach oben möglich.</i>
-
-🔴 <b>GBP/JPY</b> -- Short
-📊 <code>208.34</code> | RSI <code>36.7</code>
-📍 Entry: <code>211.09</code> → Stop: <code>212.50</code> → TP: <code>204.29</code>
-⚖️ R:R = 1:4.8
-💡 <i>Preis unter SMA20 und SMA50, Korrektur bis 211.09 als Einstieg Richtung 52w-Tief; Risiko: starke JPY-Überschneidung mit GBP/USD-Setup.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
 ===1795168739===crypto_expanded
 🔴 <b>TRX</b> -- Short
 📊 <code>0.3083</code> | RSI <code>29.5</code>
@@ -819,3 +798,24 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1796496309===crypto_expanded
+🔴 <b>Kryptomarkt-Lage</b> - kein Short-Setups
+📊 <code>BTC 43384</code> | RSI <code>11.8</code> | <code>-50% in 1 Monat</code>
+💡 <i>Alle Coins unter SMA20/SMA50, aber alle Widerstände liegen >3% entfernt - kein Short-Retracement darstellbar.</i>
+
+🟢 <b>Litecoin (LTC)</b> -- Long
+📊 <code>31.82</code> | RSI <code>30.5</code>
+📍 Entry: <code>31.30</code> → Stop: <code>29.50</code> → TP: <code>41.58</code>
+⚖️ R:R = 1:5.7
+💡 <i>Preis testet das 52w-Tief bei 31.30 bei RSI 30.5 - klassisches Retracement-Long an der Extremgrenze.</i>
+⚠️ <i>Risiko: Der Markt ist im freien Fall (BTC -50% in einem Monat, AI-Encryption-Fears) - 52w-Tiefs brechen in solchen Phasen häufig einfach durch.</i>
+
+🟢 <b>Bitcoin Cash (BCH)</b> -- Long
+📊 <code>154.77</code> | RSI <code>24.4</code>
+📍 Entry: <code>150.25</code> → Stop: <code>143.00</code> → TP: <code>202.17</code>
+⚖️ R:R = 1:7.2
+💡 <i>Entry am 52w-Tief 150.25 mit RSI 24.4 deutlich überverkauft, Fernziel SMA20 bei 202.17.</i>
+⚠️ <i>Risiko: BCH verlor heute -10.15% - hohes Abwärtsmomentum, Stop unter 52w-Tief ist Pflicht, Position klein halten.</i>
+
+⚠️ <b>Gesamtmarkt-Warnung:</b> BTC unter 43k, Kaskaden-Verkauf nach AI-Verschlüsselungs-Fund - beide Longs sind rein kontradiktorisch und nur mit engem Risikomanagement (≤1-2% Depot-Risiko).
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
