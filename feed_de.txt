@@ -1,22 +1,3 @@
-===1795168739===crypto_expanded
-🔴 <b>TRX</b> -- Short
-📊 <code>0.3083</code> | RSI <code>29.5</code>
-📍 Entry: <code>0.3139</code> → Stop: <code>0.3243</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:4.2
-💡 <i>Kurs unter SMA20 und SMA50 im Bärenmarkt - Retracement an SMA20 als Widerstand, Ziel 52w-Tief.</i>
-⚠️ <i>RSI 29.5 noch nicht extrem überverkauft, aber Abwärtsdynamik kann an SMA20 bereits abprallen.</i>
-
-🟢 <b>DOT</b> -- Long
-📊 <code>0.6996</code> | RSI <code>14.0</code>
-📍 Entry: <code>0.6900</code> → Stop: <code>0.6700</code> → TP: <code>0.8300</code>
-⚖️ R:R = 1:7.0
-💡 <i>RSI 14 extrem überverkauft an 52w-Unterstützung 0.69 - Chance auf Rückkehr zur SMA20.</i>
-⚠️ <i>Gegen den Abwärtstrend - bricht das 52w-Tief, droht Beschleunigung nach unten.</i>
-
-<i>Gesamtmarkt im Bärenmodus: BlackRock-ETF-Rekordabfluss 541 Mio. USD, BTC unter Mining-Kosten, Fed strafft - Cash ist Position. Keine neuen Longs ohne Bestätigung.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795254032===crypto_expanded
 🔴📉 <b>Krypto-Marktlage 21.11.2026</b>
 
@@ -819,3 +800,31 @@ DXY <code>105.04</code> mit RSI <code>77.0</code> am 52w-Maximum -- USD-Dominanz
 
 ⚠️ <b>Gesamtmarkt-Warnung:</b> BTC unter 43k, Kaskaden-Verkauf nach AI-Verschlüsselungs-Fund - beide Longs sind rein kontradiktorisch und nur mit engem Risikomanagement (≤1-2% Depot-Risiko).
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1796582677===crypto_expanded
+📉 <b>Krypto 07.12.2026</b> -- Extreme-Überverkauf nach Crash
+
+Alle Coins unter SMA20/50, mehrere RSI unter 30, gestern +7-13 % Bounce. Nachrichten bleiben negativ (StanChart BTC-Ziel halbiert, "Crash zeigt kein Ende"), doch die technischen Überverkauf-Signale eröffnen Retracement-Chancen nach oben.
+
+🟢 <b>Bitcoin</b> -- Long
+📊 <code>46,068</code> | RSI <code>18.9</code>
+📍 Entry: <code>45,200</code> → Stop: <code>40,500</code> → TP: <code>57,802</code>
+⚖️ R:R = 1:2.7
+💡 <i>RSI 18.9 zeigt extremen Überverkauf nahe dem 52w-Tief 40,864 -- Bounce-Kandidat zur SMA20.</i>
+💡 <i>Stop unter dem 52w-Tief; bei Bruch droht Abverkauf in unbekanntes Terrain.</i>
+
+🟢 <b>Tron</b> -- Long
+📊 <code>0.2627</code> | RSI <code>20.8</code>
+📍 Entry: <code>0.2580</code> → Stop: <code>0.2475</code> → TP: <code>0.2950</code>
+⚖️ R:R = 1:3.5
+💡 <i>RSI 20.8 und Preis knapp über dem 52w-Tief 0.25 -- engste Base im gesamten Markt.</i>
+💡 <i>Unterschreitung des 52w-Tiefs macht das Long-Setup hinfällig.</i>
+
+🟢 <b>Litecoin</b> -- Long
+📊 <code>34.10</code> | RSI <code>35.9</code>
+📍 Entry: <code>33.50</code> → Stop: <code>31.00</code> → TP: <code>41.08</code>
+⚖️ R:R = 1:3.0
+💡 <i>Preis nur 9 % über dem 52w-Tief 31.29 nach +5.9 % Bounce -- Retracement zur SMA20.</i>
+💡 <i>Bei erneutem Marktdruck könnte der Bounce ein Dead-Cat-Bounce sein.</i>
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
