@@ -1,11 +1,3 @@
-===1795254029===crypto_expanded
-🟢 Market-wide selloff: BTC at 2-year lows, RSI across majors 9-28 - no valid shorts (retracement levels >3% away), so only knife-catch longs at 52w lows.
-
-🟢 <b>XRP</b> -- Long
-📊 <code>0.8922</code> | RSI <code>20.0</code>
-📍 Entry: <code>0.87</code> → Stop: <code>0.83</code> → TP: <code>1.0648</code>
-⚖️ R:R = 1:4.9
-💡 <i>Price sitting right on the 52w low 0.87 with RSI 20, bounce target is SMA20; risk = deep downtrend, a liquidity sweep below 0.87 can accelerate fast.</i>
 ===1795340598===crypto_expanded
 ⚠️ <b>Market overview:</b> Broad crypto capitulation -- most majors at 52w lows with RSI 14-33, all below SMA20/SMA50. Deep oversold bounce setups.
 
@@ -694,4 +686,27 @@ No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, 
 ⚠️ Risk: Correlation with BTC is extreme - if Bitcoin loses 41185, Litecoin's support will not hold either.
 
 ⚠️ <i>Analysis, not signals. Whole market is in capitulation mode (quantum fears, cascading liquidations) - reduce size or stay in cash.</i>
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796571276===crypto_expanded
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>46764.61</code> | RSI <code>21.1</code>
+📍 Entry: <code>45900</code> → Stop: <code>40864</code> → TP: <code>57837</code>
+⚖️ R:R = 1:2.4
+💡 <i>Deep oversold bounce (+8.7%) keeps price far below SMA20 57837, so a pullback toward the 52w-low zone 40864-45900 offers a better entry with TP back at SMA20.</i>
+
+🟢 <b>XRP/USD</b> -- Long
+📊 <code>0.7825</code> | RSI <code>27.9</code>
+📍 Entry: <code>0.7700</code> → Stop: <code>0.6800</code> → TP: <code>1.0840</code>
+⚖️ R:R = 1:3.5
+💡 <i>RSI 27.9 oversold with a +6.3% dead-cat bounce leaves a retracement entry above the 52w low 0.68 as the only defined support, targeting SMA50 1.084.</i>
+
+🟢 <b>TRX/USD</b> -- Long
+📊 <code>0.2624</code> | RSI <code>20.5</code>
+📍 Entry: <code>0.2580</code> → Stop: <code>0.2500</code> → TP: <code>0.2950</code>
+⚖️ R:R = 1:4.6
+💡 <i>Most oversold coin of the group (RSI 20.5) sitting just 4.7% above its 52w low 0.25, with SMA20 0.295 as the realistic recovery target.</i>
+
+Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto rout ("no signs of abating"), so stops sit at 52w lows and a breakdown there invalidates the oversold-bounce thesis.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
