@@ -1,27 +1,3 @@
-===1795427074===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0984</code> | RSI <code>28.0</code>
-📍 Entry: <code>1.0950</code> → Stop: <code>1.0900</code> → TP: <code>1.1114</code>
-⚖️ R:R = 1:3.3
-💡 <i>Price sits at the 52-week low with RSI deeply oversold, so a rebound toward SMA20 is the mean-reversion play.</i>
-⚠️ Risk: <i>Dollar strength is broad and strong - trend continuation can keep the pair pinned at lows.</i>
-
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4319</code> | RSI <code>87.2</code>
-📍 Entry: <code>1.4360</code> → Stop: <code>1.4425</code> → TP: <code>1.4139</code>
-⚖️ R:R = 1:3.4
-💡 <i>RSI at 87.2 while pressing the 52-week high signals exhaustion and a pullback to SMA20.</i>
-⚠️ Risk: <i>Extreme overbought readings can persist - RSI alone does not time the reversal.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.3121</code> | RSI <code>29.3</code>
-📍 Entry: <code>1.3100</code> → Stop: <code>1.3040</code> → TP: <code>1.3307</code>
-⚖️ R:R = 1:3.5
-💡 <i>Pair is testing the 52-week low with RSI oversold, targeting a retracement back to SMA20.</i>
-⚠️ Risk: <i>GBP remains weak versus a rallying dollar, so the downtrend may extend before any bounce.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795430422===crypto_expanded
 🔴 <b>TRX/USDT</b> -- Short
 📊 <code>0.3062</code> | RSI <code>31.9</code>
@@ -707,3 +683,27 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1796683055===forex_expanded
+⚠️ <b>Analysis, not signals.</b> Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0873</code> | RSI <code>33.4</code>
+📍 Entry: <code>1.0800</code> → Stop: <code>1.0760</code> → TP: <code>1.0974</code>
+⚖️ R:R = 1:4.3
+💡 <i>Price presses the 52w minimum at 1.0800 while trading below both SMAs - pullback into that base offers a bounce toward SMA20.</i>
+⚠️ <i>Risk: downtrend is intact below SMA20/SMA50, so a break of 1.0760 opens the way for new lows.</i>
+
+🟢 <b>AUD/USD</b> -- Long
+📊 <code>0.6585</code> | RSI <code>19.5</code>
+📍 Entry: <code>0.6550</code> → Stop: <code>0.6495</code> → TP: <code>0.6698</code>
+⚖️ R:R = 1:2.7
+💡 <i>RSI 19.5 shows deep oversold conditions at the 52w low zone, with SMA20 at 0.6698 as the first magnet.</i>
+⚠️ <i>Risk: heavy bearish momentum below all SMAs means the oversold state can persist if 0.6495 fails.</i>
+
+🔴 <b>GBP/JPY</b> -- Short
+📊 <code>208.20</code> | RSI <code>37.2</code>
+📍 Entry: <code>209.61</code> → Stop: <code>210.60</code> → TP: <code>206.59</code>
+⚖️ R:R = 1:3.0
+💡 <i>Price sits below SMA20 and SMA50 near the 52w low - a bounce into the 209.61 SMA20 cluster is a retracement sell toward the 206.59 extreme.</i>
+⚠️ <i>Risk: 52w low at 206.59 may trigger profit-taking and a double-bottom bounce before the target.</i>
