@@ -1,29 +1,3 @@
-===1795340598===crypto_expanded
-⚠️ <b>Market overview:</b> Broad crypto capitulation -- most majors at 52w lows with RSI 14-33, all below SMA20/SMA50. Deep oversold bounce setups.
-
-🟢 <b>POLKADOT</b> -- Long
-📊 <code>0.6528</code> | RSI <code>14.2</code>
-📍 Entry: <code>0.6400</code> → Stop: <code>0.6150</code> → TP: <code>0.7988</code>
-⚖️ R:R = 1:6.3
-💡 <i>Price sits at 52w low with RSI 14.2 signaling extreme capitulation -- highest-probability mean-reversion zone.</i>
-⚠️ <i>Risk: A clean break below 52w low 0.64 invalidates the support and opens further downside.</i>
-
-🟢 <b>LITECOIN</b> -- Long
-📊 <code>39.44</code> | RSI <code>19.1</code>
-📍 Entry: <code>38.91</code> → Stop: <code>37.00</code> → TP: <code>47.70</code>
-⚖️ R:R = 1:4.6
-💡 <i>Price hovers just 1.3% above 52w low with RSI 19.1, while SMA20 at 47.70 offers a realistic mean-reversion target.</i>
-⚠️ <i>Risk: Continued selling pressure below the 52w low 38.91 confirms the downtrend has no floor yet.</i>
-
-🔴 <b>TRON</b> -- Short
-📊 <code>0.3043</code> | RSI <code>26.8</code>
-📍 Entry: <code>0.3125</code> → Stop: <code>0.3230</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:4.0
-💡 <i>Bearish structure below both SMAs with a bounce into SMA20 0.3125 offering a clean short entry before continuation toward 52w low.</i>
-⚠️ <i>Risk: RSI 26.8 is nearing oversold territory -- a broader crypto bounce could squeeze the short above SMA50 0.3230.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <b>fxcash.net</b>
 ===1795427074===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0984</code> | RSI <code>28.0</code>
@@ -710,3 +684,26 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796670264===crypto_expanded
+⚠️ <b>Analysis, not signals.</b> Market-wide capitulation: most majors below both SMAs with RSI in deep oversold territory.
+
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>47559.53</code> | RSI <code>23.4</code>
+📍 Entry: <code>46500</code> → Stop: <code>43000</code> → TP: <code>56952</code> (SMA20)
+⚖️ R:R = 1:3.0
+💡 <i>Pattern: RSI 23.4 with reports of "every bottom signal flashing" suggests seller exhaustion, first rebound target is the distant SMA20; Risk: break of 52w low 40864 opens a new leg down.</i>
+
+🟢 <b>TRX/USD</b> -- Long
+📊 <code>0.2662</code> | RSI <code>19.9</code>
+📍 Entry: <code>0.2600</code> → Stop: <code>0.2480</code> → TP: <code>0.2930</code> (SMA20)
+⚖️ R:R = 1:2.75
+💡 <i>Pattern: extreme RSI 19.9 with price sitting just above the 52w low 0.25 favours a mean-reversion bounce to SMA20; Risk: loss of 0.2500 support invalidates the setup.</i>
+
+🟢 <b>ETH/USD</b> -- Long
+📊 <code>1457.58</code> | RSI <code>28.0</code>
+📍 Entry: <code>1420.00</code> → Stop: <code>1340.00</code> → TP: <code>1624.46</code> (SMA20)
+⚖️ R:R = 1:2.55
+💡 <i>Pattern: oversold RSI 28.0 with price 20% below SMA20 sets up a technical retracement toward the mean; Risk: a close below 1340 re-tests the 52w low 1245.52.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
