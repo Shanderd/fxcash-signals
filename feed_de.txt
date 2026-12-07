@@ -1,28 +1,3 @@
-===1795426426===forex_expanded
-🟡 <b>USD/CAD</b> -- Short
-🔴 <b>USD/CHF</b> -- Short
-🟢 <b>EUR/JPY</b> -- Long
-
-📊 <code>1.4319</code> | RSI <code>87.3</code>
-📍 Entry: <code>1.4380</code> → Stop: <code>1.4455</code> → TP: <code>1.4132</code>
-⚖️ R:R = 1:3.3
-💡 <i>Kurs am 52w-Hoch 1.44 bei massiv überkauftem RSI 87.3, Retracement-Short an die Marke 1.4380 Richtung SMA50.</i>
-⚠️ <i>Risiko: RSI 87.3 ist extrem - Trend kann kurzfristig weiterlaufen, Stop eng halten.</i>
-
-📊 <code>0.8387</code> | RSI <code>76.0</code>
-📍 Entry: <code>0.8398</code> → Stop: <code>0.8448</code> → TP: <code>0.8280</code>
-⚖️ R:R = 1:2.4
-💡 <i>Preis am 52w-Maximum 0.84 mit überkauftem RSI 76.0, Ziel ist der SMA50 bei 0.8280.</i>
-⚠️ <i>Risiko: Starker USD-Momentum laut Nachrichten kann Widerstand 0.84 brechen.</i>
-
-📊 <code>174.772</code> | RSI <code>35.4</code>
-📍 Entry: <code>173.90</code> → Stop: <code>172.80</code> → TP: <code>176.30</code>
-⚖️ R:R = 1:2.2
-💡 <i>Kurs direkt am 52w-Tief 173.53, Long-Einstieg an der Retracement-Zone Richtung SMA20.</i>
-⚠️ <i>Risiko: Übergeordneter Abwärtstrend unter SMA20/SMA50 bleibt bestehen.</i>
-
-⚠️ <i>Alle Paare aktuell im USD-Strecke -- Korrelation beachten, keine Überhäufung. Keine Anlageberatung.</i>
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795430422===crypto_expanded
 🔴 <b>TRX/USDT</b> -- Short
 📊 <code>0.3062</code> | RSI <code>31.9</code>
@@ -832,3 +807,29 @@ Alle Coins unter SMA20/50, mehrere RSI unter 30, gestern +7-13 % Bounce. Nachric
 ⚠️ Risiko: Rekordjagd kann ohne Rücksicht weiterlaufen.
 
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1796687285===crypto_expanded
+⚠️ <b>Krypto-Marktlage 08.12.2026</b>: Fast alle Coins unter SMA20 und SMA50, mehrere mit RSI &lt; 30 - breite Überverkauft-Situation, Trend weiter abwärts. Nachrichtenlage gemischt (Chamath „Short Crypto" vs. Binance beruhigt Quantum-Sorgen).
+
+🔴 <b>BCH</b> -- Short
+📊 <code>186.37</code> | RSI <code>43.8</code>
+📍 Entry: <code>190.00</code> → Stop: <code>199.63</code> → TP: <code>149.82</code>
+⚖️ R:R = 1:4.2
+💡 <i>+3,22% Erholungsbounce in Abwärtsstruktur unter SMA20/50 - Retracement-Short mit Fernziel am 52w-Tief.</i>
+⚠️ Risiko: Gegen den Bounce, Bruch über SMA20 199,63 negiert das Setup.
+
+🔴 <b>UNI</b> -- Short
+📊 <code>3.9212</code> | RSI <code>29.4</code>
+📍 Entry: <code>4.00</code> → Stop: <code>4.57</code> → TP: <code>2.33</code>
+⚖️ R:R = 1:2.9
+💡 <i>Schwächstes Momentum des Sektors (-2,20%) mit Preis unter beiden SMAs - Fortsetzung Richtung 52w-Tief.</i>
+⚠️ Risiko: Stop liegt ~14% über Entry, weil nur der SMA20 als echtes Widerstandslevel dient.
+
+🟢 <b>TRX</b> -- Long
+📊 <code>0.2660</code> | RSI <code>19.7</code>
+📍 Entry: <code>0.2620</code> → Stop: <code>0.2490</code> → TP: <code>0.2929</code>
+⚖️ R:R = 1:2.4
+💡 <i>RSI 19,7 ist der tiefste Wert aller Coins bei nur ~6% Abstand zum 52w-Tief 0,25 - überverkaufte Gegenreaktion zum SMA20.</i>
+⚠️ Risiko: Klares Anti-Trend-Long, nachhaltig unter 0,25 fällt das Setup.
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
