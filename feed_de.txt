@@ -1,13 +1,3 @@
-===1795254032===crypto_expanded
-🔴📉 <b>Krypto-Marktlage 21.11.2026</b>
-
-<i>BTC unter 56k, breite Kapitulation - RSI 9-28 bei fast allen Coins. Long-Setups nur als Retracement an echten Supports, Distanz max. 3%.</i>
-
-🟢 <b>XRP</b> -- Long
-📊 <code>0.8917</code> | RSI <code>20.0</code>
-📍 Entry: <code>0.8700</code> → Stop: <code>0.8450</code> → TP: <code>1.0648</code>
-⚖️ R:R = 1:7.8
-💡 <i>Retracement an das 52w-Tief 0.87 bei stark oversoldem RSI, Ziel zurück an die SMA20.</i>
 ===1795340563===crypto_expanded
 🔴🟡🟢 Krypto-Scan 22.11.2026 -- Alle Top-Coins unter SMA20/SMA50, massiv überverkauft. Retracement-Setups an Extrem-Supports:
 
@@ -828,3 +818,18 @@ Alle Coins unter SMA20/50, mehrere RSI unter 30, gestern +7-13 % Bounce. Nachric
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796661481===forex_expanded
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0871</code> | RSI <code>33.0</code>
+📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.1121</code>
+⚖️ R:R = 1:6.4
+💡 <i>Preis am 52-Wochen-Tief 1.08, Long auf Rücksetzer an diese Marke mit Fernziel SMA50. Risiko: Dollar stark (DXY an 21-Monats-Hoch), Trend ist abwärts gerichtet.</i>
+
+🔴 <b>NZD/USD</b> -- Short
+📊 <code>1.8524</code> | RSI <code>73.0</code>
+📍 Entry: <code>1.8600</code> → Stop: <code>1.8700</code> → TP: <code>1.7944</code>
+⚖️ R:R = 1:6.6
+💡 <i>RSI überkauft am 52-Wochen-Hoch, Short per Korrektur nach oben auf die 1.86. Risiko: Aufwärtsmomentum intakt über beiden SMAs - Reversal-Setup gegen den Trend.</i>
+
+⚠️ <i>Analyse, keine Signale. RSI-Extreme an 52w-Marken deuten auf mögliche Umkehr hin - Positionen klein halten.</i>
+💡 <i>Cashback bei jedem Trade → </i><a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
