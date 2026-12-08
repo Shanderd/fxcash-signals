@@ -1,20 +1,3 @@
-===1795552918===crypto_expanded
-📊 <b>Krypto-Update 25.11.2026</b>
-
-Breiter Ausverkauf -- BTC unter 60k (China-Zollbedrohung), alle Coins unter SMA20/SMA50. RSI extrem überverkauft: BTC <code>17.6</code>, DOT <code>19.8</code> -- Vorsicht vor Gegenbewegungen.
-
-Nur <b>1 valides Setup</b>: Alle anderen Coins sind >3% von guten Retracement-Levels entfernt.
-
-🔴 <b>TRX</b> -- Short
-📊 <code>0.3077</code> | RSI <code>36.3</code>
-📍 Entry: <code>0.3113</code> → Stop: <code>0.3219</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.9
-💡 <i>TRX fällt am stabilsten (-0.6%) und bleibt unter SMA20/SMA50 -- Pullback an SMA20 als Short-Einstieg zum 52w-Tief.</i>
-
-⚠️ BTC, ETH, SOL, ADA, DOT u.a. übersprungen -- kein Level innerhalb 3% Distanz zum aktuellen Preis.
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 Cashback bei jedem Trade → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1795564271===commodities
 🟢 <b>Gold</b> -- Long
 📊 <code>3.554,80</code> | RSI <code>23.4</code> | SMA20 <code>3.896,82</code> | SMA50 <code>4.081,29</code>
@@ -830,3 +813,28 @@ DXY bei <code>104.89</code> nahe 52w-Hoch <code>105.31</code>, RSI <code>69.0</c
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796735544===stocks_expanded
+⚠️ <b>Marktlage 08.12.2026</b> - US-Indizes unter SMA20/SMA50, Fed-Sitzung im Fokus. Keine Empfehlungen ohne eigenes Risikomanagement.
+
+🟢 <b>Google</b> -- Long
+📊 <code>287.75</code> | RSI <code>52.2</code>
+📍 Entry: <code>285.43</code> (SMA20) → Stop: <code>278.00</code> → TP: <code>310.23</code> (SMA50)
+⚖️ R:R = 1:3.3
+💡 <i>Preis hält über SMA20 und bildet Ausbruch über die Marke 285 zurück, Ziel ist die SMA50 bei 310.23.</i>
+⚠️ Risiko: Kurs unter 278.00 verletzt die SMA20-Struktur und macht das Long-Setup zunichte.
+
+🔴 <b>FTSE 100</b> -- Short
+📊 <code>10966.45</code> | RSI <code>71.6</code>
+📍 Entry: <code>11025.61</code> (52w-Hoch) → Stop: <code>11100.00</code> → TP: <code>10722.83</code> (SMA20)
+⚖️ R:R = 1:4.1
+💡 <i>RSI überkauft und Kurs direkt am 52-Wochen-Hoch 11025.61, dort liegt das Retracement-Entry für die Korrektur zur SMA20.</i>
+⚠️ Risiko: RSI über 70 kann lange hochlaufen - Bruch über 11100.00 negiert die Umkehrthese.
+
+🟢 <b>DAX</b> -- Long
+📊 <code>25832.17</code> | RSI <code>51.3</code>
+📍 Entry: <code>25732.02</code> (SMA20) → Stop: <code>25450.00</code> (unter SMA50) → TP: <code>27001.67</code> (52w-Hoch)
+⚖️ R:R = 1:4.5
+💡 <i>Einzig großer Index über SMA20 und SMA50, Rücksetzer an die SMA20 liefert das Long-Entry zum 52w-Hoch.</i>
+⚠️ Risiko: Kurs unter SMA50 (25619.66) schwächt den Aufwärtstrend deutlich.
+
+💡 <i>Cashback bei jedem Trade →</i> <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
