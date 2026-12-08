@@ -1,14 +1,3 @@
-===1795554285===stocks_expanded
-🟢 <b>[Apple]</b> -- Long
-📊 <code>354.07</code> | RSI <code>54.3</code>
-📍 Entry: <code>348.08</code> → Stop: <code>342.58</code> → TP: <code>360.83</code>
-⚖️ R:R = 1:2.3
-💡 <i>Price holds above SMA20/SMA50 with a clean pullback entry into SMA20, but it trades at the 52w high zone, so reversal risk is elevated.</i>
-
-<i>Only one setup met all criteria today: for most instruments (Nasdaq, Microsoft, JPMorgan, DAX, FTSE 100, Google, Amazon) retracement levels sit more than 2% away, and Tesla has no real TP level keeping R:R within 1:8.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795575527===commodities
 🟢 <b>GOLD</b> -- Long (mixed signal: price below SMA50)
 📊 <code>3556.30</code> | RSI <code>20.1</code>
@@ -702,3 +691,27 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796749582===crypto_expanded
 ⚠️ <b>Market note:</b> broad crypto breakdown - all coins below SMA20/SMA50, BTC RSI 23.2. Key retracement levels sit 4-8% away, so entries below are <i>watch levels only</i>, beyond the standard 3% distance limit.
+===1796749859===stocks_expanded
+🟢 <b>Meta (META)</b> -- Long
+📊 <code>664.39</code> | RSI <code>60.3</code>
+📍 Entry: <code>658.62</code> → Stop: <code>623.82</code> → TP: <code>779.82</code>
+⚖️ R:R = 1:3.5
+💡 <i>Price holds above both SMAs with momentum intact, a pullback to SMA50 offers a discount entry toward the 52w high.</i>
+⚠️ <i>Risk: rejection at the 770-780 supply zone can trigger fast profit-taking.</i>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8310.46</code> | RSI <code>59.6</code>
+📍 Entry: <code>8210.75</code> → Stop: <code>8044.48</code> → TP: <code>8755.03</code>
+⚖️ R:R = 1:3.3
+💡 <i>Index is above both SMAs and mid-range in RSI, a retest of SMA20 keeps the uptrend structure valid toward the 52w high.</i>
+⚠️ <i>Risk: a close below SMA50 would negate the bullish setup.</i>
+
+🔴 <b>FTSE 100</b> -- Short
+📊 <code>10951.74</code> | RSI <code>70.5</code>
+📍 Entry: <code>11025.61</code> → Stop: <code>11125.00</code> → TP: <code>10722.10</code>
+⚖️ R:R = 1:3.0
+💡 <i>RSI overbought with price pressing the 52w high suggests exhaustion, a bounce into that extreme favors a mean-reversion move back to SMA20.</i>
+⚠️ <i>Risk: strong momentum can break the 52w high and extend the rally despite overbought conditions.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
