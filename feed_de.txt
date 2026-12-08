@@ -1,16 +1,3 @@
-===1795430422===crypto_expanded
-🔴 <b>TRX/USDT</b> -- Short
-📊 <code>0.3062</code> | RSI <code>31.9</code>
-📍 Entry: <code>0.3118</code> → Stop: <code>0.3224</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.9
-💡 <i>Kurs unter SMA20/50, Retracement an SMA20 als Widerstand, Ziel 52w-Tief 0.27.</i>
-
-⚠️ <b>Marktlage:</b> Gesamter Krypto-Sektor unter SMA20 und SMA50, zahlreiche RSI &lt; 25 (BTC 18.3, LTC 17.9, DOT 20.1). News melden Kursgewinne bei MSTR/BTC um 61K und XRP-Support 0.90 -- kurzfristiger Rebound möglich, Trend bleibt abwärts.
-
-🔎 <b>Keine weiteren Setups:</b> Bei BTC (61.335, SMA20 68.519), ETH (1.720, SMA20 1.947), SOL (72,21, SMA20 79,07), ADA, LINK, DOT, UNI, LTC, BCH, AVAX, DOGE, XRP liegt das nächste technische Level (SMA20/52w) mehr als 3% vom aktuellen Kurs entfernt -- kein sauberes Retracement-Entry möglich.
-
-⚠️ <i>Analysen, keine Anlageberatung. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1795538950===forex_expanded
 🔴 <b>USD/CAD</b> -- Short
 📊 <code>1.4318</code> | RSI <code>86.4</code>
@@ -833,3 +820,19 @@ Alle Coins unter SMA20/50, mehrere RSI unter 30, gestern +7-13 % Bounce. Nachric
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796703128===commodities
+🟢 <b>Gold</b> -- Long
+📊 <code>3811.70</code> | RSI <code>47.2</code>
+📍 Entry: <code>3748.74</code> → Stop: <code>3700.00</code> → TP: <code>3965.85</code>
+⚖️ R:R = 1:4.5
+💡 <i>Gemischtes Signal: Retracement an SMA20 mit Fed-Sitzung als Katalysator, doch Preis unter SMA50 bleibt Risiko für die Fortsetzung nach oben.</i>
+
+🟢 <b>Silber</b> -- Long
+📊 <code>46.09</code> | RSI <code>47.1</code>
+📍 Entry: <code>45.29</code> → Stop: <code>44.00</code> → TP: <code>51.81</code>
+⚖️ R:R = 1:5.0
+💡 <i>Gemischtes Signal: Retracement an SMA20 nach +3.26%-Impuls mit Gold-Rallye als Katalysator, jedoch schwächt der Abstand zur SMA50 bei <code>51.81</code> die Long-These.</i>
+
+⚠️ <b>Brent</b> - kein Signal: SMA20-Einstieg bei <code>92.93</code> liegt über <code>2%</code> vom aktuellen Preis entfernt.
+
+<i>Analyse, keine Anlageberatung. Risikomanagement beachten.</i>
