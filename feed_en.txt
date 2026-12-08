@@ -1,20 +1,3 @@
-===1795575527===commodities
-🟢 <b>GOLD</b> -- Long (mixed signal: price below SMA50)
-📊 <code>3556.30</code> | RSI <code>20.1</code>
-📍 Entry: <code>3503.00</code> → Stop: <code>3440.00</code> → TP: <code>3872.40</code>
-⚖️ R:R = 1:5.9
-💡 <i>Double support at 52w low <code>3502.90</i> with deeply oversold RSI <code>20.1</i> and negative momentum of <code>-0.16%</i> keeps sentiment weak, while new high-grade drilling headlines may support prices - <i>risk: breakdown below the 52w low could accelerate the decline.</i></i>
-
-🟢 <b>SILVER</b> -- Long (mixed signal: price below SMA50)
-📊 <code>40.665</code> | RSI <code>20.9</code>
-📍 Entry: <code>40.44</code> → Stop: <code>39.20</code> → TP: <code>48.06</code>
-⚖️ R:R = 1:6.1
-💡 <i>Price sits right on the 52w low <code>40.44</i> with RSI <code>20.9</i> deeply oversold, and the upcoming Precious Metals investor conference could spark interest - <i>risk: a close below <code>40.44</i> invalidates the support and opens further downside.</i></i>
-
-<i>Brent: no valid setup - nearest levels (SMA20 <code>96.56</i>) are more than 2% away from price <code>87.69</i>, and RSI <code>29.7</i> after a <code>-4.06%</i> drop raises rebound risk. Skipping.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a></code></code></code></code></code></code></code></code></code></code>
 ===1795626347===crypto_expanded
 🔴 <b>TRX/USD</b> -- Short
 📊 <code>0.3033</code> | RSI <code>33.1</code>
@@ -715,3 +698,20 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796750188===commodities
+🟢 <b>Gold</b> -- Long (mixed signal)
+📊 <code>3794.90</code> | RSI <code>46.3</code>
+📍 Entry: <code>3747.90</code> → Stop: <code>3700.00</code> → TP: <code>3965.51</code>
+⚖️ R:R = 1:4.5
+💡 <i>Price holds above SMA20 with retracement entry as dip-buying interest emerges after gold's steep decline, though price below SMA50 confirms broader downtrend risk.</i>
+
+🔴 <b>Silver</b> -- Short
+📊 <code>45.16</code> | RSI <code>44.7</code>
+📍 Entry: <code>45.24</code> → Stop: <code>46.50</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:4.1
+💡 <i>Silver rejects SMA20 while staying below both moving averages as gold's 30% plunge pressures the precious metals complex, though neutral RSI near 45 limits strong bearish momentum.</i>
+
+<b>Brent</b> <code>89.85</code> - no signal, SMA20 entry zone is <code>3.4%</code> away, exceeding the <code>2%</code> limit.
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
