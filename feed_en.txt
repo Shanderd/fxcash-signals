@@ -1,16 +1,3 @@
-===1795430422===crypto_expanded
-🔴 <b>TRX/USDT</b> -- Short
-📊 <code>0.3062</code> | RSI <code>31.9</code>
-📍 Entry: <code>0.3118</code> → Stop: <code>0.3224</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.9
-💡 <i>Kurs unter SMA20/50, Retracement an SMA20 als Widerstand, Ziel 52w-Tief 0.27.</i>
-
-⚠️ <b>Marktlage:</b> Gesamter Krypto-Sektor unter SMA20 und SMA50, zahlreiche RSI &lt; 25 (BTC 18.3, LTC 17.9, DOT 20.1). News melden Kursgewinne bei MSTR/BTC um 61K und XRP-Support 0.90 -- kurzfristiger Rebound möglich, Trend bleibt abwärts.
-
-🔎 <b>Keine weiteren Setups:</b> Bei BTC (61.335, SMA20 68.519), ETH (1.720, SMA20 1.947), SOL (72,21, SMA20 79,07), ADA, LINK, DOT, UNI, LTC, BCH, AVAX, DOGE, XRP liegt das nächste technische Level (SMA20/52w) mehr als 3% vom aktuellen Kurs entfernt -- kein sauberes Retracement-Entry möglich.
-
-⚠️ <i>Analysen, keine Anlageberatung. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1795538955===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0969</code> | RSI <code>23.4</code>
@@ -707,3 +694,27 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 ⚖️ R:R = 1:3.0
 💡 <i>Price sits below SMA20 and SMA50 near the 52w low - a bounce into the 209.61 SMA20 cluster is a retracement sell toward the 206.59 extreme.</i>
 ⚠️ <i>Risk: 52w low at 206.59 may trigger profit-taking and a double-bottom bounce before the target.</i>
+===1796689426===stocks_expanded
+🟢 <b>Google</b> -- Long
+📊 <code>287.75</code> | RSI <code>52.2</code>
+📍 Entry: <code>285.43</code> → Stop: <code>281.50</code> → TP: <code>310.23</code>
+⚖️ R:R = 1:6.3
+💡 <i>Price reclaimed SMA20 and holds above it, pullback into SMA20 as retest of broken resistance-turned-support targets SMA50.</i>
+⚠️ Risk: rejection below SMA20 cancels the reclaim and exposes the 52w low zone.
+
+🟢 <b>Apple</b> -- Long
+📊 <code>349.46</code> | RSI <code>46.2</code>
+📍 Entry: <code>344.87</code> → Stop: <code>341.00</code> → TP: <code>360.83</code>
+⚖️ R:R = 1:4.1
+💡 <i>Higher-low structure above SMA50 continues, dip into SMA50 seeks a demand reaction toward the 52w high.</i>
+⚠️ Risk: price is close to the 52w high - reversal risk elevated at the target.
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8346.75</code> | RSI <code>49.8</code>
+📍 Entry: <code>8203.49</code> → Stop: <code>8100.00</code> → TP: <code>8755.03</code>
+⚖️ R:R = 1:5.3
+💡 <i>Index trades above both SMAs with neutral momentum, retracement to SMA20 offers a trend-continuation entry toward the 52w high.</i>
+⚠️ Risk: loss of SMA20 puts SMA50 back in play and invalidates the bullish bias.
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
