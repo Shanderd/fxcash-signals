@@ -1,17 +1,3 @@
-===1795541474===crypto_expanded
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-
-🔴 <b>TRX/USD</b> -- Short
-📊 <code>0.3074</code> | RSI <code>36.1</code>
-📍 Entry: <code>0.3113</code> → Stop: <code>0.3219</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.9
-💡 <i>Price is capped under both SMAs in a steady downtrend, so a bounce into the falling SMA20 (0.3113) is the cleanest short re-entry.</i>
-⚠️ <i>Risk: the whole market is deeply oversold (BTC RSI 17.9, DOT 20.2), so a coordinated bounce could sweep above SMA50.</i>
-
-<i>Other coins are skipped: nearest real levels (52w lows or SMA20) sit 5-20% away from price - beyond the 3% retracement limit, so no valid entries on BTC, ETH, SOL, XRP, DOT, LTC.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795550500===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0969</code> | RSI <code>23.4</code>
@@ -713,4 +699,25 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 <b>Brent</b> -- no signal: SMA20 entry sits <code>3.7%</code> above price, beyond the <code>2%</code> retracement limit.
 
 ⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796749244===forex_expanded
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.3009</code> | RSI <code>28.7</code>
+📍 Entry: <code>1.2900</code> → Stop: <code>1.2840</code> → TP: <code>1.3114</code>
+⚖️ R:R = 1:3.6
+💡 <i>Price sits at the 52w low with RSI deep in oversold territory, so a dip into 1.2900 support offers a pullback entry toward SMA20 - risk is a fresh 52w low as the dollar stays strong into the Fed.</i>
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.8551</code> | RSI <code>67.0</code>
+📍 Entry: <code>0.8600</code> → Stop: <code>0.8655</code> → TP: <code>0.8410</code>
+⚖️ R:R = 1:3.5
+💡 <i>Price presses into the 52w high 0.86 with RSI near 67, so a bounce to that ceiling gives a short entry back toward SMA20 - risk is an extended USD breakout on Fed/DXY strength.</i>
+
+🟢 <b>AUD/USD</b> -- Long
+📊 <code>0.6574</code> | RSI <code>17.9</code>
+📍 Entry: <code>0.6550</code> → Stop: <code>0.6500</code> → TP: <code>0.6681</code>
+⚖️ R:R = 1:2.6
+💡 <i>RSI at 17.9 marks extreme exhaustion below the 52w floor, so a small push to 0.6550 gives a pullback buy toward SMA20 - risk is further capitulation while the broad USD uptrend persists.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
