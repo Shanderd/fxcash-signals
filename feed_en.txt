@@ -1,15 +1,3 @@
-===1795626347===crypto_expanded
-🔴 <b>TRX/USD</b> -- Short
-📊 <code>0.3033</code> | RSI <code>33.1</code>
-📍 Entry: <code>0.3106</code> → Stop: <code>0.3213</code> → TP: <code>0.27</code>
-⚖️ R:R = 1:3.8
-💡 <i>Price below SMA20 and SMA50, bounce into the 20-day average at 0.3106 offers a short entry with the 50-day at 0.3213 as invalidation and the 52-week low at 0.27 as the single target.</i>
-⚠️ <i>Risk: the whole crypto complex is deeply oversold (BTC RSI 16.1, ETH 22.9) - a violent relief bounce can squeeze shorts, so size conservatively.</i>
-
-<b>Note:</b> the rest of the market (BTC, ETH, SOL, ADA, DOGE, AVAX, LINK, LTC, BCH, UNI) sits 4-23% away from any usable SMA/52w level - beyond the 3% retracement limit, so no setups there. Bitcoin Dominance below 60% and Nasdaq down 4% keep risk appetite fragile - cash is a position too.
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795633347===forex_expanded
 📊 <b>FOREX REVIEW - 26.11.2026</b>
 
@@ -715,3 +703,30 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1796829955===stocks_expanded
+⚠️ <b>Marktüberblick 09.12.2026</b> -- Fed-Meeting-Wochen: Volatilität erwartet
+
+🟢 <b>DAX</b> -- Long
+📊 <code>26032.30</code> | RSI <code>57.9</code>
+📍 Entry: <code>25700</code> → Stop: <code>25550</code> → TP: <code>26500</code>
+⚖️ R:R = 1:5.3
+💡 <i>Starker Aufwärtstrend über SMA20 und SMA50 mit gesundem RSI. Break unter SMA50 bei 25635 würde Setup invalidieren.</i>
+
+🟢 <b>Amazon</b> -- Long
+📊 <code>259.25</code> | RSI <code>44.1</code>
+📍 Entry: <code>258.25</code> → Stop: <code>253.00</code> → TP: <code>287.00</code>
+⚖️ R:R = 1:5.5
+💡 <i>Über SMA20 und SMA50 mit Neutral-RSI, Ziel am 52w-Hoch. Fehlender Trendimpuls -- Seitwärtsphase möglich.</i>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8378.79</code> | RSI <code>67.4</code>
+📍 Entry: <code>8213</code> → Stop: <code>8020</code> → TP: <code>8750</code>
+⚖️ R:R = 1:2.8
+💡 <i>Aufwärtstrend über beiden SMAs mit Ziel am 52w-Hoch. RSI bei 67.4 erhöht -- Korrekturgefahr vor Zielerreichung.</i>
+
+⚠️ <b>FTSE 100</b> bei RSI <code>79.9</code> direkt am 52w-Hoch <code>11025.60</code> -- extreme Umkehrgefahr!
+⚠️ <b>Microsoft</b> und <b>NVIDIA</b> tief unter beiden SMAs -- keine Retracement-Levels im 2%-Radius verfügbar.
+
+<i>Analyse, keine Signale. Risikomanagement beachten!</i>
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
