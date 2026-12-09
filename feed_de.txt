@@ -1,27 +1,3 @@
-===1795619840===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0940</code> | RSI <code>21.2</code>
-📍 Entry: <code>1.0900</code> → Stop: <code>1.0850</code> → TP: <code>1.1207</code>
-⚖️ R:R = 1:6.1
-💡 <i>Preis am 52w-Tief (1.09) mit RSI 21.2 klar überverkauft, Chance auf Rücklauf zur SMA50.</i>
-⚠️ <i>Gegen den Abwärtstrend unter SMA20/SMA50 - Stop unbedingt unter 1.09 halten.</i>
-
-🟢 <b>AUD/USD</b> -- Long
-📊 <code>0.6581</code> | RSI <code>10.3</code>
-📍 Entry: <code>0.6530</code> → Stop: <code>0.6450</code> → TP: <code>0.6941</code>
-⚖️ R:R = 1:5.1
-💡 <i>RSI 10.3 an der 52w-Marke 0.65 zeigt extreme Erschöpfung, Ziel ist die SMA50.</i>
-⚠️ <i>Reiner Mean-Reversion-Trade gegen den starken Abwärtstrend - kein Nachkauf bei Bruch der 0.65.</i>
-
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4239</code> | RSI <code>75.3</code>
-📍 Entry: <code>1.4350</code> → Stop: <code>1.4420</code> → TP: <code>1.4148</code>
-⚖️ R:R = 1:2.9
-💡 <i>RSI 75.3 an der 52w-Obergrenze 1.44 - Retracement-Short Richtung SMA50.</i>
-⚠️ <i>Dollar-Stärke vor PCE-Daten kann Hoch brechen; erst bei Erreichen des Entry-Levels handeln.</i>
-
-⚠️ <i>Analyse, keine Signale. Positionsgröße und Risikomanagement beachten - Korrelation der USD-Paare bedenken.</i>
-💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1795629212===stocks_expanded
 ⚠️ <b>Marktlage:</b> Breiter Verkaufsdruck, Tech unter Druck, neue Zölle belasten die Stimmung. Nur 2 Setups erfüllen alle Distanz- und R:R-Kriterien.
 
@@ -838,3 +814,24 @@ DXY bei <code>104.89</code> nahe 52w-Hoch <code>105.31</code>, RSI <code>69.0</c
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1796829174===forex_expanded
+🟢 <b>USD/CHF</b> -- Long
+📊 <code>0.8535</code> | RSI <code>62.7</code>
+📍 Entry: <code>0.8423</code> (SMA20) → Stop: <code>0.8350</code> → TP: <code>0.8600</code> (52w MAX)
+⚖️ R:R = 1:2.4
+💡 <i>Kurs über SMA20/SMA50, Kurs an 52w-Maximum hält USD-CHF-Long-Trend - Distanz zum Entry nur 1.3%. Risiko: RSI 62.7 und Nähe zum 52w-Maximum erhöhen Umkehrgefahr.</i>
+
+🔴 <b>EUR/USD</b> -- Short
+📊 <code>1.0891</code> | RSI <code>39.0</code>
+📍 Entry: <code>1.0940</code> (SMA20) → Stop: <code>1.1000</code> → TP: <code>1.0800</code> (52w MIN)
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20/SMA50 an 52w-Tief, Retracement-Short an fallendem SMA20 - Distanz nur 0.45%. Risiko: RSI 39 nahe Überverkauf und Kurs direkt am 52w-Minimum.</i>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.3059</code> | RSI <code>40.3</code>
+📍 Entry: <code>1.3099</code> (SMA20) → Stop: <code>1.3160</code> → TP: <code>1.2900</code> (52w MIN)
+⚖️ R:R = 1:3.3
+💡 <i>Kurs unter SMA20/SMA50 nahe 52w-Tief, Retracement-Short an SMA20 im Abwärtstrend - Distanz 0.31%. Risiko: DXY hält 104.81, GBP/USD testet bereits 1.3022 - bärische Nachrichten eingepreist.</i>
+
+⚠️ <i>Reine Analyse, keine Anlageberatung. Positionen nur mit klarem Risikomanagement.</i>
+💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
