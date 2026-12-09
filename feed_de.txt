@@ -1,17 +1,3 @@
-===1795649704===commodities
-🔎 <b>Marktüberblick Rohstoffe 26.11.2026</b> - <i>Keine gültigen Setups, Entry-Regel (max. 2% Distanz) für alle drei Instrumente verletzt.</i>
-
-🥇 <b>Gold</b> 📉 <code>3601.70</code> | RSI <code>23.5</code> ⚠️ überverkauft
-<i>SMA20 <code>3874.68</code> liegt <code>7.6%</code> über dem Kurs → Retracement-Entry unmöglich, nur <code>2.8%</code> über dem 52w-Tief <code>3502.90</code>, Momentum eindeutig abwärts - kein Long ohne Bodenbildung, kein Short mehr nach so starkem Rückgang.</i>
-
-🛢️ <b>Brent</b> 📉 <code>90.57</code> | RSI <code>33.3</code>
-<i>SMA20 <code>96.70</code> ist <code>6.8%</code> entfernt, Preis unter SMA20 und SMA50 → Fortsetzungstrend ohne handelbare Korrektur, <i>Ölpreisverfall stützt Aktienmarkt und drückt Benzinpreise unter <code>$4</code></i>, Zielzone bei <code>85.75</code> (52w-Tief-Kluster) bleibt Beobachtungspunkt.</i>
-
-🥈 <b>Silber</b> 📉 <code>41.61</code> | RSI <code>24.3</code> ⚠️ überverkauft
-<i>SMA20 <code>48.11</code> ist <code>15.6%</code> entfernt, nur <code>2.3%</code> über dem 52w-Tief <code>40.66</code> → totale Trendzerstörung, <i>Spannung Gold/Silber-Ratio auf Rekordniveau, Erholung nur nach V-Form-Reversal vom <code>40.66</code> denkbar</i>, blindes Bottom-Fishing zu gefährlich.</i>
-
-⚠️ <b>Fazit:</b> Alle drei Metalle/Energieträger laufen stärker abwärts als jede gesunde Korrektur - nächste potenzielle Retracement-Zonen sind <code>3874</code> (Gold), <code>96.70</code> (Brent), <code>48.11</code> (Silber), jeweils außerhalb der 2%-Regel. <i>Analyse, keine Signale - Risikomanagement beachten.</i>
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1795704089===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0985</code> | RSI <code>28.0</code>
@@ -825,3 +811,29 @@ Alle Coins unter SMA20 und SMA50 - Abwärtstrend. Heute starke Erholungsrally (+
 <i>Analyse, keine Signale. Risikomanagement beachten!</i>
 
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1796846024===crypto_expanded
+⚠️ <b>ANALYSE</b> -- Markt stark überverkauft (RSI 21-40), alle Top-Krypto unter SMA20/SMA50, Bounce heute (+1-5%) könnte Retracement-Longs erlauben.
+
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>49643.43</code> | RSI <code>29.3</code>
+📍 Entry: <code>49000.00</code> → Stop: <code>47000.00</code> → TP: <code>55547.50</code> (SMA20)
+⚖️ R:R = 1:3.3
+💡 <i>Muster: RSI überverkauft + Tages-Bounce +4.96%, Ziel Rückkehr an SMA20.</i>
+⚖️ <i>Risiko: Trend klar abwärts (unter SMA50 67078), Stop unter letzter Konsolidierung.</i>
+
+🟢 <b>LINK/USD</b> -- Long
+📊 <code>7.3330</code> | RSI <code>24.8</code>
+📍 Entry: <code>7.18</code> → Stop: <code>6.88</code> → TP: <code>8.4784</code> (SMA20)
+⚖️ R:R = 1:4.3
+💡 <i>Muster: RSI 24.8 tief überverkauft, Stop direkt unter 52w-Tief 6.92.</i>
+⚖️ <i>Risiko: 52w-Tief 6.92 hält nicht → Abwärtsimpuls möglich.</i>
+
+🟢 <b>XRP/USD</b> -- Long
+📊 <code>0.7991</code> | RSI <code>27.4</code>
+📍 Entry: <code>0.7850</code> → Stop: <code>0.7520</code> → TP: <code>0.8810</code> (SMA20)
+⚖️ R:R = 1:2.9
+💡 <i>Muster: RSI überverkauft bei 27.4, Preis 9% über 52w-Tief 0.68 mit Hebeln nach SMA20.</i>
+⚖️ <i>Risiko: Fed-Zinserhöhungen belasten Altcoins weiter.</i>
+
+⚠️ <i>Keine Anlageberatung. Positionierung max. 1-2 % Risiko pro Trade. Hebel niedrig halten -- Kryptomarkt volatil.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
