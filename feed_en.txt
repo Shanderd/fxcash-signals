@@ -1,15 +1,3 @@
-===1795711579===crypto_expanded
-⚠️ <b>Analysis, not signals.</b> Manage your risk.
-
-Most levels sit <b>&gt;3% away</b> (BTC, ETH, SOL, ADA, DOGE, AVAX, DOT, UNI) - no valid retracement setups there. Only one instrument qualifies:
-
-🔴 <b>TRX/USD</b> -- Short
-📊 <code>0.3022</code> | RSI <code>33.3</code>
-📍 Entry: <code>0.3098</code> → Stop: <code>0.3206</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.7
-💡 <i>Price is below both SMA20 and SMA50 in a steady downtrend, so a bounce back into the SMA20/SMA50 supply zone near 0.31-0.32 offers a short entry toward the 52-week low at 0.27.</i>
-
-⚠️ Risk: a reclaim and close above the SMA50 at 0.3206 invalidates the bearish structure and stops the trade out.
 ===1795719208===forex_expanded
 🔴 <b>EUR/USD</b> -- Short
 📊 <code>1.0973</code> | RSI <code>26.4</code>
@@ -758,3 +746,19 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
+===1796922644===stocks_expanded
+🔴 <b>FTSE 100</b> -- Short
+📊 <code>10877.32</code> | RSI <code>79.6</code>
+📍 Entry: <code>11025.60</code> → Stop: <code>11090.00</code> → TP: <code>10729.94</code>
+⚖️ R:R = 1:4.6
+💡 <i>RSI 79.6 at the 52-week high signals an exhausted rally, so a bounce back into the 11025 extreme offers a short with SMA20 as the target.</i>
+⚠️ Risk: <i>Overbought can persist in strong momentum - a daily close above 11100 invalidates the reversal idea.</i>
+
+🔴 <b>FTSE 100</b> -- Short
+📊 <code>326.32</code> | RSI <code>43.7</code>
+📍 Entry: <code>327.60</code> → Stop: <code>335.50</code> → TP: <code>278.00</code>
+⚖️ R:R = 1:6.3
+💡 <i>Price stays below both moving averages despite the +3.14% bounce, so a retest of SMA20 near 327.60 is a short entry toward the 52-week low.</i>
+⚠️ Risk: <i>Today's strong green candle shows buyers stepping in - a break above SMA50 (~334.5) cancels the bearish structure.</i>
+
+🟢 <b>NVIDIA</b> -- Long
