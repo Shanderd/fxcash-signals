@@ -1,27 +1,3 @@
-===1795704089===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0985</code> | RSI <code>28.0</code>
-📍 Entry: <code>1.0915</code> → Stop: <code>1.0860</code> → TP: <code>1.1084</code>
-⚖️ R:R = 1:3.1
-💡 <i>RSI 28 stark überverkauft direkt am 52-Wochen-Tief 1.09 - Retracement-Long an der Zonenuntergrenze mit Rückkehrziel SMA20.</i>
-⚠️ <i>Dollar-Momentum bleibt stark (Fed-Hike-Erwartungen), ein Bruch unter 1.09 öffnet den Weg zum neuen Jahrestief.</i>
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.8331</code> | RSI <code>71.8</code>
-📍 Entry: <code>0.8385</code> → Stop: <code>0.8455</code> → TP: <code>0.8240</code>
-⚖️ R:R = 1:2.1
-💡 <i>RSI 71.8 überkauft am 52-Wochen-Hoch 0.84 - Short-Einstieg erst in der Korrektur nach oben an die Zonengrenze.</i>
-⚠️ <i>Starker USD-Trend (DXY nahe 52w-Hoch) kann die Widerstandszone brechen, Stop daher knapp über 0.84.</i>
-
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4230</code> | RSI <code>71.6</code>
-📍 Entry: <code>1.4350</code> → Stop: <code>1.4440</code> → TP: <code>1.4154</code>
-⚖️ R:R = 1:2.2
-💡 <i>RSI 71.6 überkauft unter dem 52-Wochen-Hoch 1.44 - Limit-Short an der Widerstandszone mit Ziel SMA50.</i>
-⚠️ <i>Der USD-Boom treibt das Pair weiter, ein Close über 1.44 negiert die Abwärtsidee.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1795714672===stocks_expanded
 ⚠️ <b>Analyse, keine Signale.</b> Risikomanagement beachten.
 
@@ -837,3 +813,26 @@ Alle Coins unter SMA20 und SMA50 - Abwärtstrend. Heute starke Erholungsrally (+
 
 ⚠️ <i>Keine Anlageberatung. Positionierung max. 1-2 % Risiko pro Trade. Hebel niedrig halten -- Kryptomarkt volatil.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1796907634===forex_expanded
+🔴 <b>EUR/USD</b> -- Short
+📊 <code>1.0859</code> | RSI <code>34.6</code>
+📍 Entry: <code>1.0927</code> → Stop: <code>1.0980</code> → TP: <code>1.0800</code>
+⚖️ R:R = 1:2.4
+💡 <i>Kurs läuft unter SMA20/SMA50, Retracement an die SMA20 als Widerstand für die Fortsetzung zum 52w-Tief.</i>
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>161.21</code> | RSI <code>66.3</code>
+📍 Entry: <code>159.89</code> → Stop: <code>158.70</code> → TP: <code>163.98</code>
+⚖️ R:R = 1:3.4
+💡 <i>Aufwärtstrend über SMA20/SMA50, Rücksetzer an die SMA20 als Einstieg Richtung 52w-Hoch.</i>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.3013</code> | RSI <code>39.5</code>
+📍 Entry: <code>1.3084</code> → Stop: <code>1.3150</code> → TP: <code>1.2900</code>
+⚖️ R:R = 1:2.8
+💡 <i>Preis unter beiden SMAs, Pullback zur SMA20 als Verkaufszone vor dem Test des 52w-Tiefs.</i>
+
+⚠️ <i>Risiko: EUR/USD und GBP/USD korrelieren stark -- Positionen nicht doppelt aufbauen; USD/JPY nahe 52w-Max/RSI 66 birgt Umkehrgefahr.</i>
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
