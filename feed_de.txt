@@ -1,26 +1,3 @@
-===1795721475===crypto_expanded
-⚠️ <i>Marktbreiter Abwärtstrend: alle Top-Krypto unter SMA20 und SMA50. RSI-Überverkauf bei BTC/ETH/AVAX/DOT deutet auf Erholungschancen, aber Trend bleibt abwärts gerichtet - nur kleine Positionen.</i>
-
-🟢 <b>Bitcoin</b> -- Long
-📊 <code>60555.16</code> | RSI <code>22.6</code>
-📍 Entry: <code>59800</code> → Stop: <code>55149</code> → TP: <code>74679</code>
-⚖️ R:R = 1:3.2
-💡 <i>RSI massiv überverkauft bei Rücksetzer an die 60K-Marke, Ziel ist das SMA50 als Fernziel; Risiko: Galaxy-Warnung vor Absturz auf 28.200 USD bei Bruch des Juni-Tiefs.</i>
-
-🟢 <b>Ethereum</b> -- Long
-📊 <code>1701.90</code> | RSI <code>27.7</code>
-📍 Entry: <code>1685</code> → Stop: <code>1506.51</code> → TP: <code>2167.46</code>
-⚖️ R:R = 1:2.7
-💡 <i>Überverkaufter Kurs knapp über dem 52-Wochen-Tief 1506.51, das als Stop dient; Risiko: Bruch des 52w-Tiefs setzt den Abverkauf ungebremst fort.</i>
-
-🟢 <b>Polkadot</b> -- Long
-📊 <code>0.6754</code> | RSI <code>26.2</code>
-📍 Entry: <code>0.6650</code> → Stop: <code>0.62</code> → TP: <code>0.9397</code>
-⚖️ R:R = 1:6.1
-💡 <i>Preis nur 8 % über dem 52-Wochen-Tief bei überverkauftem RSI, Ziel ist das SMA50 als übergeordnetes Widerstandsziel; Risiko: geringe Liquidität kann Stop-Hunts unter das 52w-Tief auslösen.</i>
-
-⚠️ <i>Analysen, keine Signale. Stop-Loss und Positionsgröße unbedingt beachten.</i>
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1795736429===commodities
 <b>📦 Rohstoff-Check 27.11.2026</b> - <i>Keine gültigen Signale: alle Retracement-Levels (SMA20) liegen >2% vom aktuellen Preis entfernt (Regel 12).</i>
 
@@ -842,3 +819,28 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 ⚠️ <b>Gesamtmarkt:</b> BTC −3,9 %, ETH −2,0 % - alle 14 Coins unter SMA20 & SMA50. Nur Kapital einsetzen, dessen Totalverlust verkraftbar ist.
 
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1796994040===forex_expanded
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0830</code> | RSI <code>33.8</code>
+📍 Entry: <code>1.0800</code> → Stop: <code>1.0765</code> → TP: <code>1.0918</code>
+⚖️ R:R = 1:3.4
+💡 <i>Preis direkt am 52w-Minimum (1.08) mit RSI unter 35 - Retracement-Long an der Marke, Ziel zurück zur SMA20.</i>
+⚠️ <i>Risiko: DXY notiert nahe 52w-Hoch und hält über SMA20/SMA50 - Dollar-Stärke kann das Tief brechen.</i>
+
+🟢 <b>AUD/USD</b> -- Long
+📊 <code>0.6537</code> | RSI <code>28.7</code>
+📍 Entry: <code>0.6500</code> → Stop: <code>0.6472</code> → TP: <code>0.6641</code>
+⚖️ R:R = 1:5.0
+💡 <i>RSI übersverkauft bei 28.7 an der 52w-Untergrenze 0.65 - Kandidat für technische Erholung bis SMA20.</i>
+⚠️ <i>Risiko: Klare Abwärtsstruktur unter SMA20 und SMA50, Ausschlag -0.97% - Trendfolge kann weiter nach unten drücken.</i>
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>161.1830</code> | RSI <code>79.5</code>
+📍 Entry: <code>162.50</code> → Stop: <code>164.20</code> → TP: <code>158.84</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI massiv überkauft (79.5) nahe 52w-Hoch 163.98 - Short beim Rücklauf in den Widerstandsbereich, Ziel SMA50.</i>
+⚠️ <i>Risiko: Starker Aufwärtstrend über SMA20 und SMA50, Einbruch des Ölpreises stützt den Yen-Abschwung nicht garantiert - Stop über dem 52w-Hoch zwingend.</i>
+
+💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
