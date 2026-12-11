@@ -1,23 +1,3 @@
-===1795723413===stocks_expanded
-<b>Market view:</b> broad risk-off - Nasdaq <code>-0.62%</code>, NVIDIA <code>-3.91%</code>, most indices below both SMAs. Apple at 52w max with elevated RSI - reversal watch.
-
-🔴 <b>Apple</b> -- Short
-📊 <code>355.58</code> | RSI <code>61.6</code>
-📍 Entry: <code>360.83</code> → Stop: <code>363.30</code> → TP: <code>348.67</code>
-⚖️ R:R = 1:4.9
-💡 <i>Price pinned at 52w high with RSI 61.6 and +0.43% divergence vs. weak Nasdaq - fade the extreme into SMA20.</i>
-⚠️ <i>52w max zone - no shorts until rejection candle confirms.</i>
-
-🔴 <b>CAC 40</b> -- Short
-📊 <code>8108.74</code> | RSI <code>48.5</code>
-📍 Entry: <code>8151.67</code> → Stop: <code>8195.00</code> → TP: <code>8014.53</code>
-⚖️ R:R = 1:3.2
-💡 <i>Price rejected below SMA20 while stuck under the 20-day mean - short the bounce into dynamic resistance, targeting SMA50.</i>
-⚠️ <i>Index still above SMA50 - trend is mixed, cut if it closes above 8151.</i>
-
-<i>Patterns sit at real levels; position size to survive a stop-out. Analysis only - not financial advice.</i>
-
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795745157===commodities
 ⚠️ Analysis, not signals. Manage your risk.
 
@@ -757,3 +737,27 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797008437===forex_expanded
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2918</code> | RSI <code>32.6</code>
+📍 Entry: <code>1.2900</code> → Stop: <code>1.2850</code> → TP: <code>1.3070</code>
+⚖️ R:R = 1:3.4
+💡 <i>Price is pinned at the 52w low with RSI near oversold, waiting for a dip to 1.2900 to target the SMA20 pullback.</i>
+⚠️ <i>Below both SMAs in a strong downtrend - the 52w low 1.29 can break and extend losses.</i>
+
+🟢 <b>AUD/USD</b> -- Long
+📊 <code>0.6531</code> | RSI <code>28.0</code>
+📍 Entry: <code>0.6500</code> → Stop: <code>0.6450</code> → TP: <code>0.6640</code>
+⚖️ R:R = 1:2.8
+💡 <i>RSI is oversold at the 52w low, so a pullback to 0.6500 offers a bounce play back to the SMA20.</i>
+⚠️ <i>Dollar strength is broad - a firm break under 0.6500 invalidates the reversal setup.</i>
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.8616</code> | RSI <code>71.3</code>
+📍 Entry: <code>0.8700</code> → Stop: <code>0.8760</code> → TP: <code>0.8447</code>
+⚖️ R:R = 1:4.2
+💡 <i>RSI is overbought at the 52w maximum, so a bounce back to 0.8700 gives a fade entry toward the SMA20.</i>
+⚠️ <i>Strong USD momentum keeps pushing - 0.87 is a 52w extreme that can still be pierced before reversing.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
