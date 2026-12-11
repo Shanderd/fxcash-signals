@@ -1,26 +1,3 @@
-===1795805196===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0936</code> | RSI <code>28.4</code>
-📍 Entry: <code>1.0900</code> → Stop: <code>1.0865</code> → TP: <code>1.1070</code>
-⚖️ R:R = 1:4.9
-💡 <i>Oversold at 52-week low, waiting for a dip to 1.0900 before a rebound toward SMA20.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.3093</code> | RSI <code>29.2</code>
-📍 Entry: <code>1.3000</code> → Stop: <code>1.2940</code> → TP: <code>1.3255</code>
-⚖️ R:R = 1:4.3
-💡 <i>RSI oversold at the 52-week floor, limit buy at 1.3000 targets the SMA20 pullback.</i>
-
-🔴 <b>USD/CAD</b> -- Short
-📊 <code>1.4247</code> | RSI <code>64.7</code>
-📍 Entry: <code>1.4400</code> → Stop: <code>1.4460</code> → TP: <code>1.4159</code>
-⚖️ R:R = 1:4.0
-💡 <i>Price presses the 52-week max zone, fade the strength at 1.4400 toward SMA50.</i>
-
-⚠️ Risk: all three pairs show RSI extremes, so momentum can extend before reversing; US PCE data may spike volatility.
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795809149===stocks_expanded
 🔴 <b>S&amp;P 500</b> -- Short
 📊 <code>7297.49</code> | RSI <code>47.4</code>
@@ -766,3 +743,22 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1797009365===commodities
+⚠️ Analysis, not signals. Manage your risk.
+
+🟢 <b>Gold</b> -- Long <i>(mixed)</i>
+📊 <code>3743.30</code> | RSI <code>67.5</code>
+📍 Entry: <code>3716.75</code> → Stop: <code>3680</code> → TP: <code>3940.00</code>
+⚖️ R:R = 1:6.1
+💡 <i>Pullback to SMA20 in a mixed structure below SMA50, with Texas gold purchases as catalyst but RSI near 70 warning of reversal risk.</i>
+
+🔴 <b>Silver</b> -- Short
+📊 <code>43.61</code> | RSI <code>58.1</code>
+📍 Entry: <code>44.23</code> → Stop: <code>44.90</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:6.2
+💡 <i>Bearish rejection at SMA20 targeting the 52w low with dollar strength as headwind, but a broad commodity bounce from oil's collapse could spark squeeze risk.</i>
+
+<b>Brent</b> - skipped: SMA20 <code>92.15</code> is <code>10.6%</code> away from price, exceeds the 2% entry limit despite oversold RSI <code>31.9</code>.
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
