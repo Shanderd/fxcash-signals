@@ -1,16 +1,3 @@
-===1795797189===crypto_expanded
-🔴 <b>TRX/USD</b> -- Short
-📊 <code>0.3008</code> | RSI <code>35.2</code>
-📍 Entry: <code>0.3090</code> → Stop: <code>0.3200</code> → TP: <code>0.2700</code>
-⚖️ R:R = 1:3.5
-💡 <i>Price capped below both SMAs, bounce into SMA20 (0.309) offers a short entry with stop above SMA50 and target at the 52w low 0.27.</i>
-
-⚠️ <b>Risk:</b> <i>RSI 35.2 leaves limited downside momentum before oversold, so a break above SMA50 0.32 invalidates the setup.</i>
-
-No other instruments qualify: entry levels (SMA20) on BTC, ETH, SOL, ADA, DOGE, LTC, BCH, UNI are more than 3% away, while 52w lows for oversold BTC/ETH/AVAX are too far below price for a valid retracement entry. LINK short fails R:R (1:1.6). Market-wide downtrend with heavy ETF outflows - reduce position size.
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795805196===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0936</code> | RSI <code>28.4</code>
@@ -762,3 +749,20 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797009103===stocks_expanded
+🟢 <b>FTSE 100</b> -- Long
+📊 <code>10790.92</code> | RSI <code>68.2</code>
+📍 Entry: <code>10724</code> → Stop: <code>10660</code> → TP: <code>11026</code>
+⚖️ R:R = 1:4.7
+💡 <i>Index holds above both SMAs after a pullback from the 52-week high zone, so the SMA20 retest is the continuation entry.</i>
+⚠️ <i>RSI is close to the 70 overbought line and the target sits at the 52-week high, so a reversal risk exists near TP.</i>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8230.29</code> | RSI <code>62.8</code>
+📍 Entry: <code>8201</code> → Stop: <code>8020</code> → TP: <code>8755</code>
+⚖️ R:R = 1:3.1
+💡 <i>Price is above SMA20 and SMA50 with room to the 52-week high, making the SMA20 touch a clean pullback entry.</i>
+⚠️ <i>The stop sits below the SMA50 cluster, so any close under 8068 invalidates the bullish structure.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
