@@ -1,23 +1,3 @@
-===1795833579===stocks_de_digest
-📰 <b>Aktien und Indizes — Digest · 28.11.2026</b>
-
-🔑 <b>S&P 500 & Nasdaq: stärkste Woche seit über einem Jahr</b>
-Beide Indizes schlossen die beste Woche in über 12 Monaten ab, getragen von der Rückkehr des KI-Optimismus. Die Performance signalisiert deutlich gestiegene Risikobereitschaft und Kapitalzuflüsse in Technologie- und Wachstumsaktien.
-
-🔑 <b>Dow Jones: größter Wochensprung seit Oktober 2022</b>
-Der Dow legte seine stärkste Woche in über zwei Jahren hin und deutet auf einen breiten Marktaufschwung hin — nicht nur Tech-getrieben. Die Futures signalisieren zudem anhaltende Aufwärtsdynamik zu Wochenbeginn.
-
-🔑 <b>Halbleiter & KI-Werte: scharfe Erholung</b>
-Chipmaker wie <code>NVDA</code>, <code>AMD</code> und <code>AVGO</code> reboundeten kräftig und lieferten den Hauptanteil der Indexgewinne. Nvidia-Chef Jensen Huang spricht zudem am Capitol Hill — mögliche Impulse durch politische KI-Regulierung oder Förderung.
-
-🔑 <b>Tesla führt das Momentum an</b>
-<code>TSLA</code> war einer der stärksten Treiber der Rally mit sieben neuen Kaufsignalen und gilt als Sentiment-Barometer für Tech und Elektromobilität. Kurzfristig positives Momentum, die Volatilität bleibt jedoch hoch.
-
-📊 <b>Stimmung:</b> 🟢 bullisch
-Breit getragene Rally über alle großen Indizes, angeführt von KI- und Halbleiterwerten — die Kauflust der Anleger ist klar zurück.
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1795945170===crypto_expanded
 📊 <b>Рынок</b> - глобальная перепроданность: BTC у 52w лоя, ETF-оттоки $5.3B, но Хейз и ван де Поппе зовут покупать.
 
@@ -859,3 +839,21 @@ Brent пропущен: SMA20 (<code>93.74</code>) находится в <code>2
 
 <i>⚠️ Аналитика, не сигналы. Управляй рисками.</i>
 💡 <i>Кешбэк с каждой сделки</i> → <b>fxcash.net</b>
+===1796979981===crypto_expanded
+📊 <b>Рынок крипто</b> - глобальный перепродажный режим, почти все активы ниже SMA20/SMA50 с RSI ниже 30.
+
+🟢 <b>Polygon</b> - Лонг
+📊 <code>0.0611</code> | RSI <code>18.9</code>
+📍 Вход: <code>0.0600</code> → Стоп: <code>0.0580</code> → TP: <code>0.0697</code>
+⚖️ R:R = 1:4.8
+💡 <i>Экстремальная перепродажность (RSI 18.9) на поддержке 52w-минимума - отскок к SMA20.</i>
+
+🟢 <b>Chainlink</b> - Лонг
+📊 <code>7.007</code> | RSI <code>19.7</code>
+📍 Вход: <code>6.92</code> → Стоп: <code>6.70</code> → TP: <code>8.34</code>
+⚖️ R:R = 1:6.5
+💡 <i>RSI 19.7 у 52w-минимума - потенциальный отскок к SMA20.</i>
+
+⚠️ <i>Риск: пробой 52w-минимумов по BTC и широкому рынку откроет новый нисходящий импульс (аналитик допускает падение BTC к $27K).</i>
+
+💡 Кешбэк с каждой сделки → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
