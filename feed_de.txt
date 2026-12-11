@@ -1,22 +1,3 @@
-===1795736429===commodities
-<b>📦 Rohstoff-Check 27.11.2026</b> - <i>Keine gültigen Signale: alle Retracement-Levels (SMA20) liegen >2% vom aktuellen Preis entfernt (Regel 12).</i>
-
-🟡 <b>Gold</b> - Beobachtung
-📊 <code>3592.90</code> | RSI <code>25.2</code> | SMA20 <code>3849.46</code> (+7,1%)
-<i>RSI überverkauft und Preis unter SMA50 → gemischtes Signal, Long-Eintrag an SMA20 wäre 7,1% entfernt und damit unzulässig.</i>
-
-🟡 <b>Brent</b> - Beobachtung
-📊 <code>91.64</code> | RSI <code>38.3</code> | SMA20 <code>95.74</code> (+4,5%)
-<i>Klare Abwärtsstruktur unter SMA20/SMA50, doch nächster Widerstand 4,5% entfernt - kein Short-Retracement innerhalb der 2%-Grenze.</i>
-
-🟡 <b>Silber</b> - Beobachtung
-📊 <code>41.70</code> | RSI <code>26.7</code> | SMA20 <code>47.51</code> (+13,9%)
-<i>Nur <code>4,1%</code> über dem 52w-Tief <code>40.05</code> bei überverkauftem RSI → Umkehrgefahr, Entry-Level SMA20 zu weit entfernt.</i>
-
-⚠️ <i>Gold und Silber zeigen RSI-Werte unter 30 - vor Erholungsbounces in Gold-Mining-Werten (Agnico Eagle, Sektor-News) und fallenden Ölpreisen (Benzin unter 4 USD laut Analyst) ist bei neuen Positionen Vorsicht geboten.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1795790391===forex_expanded
 📊 <b>Marktüberblick 27.11.2026</b> -- DXY bei 19-Monats-Hoch (<code>103.94</code>), EUR/USD an 52w-Tief. Dollar-Divergenz extrem, Rücksetzer-Risiko steigt.
 
@@ -843,4 +824,28 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 💡 <i>RSI massiv überkauft (79.5) nahe 52w-Hoch 163.98 - Short beim Rücklauf in den Widerstandsbereich, Ziel SMA50.</i>
 ⚠️ <i>Risiko: Starker Aufwärtstrend über SMA20 und SMA50, Einbruch des Ölpreises stützt den Yen-Abschwung nicht garantiert - Stop über dem 52w-Hoch zwingend.</i>
 
+💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
+===1796994345===crypto_expanded
+🟢 <b>Chainlink</b> -- Long
+📊 <code>7.061</code> | RSI <code>20.0</code>
+📍 Entry: <code>6.92</code> → Stop: <code>6.60</code> → TP: <code>8.345</code>
+⚖️ R:R = 1:4.4
+💡 <i>RSI 20.0 im Extrem-Überverkauf direkt am 52w-Tief 6.92, dort Rebound-Erwartung Richtung SMA20.</i>
+⚠️ <i>Klare Abwärtsstruktur unter SMA20/SMA50 - Stop unter 52w-Tief, Bruch bedeutet Trendfortsetzung.</i>
+
+🟢 <b>Polygon</b> -- Long
+📊 <code>0.0627</code> | RSI <code>23.6</code>
+📍 Entry: <code>0.0610</code> → Stop: <code>0.0575</code> → TP: <code>0.0698</code>
+⚖️ R:R = 1:2.5
+💡 <i>RSI 23.6 tiefster Wert der Auswahl, Kurs stabilisiert sich über dem 52w-Tief 0.06 mit +2.72% Tagesperformance.</i>
+⚠️ <i>Counter-Trend-Long unter beiden SMAs - nur enges Stop unter 0.06 halten.</i>
+
+🟢 <b>Litecoin</b> -- Long
+📊 <code>37.20</code> | RSI <code>28.8</code>
+📍 Entry: <code>36.20</code> → Stop: <code>35.00</code> → TP: <code>39.47</code>
+⚖️ R:R = 1:2.7
+💡 <i>Stärkstes Tagesmomentum (+3.49%) aus überverkauftem Bereich, Retracement an 36.20 als lokale Unterstützung vor SMA20-Ziel.</i>
+⚠️ <i>Erholung noch nicht bestätigt - Kurs weiterhin deutlich unter SMA50 (46.47).</i>
+
+⚠️ <i>Gesamtmarkt im Extreme Fear, BTC unter 50k und ETH unter 1.5k - Long-Setups sind rein technische Rebound-Trades, Position klein halten.</i>
 💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
