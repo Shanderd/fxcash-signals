@@ -1,25 +1,3 @@
-===1796035666===crypto_expanded
-🔴 <b>Solana</b> - Шорт
-📊 <code>71.62</code> | RSI <code>50.3</code>
-📍 Вход: <code>72.84</code> → Стоп: <code>74.30</code> → TP: <code>66.00</code>
-⚖️ R:R = 1:4.3
-💡 <i>Цена остаётся ниже обеих SMA, отскок к SMA20 - зона продавцов.</i>
-
-🔴 <b>Litecoin</b> - Шорт
-📊 <code>43.49</code> | RSI <code>46.7</code>
-📍 Вход: <code>44.03</code> → Стоп: <code>45.45</code> → TP: <code>39.50</code>
-⚖️ R:R = 1:3.2
-💡 <i>Откат к SMA20 в нисходящем тренде, цель - область 52w-минимума.</i>
-
-🔴 <b>XRP</b> - Шорт
-📊 <code>0.9415</code> | RSI <code>46.5</code>
-📍 Вход: <code>0.9568</code> → Стоп: <code>0.9850</code> → TP: <code>0.8700</code>
-⚖️ R:R = 1:3.1
-💡 <i>Ниже SMA20 и SMA50, откат к SMA20 даёт вход с целью на 52w-лоу.</i>
-
-⚠️ <i>Рынок в страхе после падения BTC к $55.1k, RSI биткоина 29.7 (перепроданность) - риск отскока всего крипторынка вверх, шорты только с чётким стопом. Аналитика, не сигналы.</i>
-
-💡 <i>Кешбэк с каждой сделки →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796042653===stocks_expanded
 🟢 <b>FTSE 100</b> - Лонг
 📊 <code>10730.29</code> | RSI <code>49.1</code>
@@ -835,3 +813,5 @@ The request was rejected because it was considered high risk
 
 ⚠️ Аналитика, не сигналы. Управляй рисками.
 💡 Кешбэк с каждой сделки → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797066453===crypto_expanded
+⚠️ <b>Рынок в широком нисходящем движении</b>: все монеты ниже SMA20 и SMA50, новости о квантовой распродаже и снижении прогнозов TD Cowen давят на криптоактивы.
