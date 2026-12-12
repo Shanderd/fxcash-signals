@@ -1,8 +1,3 @@
-===1795808275===crypto_expanded
-🔴 <b>TRX (Tron)</b> -- Short
-📊 <code>0.3008</code> | RSI <code>35.2</code>
-📍 Entry: <code>0.309</code> → Stop: <code>0.32</code> → TP: <code>0.27</code>
-⚖️ R
 ===1795821676===commodities
 <b>⚠️ Rohstoff-Update 28.11.2026 -- keine Signale, alle Entry-Level außerhalb des 2%-Fensters</b>
 
@@ -837,3 +832,27 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797080777===crypto_expanded
+⚠️ <b>Marktlage Krypto 12.12.2026</b> -- Analyse, keine Signale
+
+📉 <b>Alle Top-Krypto unter SMA20 &amp; SMA50</b> -- klarer Abwärtstrend.
+🔻 RSI 24-38 auf der Breite → teils überverkauft, aber Trend folgt weiter nach unten.
+📰 Citi vergleicht Crash mit frühen Bärenmärkten, warnt vor Verlass auf 4-Jahres-Zyklus.
+
+<i>Nur 2 Setups mit sauberem Retracement-Level innerhalb der 3%-Distanz gefunden.</i>
+
+🟢 <b>Polygon (MATIC)</b> -- Long
+📊 <code>0.0617</code> | RSI <code>24.0</code>
+📍 Entry: <code>0.0600</code> → Stop: <code>0.0575</code> → TP: <code>0.0690</code>
+⚖️ R:R = 1:3.6
+💡 <i>RSI massiv überverkauft, Retracement an 52w-Tief 0.06 als Einstieg für Überverkaufsrally bis SMA20.</i>
+⚠️ <i>Risiko: Trend unter beiden SMAs, Bruch unter 0.0575 bestätigt weitere Abwärtsdynamik.</i>
+
+🔴 <b>Litecoin (LTC)</b> -- Short
+📊 <code>38.97</code> | RSI <code>37.5</code>
+📍 Entry: <code>39.48</code> → Stop: <code>41.00</code> → TP: <code>31.29</code>
+⚖️ R:R = 1:5.4
+💡 <i>Korrektur bis SMA20 (39.48) als Widerstand-Einstieg, Fernziel 52w-Tief 31.29 im bestehenden Abwärtstrend.</i>
+⚠️ <i>Risiko: RSI nicht überverkauft, Stop nur oberhalb psychologischem Level 41.00 -- Volatilität beachten.</i>
+
+📌 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">FXCash</a>
