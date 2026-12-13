@@ -1,12 +1,3 @@
-===1795830570===commodities
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
-
-🔴 <b>XAUUSD</b> -- Short
-📊 <code>3668.50</code> | RSI <code>30.6</code>
-📍 Entry: <code>3740.00</code> → Stop: <code>3855.00</code> → TP: <code>3425.20</code>
-⚖️ R:R = 1:2.7
-💡 <i>Downtrend below both SMAs with gold down <code>35.4%</code> from its record as retail bullion positions bleed out, though RSI near <code>30</code> warns of an oversold bounce risk.</i>
 ===1795879515===crypto_expanded
 🔴 <b>LINK/USD</b> -- Short
 📊 <code>9.158</code> | RSI <code>55.0</code>
@@ -758,3 +749,13 @@ Risk: <i>All three are falling-knife longs inside a headline-driven $200B crypto
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 
 <i>Note: the rest of the market (BTC, ETH, SOL, XRP, ADA, DOGE, AVAX, DOT, TRX, LTC, BCH) has no retracement level within 3% of price - SMA20s are 4-15% above - so no valid setups there.</i>
+===1797181634===crypto_expanded
+⚠️ <b>Analysis, not signals. Manage your risk.</b>
+
+Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI near or below 30. Only two setups fit retracement rules within 3% distance.
+
+🟢 <b>POL/USD</b> -- Long
+📊 <code>0.0614</code> | RSI <code>24.1</code>
+📍 Entry: <code>0.0600</code> → Stop: <code>0.0570</code> → TP: <code>0.0683</code>
+⚖️ R:R = 1:2.8
+💡 <i>Double-bottom attempt at 52w low with extreme oversold RSI 24.1 - bounce toward SMA20 is the only counter-trend play; a break below invalidates everything.</i>
