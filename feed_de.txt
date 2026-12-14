@@ -1,27 +1,3 @@
-===1796056293===forex_expanded
-🟢 <b>AUD/USD</b> -- Long
-📊 <code>0.6609</code> | RSI <code>4.3</code>
-📍 Entry: <code>0.6500</code> → Stop: <code>0.6440</code> → TP: <code>0.6913</code>
-⚖️ R:R = 1:6.9
-💡 <i>Extrem überverkauft direkt am 52w-Tief 0.65 - Chance auf Rücklauf zur SMA50.</i>
-⚠️ <i>Risiko: RSI 4.3 zeigt keine Bodenbildung, Trend ist klar abwärts unter beiden SMAs - Stop unter dem 52w-Tief, Rebound kann ausbleiben.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8427</code> | RSI <code>87.2</code>
-📍 Entry: <code>1.8500</code> → Stop: <code>1.8620</code> → TP: <code>1.7859</code>
-⚖️ R:R = 1:5.3
-💡 <i>RSI 87.2 am 52w-Max 1.85 - überkaufter Extrembereich für eine Korrektur zur SMA50.</i>
-⚠️ <i>Risiko: Starker Aufwärtstrend über SMA20/SMA50, ein Bruch über 1.85 kann die Rally fortsetzen.</i>
-
-🟢 <b>EUR/JPY</b> -- Long
-📊 <code>173.6000</code> | RSI <code>23.1</code>
-📍 Entry: <code>173.29</code> → Stop: <code>172.30</code> → TP: <code>176.90</code>
-⚖️ R:R = 1:3.6
-💡 <i>RSI 23.1 direkt am 52w-Tief 173.29 - Retracement-Long auf Rücklauf zur SMA50.</i>
-⚠️ <i>Risiko: Kurs notiert unter SMA20 und SMA50, EUR-Schwäche laut PCE/Fed-News kann das Tief brechen.</i>
-
-<i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
-<i>💡 Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796068783===stocks_expanded
 ⚠️ <b>Marktlage:</b> Alle US-Indizes unter SMA20/SMA50, Erholung nach schwächstem November seit 2008 -- nur selektive Long-Ideen.
 
@@ -850,3 +826,26 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797254132===stocks_expanded
+📊 <b>Marktüberblick 14.12.2026</b> - Die US-Indizes liegen klar unter SMA20/SMA50. Nur CAC 40 und FTSE 100 zeigen nachhaltige Stärke über beiden Durchschnitten. Die meisten Einzelwerte sind zu weit vom SMA20 entfernt für ein sauberes Retracement-Setup.
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8246.78</code> | RSI <code>64.0</code>
+📍 Entry: <code>8195.68</code> → Stop: <code>8070.00</code> → TP: <code>8755.03</code>
+⚖️ R:R = 1:4.5
+💡 <i>Preis über SMA20 und SMA50, Retracement an den SMA20 als Long-Einstieg. Risiko: Abbruch unter SMA50 bei 8076 negiert das Setup.</i>
+
+🟢 <b>FTSE 100</b> -- Long
+📊 <code>10792.36</code> | RSI <code>69.4</code>
+📍 Entry: <code>10719.89</code> → Stop: <code>10650.00</code> → TP: <code>11025.60</code>
+⚖️ R:R = 1:4.4
+💡 <i>Aufwärtstrend über beiden SMAs mit Einstieg am SMA20, RSI nähert sich der 70er-Marke. Risiko: RSI-Überkauft und Bruch unter 10650 killt das Setup.</i>
+
+🔴 <b>DAX</b> -- Short
+📊 <code>25395.12</code> | RSI <code>56.8</code>
+📍 Entry: <code>25503.75</code> → Stop: <code>27001.67</code> → TP: <code>21863.81</code>
+⚖️ R:R = 1:2.4
+💡 <i>Preis unter SMA20 und SMA50 - Short-Retracement an den SMA20 in Abwärtsstruktur. Risiko: Sehr weiter Stop am 52-Wochen-Hoch erfordert extrem kleine Positionsgröße.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten - Stop-Loss konsequent setzen.</i>
+💡 <i>Cashback bei jedem Trade</i> → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
