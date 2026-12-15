@@ -1,24 +1,3 @@
-===1796167596===forex_expanded
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.8468</code> | RSI <code>72.5</code>
-📍 Entry: <code>0.8490</code> → Stop: <code>0.8555</code> → TP: <code>0.8300</code>
-⚖️ R:R = 1:2.8
-💡 <i>RSI überkauft direkt am 52w-Hoch 0.85 - Warnung vor Umkehr; Retracement an die 0.8490-Marke abwarten.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.3020</code> | RSI <code>19.7</code>
-📍 Entry: <code>1.3000</code> → Stop: <code>1.2940</code> → TP: <code>1.3222</code>
-⚖️ R:R = 1:3.7
-💡 <i>RSI stark überverkauft am 52w-Tief 1.30, Ziel ist der SMA20 bei 1.3222 - Warnung: Trend ist klar abwärts gerichtet.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8443</code> | RSI <code>86.1</code>
-📍 Entry: <code>1.8480</code> → Stop: <code>1.8570</code> → TP: <code>1.8108</code>
-⚖️ R:R = 1:4.2
-💡 <i>RSI 86.1 ist extrem überkauft am 52w-Hoch 1.85 - Warnung vor Umkehr, Ziel ist der SMA20 bei 1.8108.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1796184240===stocks_expanded
 🟢 <b>Amazon</b> -- Long
 📊 <code>262.48</code> | RSI <code>45.0</code>
@@ -854,3 +833,22 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 
 ⚠️ <i>Analyse, keine Signale. Positionsgröße max. 1-2% Risiko pro Trade. Bei Bruch des 52w-Tiefs sofort aussteigen.</i>
 💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1797340552===commodities
+🔴 <b>Brent</b> -- Kein Signal
+📊 <code>82.75</code> | RSI <code>29.4</code>
+🚫 Entry am SMA20 <code>91.18</code> läge <code>10.2%</code> vom Preis entfernt → über der 2%-Grenze, <i>RSI-Überverkauf allein ist ohne Retracement-Entry kein Einstieg</i>
+
+🟢 <b>Gold</b> -- Long (gemischtes Signal)
+📊 <code>3729.80</code> | RSI <code>66.1</code>
+📍 Entry: <code>3700.78</code> → Stop: <code>3650.00</code> → TP: <code>3922.01</code>
+⚖️ R:R = 1:4.3
+💡 <i>Muster: Rücksetzer an den SMA20 bei Kurs über SMA20, Katalysator: UBS-Edelmetall-Ausblick 2027 stützt die Goldnachfrage, Risiko: Kurs bleibt unter dem SMA50 und RSI 66.1 nähert sich dem Überkauft-Bereich.</i>
+
+🔴 <b>Silber</b> -- Short
+📊 <code>43.13</code> | RSI <code>58.1</code>
+📍 Entry: <code>43.67</code> → Stop: <code>44.40</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:5.0
+💡 <i>Muster: Retracement an den SMA20 im Abwärtstrend unter SMA20 und SMA50, Katalysator: der Ölpreisverfall deutet auf nachlassende Rohstoffnachfrage hin, Risiko: der UBS-Ausblick 2027 für Edelmetalle könnte Käufer anlocken.</i>
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
