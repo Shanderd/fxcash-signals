@@ -1,9 +1,3 @@
-===1796065330===crypto_expanded
-🔴 <b>Chainlink (LINK/USD)</b> -- Short
-📊 <code>9.026</code> | RSI <code>48.2</code>
-📍 Entry: <code>9.17</code> → Stop: <code>9.75</code> → TP: <code>7.02</code>
-⚖️ R:R = 1:3.7
-💡 <i>Price capped under both SMAs, retracement to SMA20 9.17 offers a continuation entry toward the 52-week low 7.02.</i>
 ===1796076514===forex_expanded
 🔴 <b>EUR/USD</b> -- Short
 📊 <code>1.0890</code> | RSI <code>14.2</code>
@@ -768,3 +762,25 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. RSI <code>&lt;30</code> across the board warns of a broad reversal bounce risk - shorts carry squeeze danger.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797354065===forex_expanded
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.8682</code> | RSI <code>80.2</code>
+📍 Entry: <code>0.8695</code> → Stop: <code>0.8760</code> → TP: <code>0.8475</code>
+⚖️ R:R = 1:3.4
+💡 <i>Reversal short at 52w high 0.87 with RSI 80.2 extreme overbought. Risk: strong uptrend above both SMAs, momentum can squeeze higher.</i>
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2841</code> | RSI <code>20.9</code>
+📍 Entry: <code>1.2800</code> → Stop: <code>1.2750</code> → TP: <code>1.3038</code>
+⚖️ R:R = 1:4.8
+💡 <i>Mean-reversion long at 52w low 1.28 with RSI 20.9 deeply oversold, targeting SMA20. Risk: strong dollar trend may push the pair through the floor.</i>
+
+🔴 <b>AUD/JPY</b> -- Short
+📊 <code>104.30</code> | RSI <code>40.3</code>
+📍 Entry: <code>105.80</code> → Stop: <code>106.55</code> → TP: <code>102.34</code>
+⚖️ R:R = 1:4.6
+💡 <i>Short on SMA20 pullback inside a clear downtrend below SMA20/SMA50, aiming at 52w low. Risk: cross is extended from SMAs already, bounce may overshoot entry.</i>
+
+💡 <i>Cashback on every trade</i> → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
