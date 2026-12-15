@@ -1,20 +1,3 @@
-===1796083094===stocks_expanded
-🟢 <b>Amazon</b> -- Long
-📊 <code>258.74</code> | RSI <code>45.1</code>
-📍 Entry: <code>255.28</code> → Stop: <code>250.00</code> → TP: <code>287.20</code>
-⚖️ R:R = 1:6.0
-💡 <i>Price holds above SMA20 and SMA50 after the November sell-off cooled, so a pullback to the SMA50 zone at 255.28 is a retracement entry toward the 52-week high 287.20.</i>
-⚠️ <i>A close below 250.00 breaks the SMA50 support cluster and invalidates the long bias.</i>
-
-🔴 <b>Broadcom</b> -- Short
-📊 <code>324.30</code> | RSI <code>51.3</code>
-📍 Entry: <code>325.27</code> → Stop: <code>339.19</code> → TP: <code>278.00</code>
-⚖️ R:R = 1:3.3
-💡 <i>Broadcom stays below both SMAs despite the +3.83% bounce, so a rebound into SMA20 325.27 is a sell-the-rally setup targeting the 52-week low 278.00.</i>
-⚠️ <i>A push through SMA50 339.19 restores the uptrend structure and stops the short.</i>
-
-<i>⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade →</i> <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1796115305===commodities
 🔴 <b>XAU/USD</b> -- Short
 📊 <code>3676.90</code> | RSI <code>31.0</code>
@@ -777,3 +760,21 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797354948===commodities
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+
+🟢 <b>Gold</b> -- Long (mixed)
+📊 <code>3725.60</code> | RSI <code>65.8</code>
+📍 Entry: <code>3700.57</code> → Stop: <code>3656.00</code> → TP: <code>3921.93</code>
+⚖️ R:R = <code>1:5.0</code>
+💡 <i>Reclaim of SMA20 inside a broader downtrend below SMA50 is a mixed setup, supported by high-grade drill hits at the Philadelphia project, but the upcoming Fed decision keeps reversal risk elevated.</i>
+
+🔴 <b>Silver</b> -- Short
+📊 <code>43.16</code> | RSI <code>58.2</code>
+📍 Entry: <code>43.67</code> → Stop: <code>44.50</code> → TP: <code>40.05</code>
+⚖️ R:R = <code>1:4.4</code>
+💡 <i>Silver rebounds into falling SMA20 from below within a confirmed downtrend below SMA50 as sinking oil and tariff-hit manufacturing weigh on industrial demand, but the +3.43% daily pop raises squeeze risk into the Fed decision.</i>
+
+<i>Brent: no valid setup - SMA20 sits ~11.7% above price, exceeding the 2% entry limit.</i>
+
+💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
