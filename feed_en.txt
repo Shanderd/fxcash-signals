@@ -1,24 +1,3 @@
-===1796115305===commodities
-🔴 <b>XAU/USD</b> -- Short
-📊 <code>3676.90</code> | RSI <code>31.0</code>
-📍 Entry: <code>3700.00</code> → Stop: <code>3825.50</code> → TP: <code>3425.20</code>
-⚖️ R:R = 1:2.2
-💡 <i>Breakdown below SMA20/SMA50 with fresh mining supply news (Mali permit, Fiji stake deal), while near-oversold RSI 31 keeps a short-covering bounce risk.</i>
-
-🔴 <b>Brent</b> -- Short
-📊 <code>89.16</code> | RSI <code>45.6</code>
-📍 Entry: <code>90.00</code> → Stop: <code>94.05</code> → TP: <code>58.72</code>
-⚖️ R:R = 1:7.7
-💡 <i>Sharp 6.79% breakdown below both SMAs as forecasts of falling fuel prices pressure crude, though a fast rebound risk rises after such an outsized daily drop.</i>
-
-🔴 <b>XAG/USD</b> -- Short
-📊 <code>44.1750</code> | RSI <code>34.6</code>
-📍 Entry: <code>44.80</code> → Stop: <code>46.95</code> → TP: <code>40.05</code>
-⚖️ R:R = 1:2.2
-💡 <i>Lower-highs under declining SMA20/SMA50 fit cooling manufacturing data (Russia PMI 48.9), while RSI near 35 flags a rebound risk into the 52w low zone.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796177083===crypto_expanded
 🔴 <b>SOL/USDT</b> -- Short
 📊 <code>72.16</code> | RSI <code>41.5</code>
@@ -778,3 +757,27 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 <i>Brent: no valid setup - SMA20 sits ~11.7% above price, exceeding the 2% entry limit.</i>
 
 💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1797440452===forex_expanded
+⚠️ <b>Analysis, not signals.</b> Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+
+🟢 <b>[GBP/JPY]</b> -- Long
+📊 <code>206.6390</code> | RSI <code>37.4</code>
+📍 Entry: <code>206.37</code> → Stop: <code>205.50</code> → TP: <code>209.92</code>
+⚖️ R:R = 1:4.1
+💡 <i>Price is pressing the 52w low at 206.37 while below both SMAs and RSI is weak - a rebound toward SMA50 is the counter-trend setup.</i>
+⚠️ <i>Risk: downtrend is intact below SMA20/50, so this is a knife-catch - a clean break under 205.50 invalidates the bounce.</i>
+
+🔴 <b>[USD/JPY]</b> -- Short
+📊 <code>162.1750</code> | RSI <code>81.3</code>
+📍 Entry: <code>163.98</code> → Stop: <code>164.70</code> → TP: <code>160.30</code>
+⚖️ R:R = 1:5.1
+💡 <i>RSI 81.3 and price knocking on the 52w high at 163.98 - fade the extreme toward SMA20.</i>
+⚠️ <i>Risk: strong dollar momentum can extend the rally past the 52w high; a close above 164.70 kills the reversal thesis.</i>
+
+🔴 <b>[EUR/CHF]</b> -- Short
+📊 <code>0.9320</code> | RSI <code>91.8</code>
+📍 Entry: <code>0.9500</code> → Stop: <code>0.9560</code> → TP: <code>0.9230</code>
+⚖️ R:R = 1:4.5
+💡 <i>RSI 91.8 is an extreme reading and price is extended far above SMA20/50 - the 52w high at 0.95 is the pullback short zone.</i>
+⚠️ <i>Risk: entry sits 1.9% above current price and requires a fresh leg up first - no fill if the market turns down before 0.95.</i>
