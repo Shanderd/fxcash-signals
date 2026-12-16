@@ -1,25 +1,3 @@
-===1796177083===crypto_expanded
-🔴 <b>SOL/USDT</b> -- Short
-📊 <code>72.16</code> | RSI <code>41.5</code>
-📍 Entry: <code>72.32</code> → Stop: <code>75.50</code> → TP: <code>60.41</code>
-⚖️ R:R = 1:3.7
-💡 <i>Solana keeps rejecting the falling SMA20 inside a lower-high structure below both moving averages, with the 52w low as the only major demand zone.</i>
-
-🔴 <b>XRP/USDT</b> -- Short
-📊 <code>0.9427</code> | RSI <code>37.6</code>
-📍 Entry: <code>0.9513</code> → Stop: <code>0.9850</code> → TP: <code>0.8700</code>
-⚖️ R:R = 1:2.4
-💡 <i>XRP is capped under the SMA20 (0.9513) while trading below the SMA50 (1.136), so a bounce into that average offers a short with the 52w low 0.87 as target.</i>
-
-🔴 <b>LTC/USDT</b> -- Short
-📊 <code>42.84</code> | RSI <code>41.7</code>
-📍 Entry: <code>43.68</code> → Stop: <code>45.90</code> → TP: <code>37.73</code>
-⚖️ R:R = 1:2.7
-💡 <i>Litecoin is pressing lower beneath the SMA20 (43.68) and SMA50 (51.24), so a retest of the SMA20 aligns with the downtrend toward the 52w low 37.73.</i>
-
-⚠️ <i>Risk: majors sit below both SMAs with BTC/ETH RSI near 30, so an oversold bounce can easily spike through SMA20 stops -- keep size small and wait for the pullback entry.</i>
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796193665===forex_expanded
 🔴 <b>GBP/JPY</b> -- Short
 📊 <code>209.30</code> | RSI <code>35.0</code>
@@ -781,3 +759,20 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 ⚖️ R:R = 1:4.5
 💡 <i>RSI 91.8 is an extreme reading and price is extended far above SMA20/50 - the 52w high at 0.95 is the pullback short zone.</i>
 ⚠️ <i>Risk: entry sits 1.9% above current price and requires a fresh leg up first - no fill if the market turns down before 0.95.</i>
+===1797440744===crypto_expanded
+🟢 <b>SOL/USDT</b> -- Long
+📊 <code>53.80</code> | RSI <code>24.9</code>
+📍 Entry: <code>53.33</code> → Stop: <code>51.20</code> → TP: <code>62.42</code>
+⚖️ R:R = 1:4.3
+💡 <i>Price is retesting the 52-week low at 53.33 with RSI 24.9 deeply oversold, setting up a support-bounce long toward SMA20.</i>
+⚠️ <i>Risk: a clean break under the 52w low leaves no support below and invalidates the setup.</i>
+
+🟢 <b>LINK/USDT</b> -- Long
+📊 <code>6.736</code> | RSI <code>21.1</code>
+📍 Entry: <code>6.72</code> → Stop: <code>6.40</code> → TP: <code>7.85</code>
+⚖️ R:R = 1:3.5
+💡 <i>LINK is pinned to the 52-week low at 6.72 with RSI 21.1 at the most oversold reading in the basket, favoring a mean-reversion push back to SMA20.</i>
+⚠️ <i>Risk: RSI this low confirms strong bearish momentum - a loss of 6.72 likely accelerates the sell-off.</i>
+
+<i>⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
