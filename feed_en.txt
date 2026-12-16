@@ -1,27 +1,3 @@
-===1796193665===forex_expanded
-🔴 <b>GBP/JPY</b> -- Short
-📊 <code>209.30</code> | RSI <code>35.0</code>
-📍 Entry: <code>210.16</code> → Stop: <code>211.00</code> → TP: <code>205.39</code>
-⚖️ R:R = 1:5.7
-💡 <i>Price capped below SMA20 and SMA50 near the 52w low zone, so a bounce into the 210.16-210.00 cluster offers a short with room to the 205.39 yearly low.</i>
-⚠️ <i>Risk: RSI already at 35.0 limits downside momentum - a reclaim of 210.16 invalidates the setup.</i>
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.8463</code> | RSI <code>67.1</code>
-📍 Entry: <code>0.8500</code> → Stop: <code>0.8550</code> → TP: <code>0.8304</code>
-⚖️ R:R = 1:3.9
-💡 <i>Price presses the 0.85 52w high with RSI at 67.1, so a push into the yearly extreme gives a mean-reversion short back toward SMA50.</i>
-⚠️ <i>Risk: strong USD trend (DXY RSI 76.4) can break the 52w high and extend the move.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8402</code> | RSI <code>80.5</code>
-📍 Entry: <code>1.8500</code> → Stop: <code>1.8650</code> → TP: <code>1.7893</code>
-⚖️ R:R = 1:4.0
-💡 <i>RSI at 80.5 with price pinned under the 1.85 52w max signals exhaustion, so a spike into the yearly high offers a short toward SMA50.</i>
-⚠️ <i>Risk: RSI > 70 marks an overbought extreme - reversal timing is uncertain and momentum can persist.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1796200663===stocks_expanded
 🟢 <b>CAC 40</b> -- Long
 📊 <code>8267.08</code> | RSI <code>44.9</code>
@@ -776,3 +752,27 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 <i>⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
+===1797441045===stocks_expanded
+🟢 <b>NVIDIA</b> -- Long
+📊 <code>119.815</code> | RSI <code>23.3</code>
+📍 Entry: <code>118.432</code> → Stop: <code>112.900</code> → TP: <code>131.156</code>
+⚖️ R:R = 1:2.3
+💡 <i>Oversold price pinned at 52-week low 118.25 with bullish reversal day (+0.50%), long entry on retest of that floor targeting SMA20.</i>
+⚠️ Risk: <i>Trend is down below both SMAs, so this is a counter-trend long - a break under 118.25 invalidates the setup.</i>
+
+🟢 <b>Goldman Sachs</b> -- Long
+📊 <code>781.410</code> | RSI <code>44.0</code>
+📍 Entry: <code>776.588</code> → Stop: <code>757.298</code> → TP: <code>820.953</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price sits just 1.2% above its 52-week low 772.31, entry on retest of that support with SMA20 as the recovery target.</i>
+⚠️ Risk: <i>Price remains below both SMA20 and SMA50, so failure at 772.31 opens the way to new lows.</i>
+
+🟢 <b>Google</b> -- Long
+📊 <code>263.125</code> | RSI <code>42.8</code>
+📍 Entry: <code>261.033</code> → Stop: <code>252.663</code> → TP: <code>280.283</code>
+⚖️ R:R = 1:2.3
+💡 <i>Higher low forming just above the 52-week low 259.00, buy limit on a pullback to that base aiming at SMA20.</i>
+⚠️ Risk: <i>Downtrend below both moving averages - a close under 259.00 breaks the base and cancels the idea.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
