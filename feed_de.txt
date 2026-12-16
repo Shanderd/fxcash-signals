@@ -1,26 +1,3 @@
-===1796197949===crypto_expanded
-📊 <b>Krypto-Analyse 02.12.2026</b> -- Retracement-Setups
-
-🔴 <b>BTC/USD</b> -- Short
-📊 <code>60008.71</code> | RSI <code>37.1</code>
-📍 Entry: <code>61626</code> → Stop: <code>62800</code> → TP: <code>55150</code>
-⚖️ R:R = 1:5.5
-💡 <i>Doppelt unter SMA20/SMA50 mit Erholung bis 61.6k als perfektes Retracement, aber Kurs bereits knapp über dem 52w-Tief birgt Abpraller-Gefahr.</i>
-
-🟢 <b>SOL/USD</b> -- Long
-📊 <code>72.64</code> | RSI <code>46.9</code>
-📍 Entry: <code>71.88</code> → Stop: <code>68.50</code> → TP: <code>86.85</code>
-⚖️ R:R = 1:4.4
-💡 <i>Preis über SMA20 mit Rücksetzer als Entry, doch SMA50 deutlich über dem Kurs erfordert starken Umkehrschub.</i>
-
-🟢 <b>DOGE/USD</b> -- Long
-📊 <code>0.0595</code> | RSI <code>52.4</code>
-📍 Entry: <code>0.0578</code> → Stop: <code>0.0540</code> → TP: <code>0.0687</code>
-⚖️ R:R = 1:2.9
-💡 <i>Stabilisierung über SMA20 mit neutral-positivem RSI, allerdings Widerstand an SMA50 und übergeordneter Abwärtstrend.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1796216567===commodities
 🔴 <b>Gold</b> -- Short
 📊 <code>3667.70</code> | RSI <code>32.8</code>
@@ -861,3 +838,19 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797426376===crypto_expanded
+🟢 <b>TRX/USDT</b> -- Long
+📊 <code>0.2811</code> | RSI <code>43.0</code>
+📍 Entry: <code>0.2784</code> → Stop: <code>0.2700</code> → TP: <code>0.2997</code>
+⚖️ R:R = 1:2.5
+💡 <i>Kurs über SMA20 als dynamische Unterstützung, Ziel ist SMA50.</i> ⚠️ Bruch unter 0.2700 setzt Abwärtstrend Richtung 52w-Tief 0.25 fort.
+
+🟢 <b>LINK/USDT</b> -- Long
+📊 <code>6.94</code> | RSI <code>22.7</code>
+📍 Entry: <code>6.74</code> → Stop: <code>6.50</code> → TP: <code>7.86</code>
+⚖️ R:R = 1:4.7
+💡 <i>Stark überverkauft direkt am 52w-Tief 6.74 - Chance auf technische Gegenbewegung bis SMA20.</i> ⚠️ Trend ist klar abwärts, Bruch unter 52w-Tief eröffnet Raum nach unten.
+
+⚠️ <i>Markt breit überverkauft (BTC RSI 26.3, ETH RSI 30.8), Long-Setups sind rein mean-reversion - Positionsgröße klein halten.</i>
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
