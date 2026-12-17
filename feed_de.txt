@@ -1,27 +1,3 @@
-===1796362970===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0810</code> | RSI <code>19.0</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.0988</code>
-⚖️ R:R = 1:3.8
-💡 <i>RSI 19 und 52w-Tief 1.08 deuten auf überverkauften Rücksetzer hin.</i>
-⚠️ <i>Dollar-Boom (DXY 21-Monats-Hoch, Fed-Zinserwartungen) könnte Abwärtstrend fortsetzen.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.2944</code> | RSI <code>22.2</code>
-📍 Entry: <code>1.2900</code> → Stop: <code>1.2850</code> → TP: <code>1.3154</code>
-⚖️ R:R = 1:5.1
-💡 <i>RSI 22.2 an 52w-Minimum 1.29 bietet Chance auf Korrektur zur SMA20.</i>
-⚠️ <i>Pfund unter starkem Druck durch starke USD-Dynamik -- Trendbruch nicht ausgeschlossen.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8568</code> | RSI <code>79.2</code>
-📍 Entry: <code>1.8600</code> → Stop: <code>1.8700</code> → TP: <code>1.8202</code>
-⚖️ R:R = 1:4.0
-💡 <i>RSI 79.2 an 52w-Hoch 1.86 signalisiert überkauften Bereich mit Korrekturpotenzial zur SMA20.</i>
-⚠️ <i>Starker Aufwärtstrend kann überkaufte Bedingungen lange ignorieren.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796398979===stocks_expanded
 ⚠️ <b>Marktlage:</b> US-Indizes unter Druck (Nasdaq -2.27%, Halbleiter -8%),europäische Indizes halten sich besser. Nur Long-Setups an Support-Levels.
 
@@ -858,3 +834,11 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 ⚖️ R:R = 1:2.3
 💡 <i>Stark überverkauft in der Nähe des 52w-Tiefs (279.10), Ziel an der SMA20.</i>
 ⚠️ <i>Risiko: Bankensektor unter Druck, Kurs unter beiden SMAs -- nur Zock auf Rebound.</i>
+===1797513353===commodities
+<b>Rohstoff-Update 17.12.2026</b> - 2 Setups, Brent übersprungen (SMA20 <code>4.15%</code> entfernt → über Entry-Limit)
+
+🟢 <b>Gold</b> - Long <i>(gemischtes Signal: Preis unter SMA50)</i>
+📊 <code>3711.40</code> | RSI <code>56.3</code>
+📍 Entry: <code>3688.40</code> → Stop: <code>3645.00</code> → TP: <code>3902.63</code>
+⚖️ R:R = 1:4.9
+💡 <i>Retracement an den SMA20 nach +2%-Erholung mit Katalysator Fed-Entscheidung, doch Preis bleibt unter SMA50 und Gold steht unter ökonomischem Druck.</i>
