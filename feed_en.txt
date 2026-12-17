@@ -1,29 +1,3 @@
-===1796295928===forex_expanded
-🔍 <b>Market Overview 03.12.2026</b> -- Analysis, not signals
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>160.418</code> | RSI <code>57.2</code>
-📍 Entry: <code>159.30</code> → Stop: <code>158.20</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:4.3
-💡 <i>Uptrend above SMA20/50, pullback into SMA20 zone offers continuation entry toward 52w high.</i>
-⚠️ <i>Risk: Tokyo intervention alert on yen weakness can spike volatility instantly.</i>
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0838</code> | RSI <code>19.1</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.1008</code>
-⚖️ R:R = 1:4.2
-💡 <i>RSI deeply oversold at 52w low 1.08, retracement entry at the floor targets SMA20 recovery.</i>
-⚠️ <i>Risk: Fed hike bets keep pressure on the euro -- this is a counter-trend fade, not trend-following.</i>
-
-🔴 <b>GBP/JPY</b> -- Short
-📊 <code>208.331</code> | RSI <code>32.9</code>
-📍 Entry: <code>209.90</code> → Stop: <code>211.00</code> → TP: <code>205.79</code>
-⚖️ R:R = 1:3.7
-💡 <i>Trading below both SMAs near 52w low, bounce into SMA20 cluster ~209.90 gives a lower-risk short.</i>
-⚠️ <i>Risk: RSI already near oversold -- a broad dollar pullback would squeeze this short quickly.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
 ===1796304057===stocks_expanded
 🟢 <b>Amazon</b> -- Long
 📊 <code>262.47</code> | RSI <code>47.7</code>
@@ -780,4 +754,29 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 ⚠️ ETH just printed +9.34% off the lows and Drake's attack warning is headline risk in both directions - size down.
 
 ⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797527453===stocks_expanded
+⚠️ <b>Analysis, not signals. Manage your risk.</b>
+
+🟢 <b>Amazon</b> -- Long
+📊 <code>259.160</code> | RSI <code>55.5</code>
+📍 Entry: <code>257.485</code> → Stop: <code>250.787</code> → TP: <code>272.892</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price holds above both SMAs with fresh bullish momentum, so a pullback to SMA50 offers a trend-continuation entry toward the 52w high.</i>
+⚠️ <i>TP sits at the 52w high - buyers may stall before it; stop must stay below SMA20 to avoid noise.</i>
+
+🟢 <b>Goldman Sachs</b> -- Long
+📊 <code>817.870</code> | RSI <code>51.3</code>
+📍 Entry: <code>812.848</code> → Stop: <code>792.758</code> → TP: <code>859.054</code>
+⚖️ R:R = 1:2.3
+💡 <i>Reclaim of SMA20 with neutral RSI sets up a retracement long into the falling SMA50 as the first major target.</i>
+⚠️ <i>Price is still capped by SMA50 - failure to break it keeps the broader downtrend intact.</i>
+
+🔴 <b>Russell 2000</b> -- Short
+📊 <code>2662.356</code> | RSI <code>37.1</code>
+📍 Entry: <code>2672.12</code> → Stop: <code>2711.16</code> → TP: <code>2582.31</code>
+⚖️ R:R = 1:2.3
+💡 <i>Index remains below SMA20 and SMA50, so a bounce into the SMA20 resistance zone keeps the bearish structure valid toward the 52w low.</i>
+⚠️ <i>Shorting a +2.13% rebound day carries squeeze risk - invalidation above SMA50 is mandatory.</i>
+
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
