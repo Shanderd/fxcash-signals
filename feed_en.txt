@@ -1,10 +1,3 @@
-===1796304057===stocks_expanded
-🟢 <b>Amazon</b> -- Long
-📊 <code>262.47</code> | RSI <code>47.7</code>
-📍 Entry: <code>260.06</code> → Stop: <code>255.51</code> → TP: <code>287.20</code>
-⚖️ R:R = 1:6
-💡 <i>Bullish SMA20 &gt; SMA50 alignment with price holding above both averages, pullback to SMA20 targets the 52w high at 287.20.</i>
-⚠️ <i>Break below SMA50 at 255.51 invalidates the bullish structure.</i>
 ===1796328548===commodities
 ⚠️ Analysis, not signals. Manage your risk.
 
@@ -779,4 +772,23 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 💡 <i>Index remains below SMA20 and SMA50, so a bounce into the SMA20 resistance zone keeps the bearish structure valid toward the 52w low.</i>
 ⚠️ <i>Shorting a +2.13% rebound day carries squeeze risk - invalidation above SMA50 is mandatory.</i>
 
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797527776===commodities
+⚠️ <b>Analysis, not signals. Manage your risk.</b>
+
+🟢 <b>XAU/USD (Gold)</b> -- Long (Mixed)
+📊 <code>3706.00</code> | RSI <code>55.9</code>
+📍 Entry: <code>3688.13</code> → Stop: <code>3645.00</code> → TP: <code>3902.52</code>
+⚖️ R:R = 1:5.0
+💡 <i>Reclaim of SMA20 in a mixed setup below SMA50 with RBC's bullish 2027 gold outlook as catalyst, though Fed rate headwinds remain a risk.</i>
+
+🟢 <b>XAG/USD (Silver)</b> -- Long (Mixed)
+📊 <code>43.3850</code> | RSI <code>50.8</code>
+📍 Entry: <code>43.28</code> → Stop: <code>42.00</code> → TP: <code>49.36</code>
+⚖️ R:R = 1:4.8
+💡 <i>Reclaim of SMA20 on strong +4.84% momentum in a mixed setup below SMA50 with gold's bullish 2027 outlook supporting the complex, though housing sector weakness pressures industrial demand.</i>
+
+<i>Brent: no signal - SMA20 is <code>3.56%</code> above current price, exceeding the <code>2%</code> entry distance limit.</i>
+
+⚠️ <b>Analysis, not signals. Manage your risk.</b>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
