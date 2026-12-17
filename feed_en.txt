@@ -1,16 +1,3 @@
-===1796225557===commodities
-🔴 <b>Brent</b> -- Short
-📊 <code>93.53</code> | RSI <code>51.9</code>
-📍 Entry: <code>93.83</code> (SMA20 retest) → Stop: <code>95.60</code> → TP: <code>85.00</code>
-⚖️ R:R = 1:5
-💡 <i>Price is pinned below SMA20 and SMA50 in a lower-high structure, pressured by falling crude prices and the new US energy permitting bill, but a surprise inventory draw or OPEC headline could squeeze shorts back above the 50-day average.</i>
-
-<b>Skipped instruments:</b>
-• <b>Gold</b> <code>3673.00</code> (RSI <code>33.2</code>) - nearest entry level SMA20 <code>3809.67</code> is <code>3.7%</code> away, beyond the <code>2%</code> limit; price sits below SMA20 and SMA50 after bouncing off the <code>3425.20</code> 52w low zone.
-• <b>Silver</b> <code>44.5550</code> (RSI <code>33.6</code>) - SMA20 <code>46.63</code> is <code>4.6%</code> away, no valid retracement entry inside the <code>2%</code> window; <i>both metals are deeply below their moving averages, so any bounce is counter-trend and reversal-sensitive near oversold RSI.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796281177===crypto_expanded
 🔴 <b>DOGE/USDT</b> -- Short
 📊 <code>0.0560</code> | RSI <code>41.6</code>
@@ -763,3 +750,29 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 <i>⚠️ Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797526840===forex_expanded
+⚠️ <b>Market Analysis - 17.12.2026</b>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0716</code> | RSI <code>24.6</code>
+📍 Entry: <code>1.07007</code> → Stop: <code>1.06397</code> → TP: <code>1.08412</code>
+⚖️ R:R = 1:2.2
+💡 <i>Price sits at the 52-week low with RSI deeply oversold, so a bounce toward SMA20 is the play.</i>
+⚠️ RSI 24.6 and 52w minimum - reversal risk is elevated, trend is still bearish below both SMAs.
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2776</code> | RSI <code>18.4</code>
+📍 Entry: <code>1.27588</code> → Stop: <code>1.26901</code> → TP: <code>1.29169</code>
+⚖️ R:R = 1:2.2
+💡 <i>Extreme RSI 18.4 at the 52-week low sets up a retracement toward SMA20 at 1.3001.</i>
+⚠️ Strong dollar momentum and ECB/BoE uncertainty can push price below the 52w floor before any bounce.
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.86870</code> | RSI <code>86.9</code>
+📍 Entry: <code>0.87029</code> → Stop: <code>0.87663</code> → TP: <code>0.85569</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 86.9 at the 52-week high points to an exhausted rally with SMA20 as the downside magnet.</i>
+⚠️ Price is at the 52w maximum - a continued USD squeeze can trigger the stop before any reversal.
+
+⚠️ <b>Analysis, not signals.</b> Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
