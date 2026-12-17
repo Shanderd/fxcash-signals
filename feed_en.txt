@@ -1,22 +1,3 @@
-===1796281177===crypto_expanded
-🔴 <b>DOGE/USDT</b> -- Short
-📊 <code>0.0560</code> | RSI <code>41.6</code>
-📍 Entry: <code>0.0576</code> → Stop: <code>0.0600</code> → TP: <code>0.0500</code>
-⚖️ R:R = 1:3.2
-💡 <i>Price is capped below SMA20/SMA50 in a broad crypto sell-off, so a bounce into the falling SMA20 near 0.0576 offers a short entry toward the 52-week low at 0.05.</i>
-⚠️ Risk: stop sits just above the SMA20 cluster, so a sharp relief rally through 0.06 would invalidate the bearish continuation.
-
-🔴 <b>BCH/USDT</b> -- Short
-📊 <code>203.30</code> | RSI <code>45.1</code>
-📍 Entry: <code>206.53</code> → Stop: <code>212.00</code> → TP: <code>180.95</code>
-⚖️ R:R = 1:4.7
-💡 <i>BCH remains below both SMAs with RSI still mid-range, and the SMA20 at 206.53 is a nearby retracement level for shorts aiming at the 52-week low.</i>
-⚠️ Risk: RSI 45 leaves room for a deeper squeeze higher before the downtrend resumes.
-
-<b>Market context</b>: BTC <code>56911</code> (RSI <code>28.1</code>), ETH <code>1592</code> (RSI <code>29.6</code>), AVAX RSI <code>27.7</code>, TRX RSI <code>24.1</code> -- broad market is oversold below all SMAs, so counter-trend bounce risk is elevated and shorts should use tight stops.
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796295928===forex_expanded
 🔍 <b>Market Overview 03.12.2026</b> -- Analysis, not signals
 
@@ -776,3 +757,27 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <b>Analysis, not signals.</b> Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1797527166===crypto_expanded
+🟢 <b>AVAX</b> -- Long
+📊 <code>6.0060</code> | RSI <code>45.5</code>
+📍 Entry: <code>5.875</code> → Stop: <code>5.55</code> → TP: <code>6.95</code>
+⚖️ R:R = 1:3.3
+💡 <i>Price reclaimed SMA20 with room below toward SMA50 - plan is to buy the pullback into the SMA20, not chase the +5.85% candle.</i>
+⚠️ Still below SMA50 in a broader downtrend (52w high 14.91), so this is only a counter-trend long - cut if 5.55 breaks.
+
+🔴 <b>LINK</b> -- Short
+📊 <code>7.5910</code> | RSI <code>37.0</code>
+📍 Entry: <code>7.7718</code> → Stop: <code>8.10</code> → TP: <code>6.71</code>
+⚖️ R:R = 1:3.2
+💡 <i>Below both SMA20 and SMA50 with the SMA20 capping the bounce - sell the retest into 7.77.</i>
+⚠️ Today's +9.19% bounce shows buyers stepping in near the 52w low 6.71, so a squeeze back through SMA20 would invalidate the idea.
+
+🔴 <b>ETH</b> -- Short
+📊 <code>1485.79</code> | RSI <code>42.3</code>
+📍 Entry: <code>1493.25</code> → Stop: <code>1550</code> → TP: <code>1245.52</code>
+⚖️ R:R = 1:4.4
+💡 <i>Price is pinned under a falling SMA20 / SMA50 stack - fade the bounce into the 1493 retest, targeting the 52w low.</i>
+⚠️ ETH just printed +9.34% off the lows and Drake's attack warning is headline risk in both directions - size down.
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
