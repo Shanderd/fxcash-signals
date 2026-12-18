@@ -1,29 +1,3 @@
-===1796395303===crypto_expanded
-📊 <b>Market overview</b>: broad crypto selloff - BTC below all SMAs (RSI 25.9), total cap under $2T on quantum/encryption fears.
-
-🟢 <b>BTC/USD</b> -- Long
-📊 <code>51594.71</code> | RSI <code>25.9</code>
-📍 Entry: <code>50093.69</code> → Stop: <code>48800.00</code> → TP: <code>60167.93</code>
-⚖️ R:R = 1:7.8
-💡 <i>Deep oversold bounce play at the 52w low, targeting SMA20 mean reversion.</i>
-⚠️ <i>Risk: break of 52w floor opens way to uncharted downside - quantum headline risk is live.</i>
-
-🟢 <b>XRP/USD</b> -- Long
-📊 <code>0.8165</code> | RSI <code>29.1</code>
-📍 Entry: <code>0.8100</code> → Stop: <code>0.7800</code> → TP: <code>0.9330</code>
-⚖️ R:R = 1:4.1
-💡 <i>Buy limit at the 52w low with RSI 29, targeting a retest of SMA20.</i>
-⚠️ <i>Risk: losing 0.81 support invalidates the whole structure.</i>
-
-🔴 <b>DOGE/USD</b> -- Short
-📊 <code>0.0559</code> | RSI <code>56.5</code>
-📍 Entry: <code>0.0572</code> → Stop: <code>0.0600</code> → TP: <code>0.0500</code>
-⚖️ R:R = 1:2.6
-💡 <i>Short into SMA20 retest within a confirmed downtrend, targeting the 52w low.</i>
-⚠️ <i>Risk: DOGE holding above SMA50-adjacent support would trap shorts.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1796406494===forex_expanded
 🟢 <b>USD/JPY</b> -- Long
 📊 <code>160.67</code> | RSI <code>62.4</code>
@@ -798,3 +772,24 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1797613608===crypto_expanded
+🟢 <b>ETH/USDT</b> -- Long
+📊 <code>1502.02</code> | RSI <code>57.1</code>
+📍 Entry: <code>1483.52</code> → Stop: <code>1430.00</code> → TP: <code>1765.23</code>
+⚖️ R:R = 1:5.3
+💡 <i>Price reclaimed SMA20 after 4.65% bounce, pullback to 1483 offers entry toward SMA50 resistance.</i>
+
+🟢 <b>LINK/USDT</b> -- Long
+📊 <code>7.8070</code> | RSI <code>54.5</code>
+📍 Entry: <code>7.70</code> → Stop: <code>7.25</code> → TP: <code>9.02</code>
+⚖️ R:R = 1:2.9
+💡 <i>Strong 4.89% push above SMA20 with room to SMA50, entry on retest of 7.70 support.</i>
+
+🟢 <b>UNI/USDT</b> -- Long
+📊 <code>4.1651</code> | RSI <code>64.7</code>
+📍 Entry: <code>4.08</code> → Stop: <code>3.85</code> → TP: <code>5.15</code>
+⚖️ R:R = 1:4.7
+💡 <i>Momentum above SMA20 targets SMA50 at 5.15, retracement to 4.08 keeps risk defined below recent swing.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
