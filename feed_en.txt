@@ -1,24 +1,3 @@
-===1796406494===forex_expanded
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>160.67</code> | RSI <code>62.4</code>
-📍 Entry: <code>159.47</code> → Stop: <code>158.50</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:4.6
-💡 <i>Uptrend above SMA20/50, buying the pullback to SMA20 toward the 52w high at 163.98.</i>
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0833</code> | RSI <code>20.4</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.0989</code>
-⚖️ R:R = 1:3.8
-💡 <i>Deeply oversold RSI at the 52w low 1.0800 favors a bounce back to SMA20 1.0989.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8567</code> | RSI <code>79.1</code>
-📍 Entry: <code>1.8600</code> → Stop: <code>1.8700</code> → TP: <code>1.8202</code>
-⚖️ R:R = 1:4.0
-💡 <i>Overbought RSI at the 52w high 1.8600 sets up a pullback toward SMA20 1.8202.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796413151===stocks_expanded
 🔴 <b>S&amp;P 500</b> -- Short
 📊 <code>7306.81</code> | RSI <code>40.6</code>
@@ -790,6 +769,34 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 📍 Entry: <code>4.08</code> → Stop: <code>3.85</code> → TP: <code>5.15</code>
 ⚖️ R:R = 1:4.7
 💡 <i>Momentum above SMA20 targets SMA50 at 5.15, retracement to 4.08 keeps risk defined below recent swing.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797613839===stocks_expanded
+⚠️ <b>Market analysis 18.12.2026</b> - broad rebound (+1.5% S&amp;P), but most indices still below SMA50. 3 retracement setups:
+
+🟢 <b>GOOGL</b> -- Long
+📊 <code>281.35</code> | RSI <code>39.5</code>
+📍 Entry: <code>279.52</code> → Stop: <code>275.50</code> → TP: <code>297.47</code>
+⚖️ R:R = 1:4.5
+💡 <i>Price reclaimed SMA20 with RSI near 40, pullback into SMA20 offers a rebound trade toward the SMA50 ceiling.</i>
+⚠️ <i>Risk: rejection at SMA20 keeps the stock capped under the falling SMA50 (297.5).</i>
+
+🔴 <b>JPM</b> -- Short
+📊 <code>305.89</code> | RSI <code>35.1</code>
+📍 Entry: <code>311.13</code> → Stop: <code>317.50</code> → TP: <code>279.10</code>
+⚖️ R:R = 1:5.0
+💡 <i>Below both SMA20 and SMA50 with weak RSI, a bounce into SMA20 is a sell-the-retracement setup toward the 52w low zone.</i>
+⚠️ <i>Risk: banks rallying with the broad market could drive price straight through SMA20.</i>
+
+🟢 <b>GS</b> -- Long
+📊 <code>827.08</code> | RSI <code>49.0</code>
+📍 Entry: <code>810.83</code> → Stop: <code>798.00</code> → TP: <code>861.09</code>
+⚖️ R:R = 1:3.9
+💡 <i>Price holding above SMA20 while still below SMA50, a retest of SMA20 gives a pullback entry for the gap-fill toward SMA50.</i>
+⚠️ <i>Risk: failure below 800 opens the way to the 52w low area near 770.</i>
+
+<i>Note: Broadcom RSI 73.6 is overbought - avoid chasing longs there.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
