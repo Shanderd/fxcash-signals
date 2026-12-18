@@ -1,24 +1,3 @@
-===1796413151===stocks_expanded
-🔴 <b>S&amp;P 500</b> -- Short
-📊 <code>7306.81</code> | RSI <code>40.6</code>
-📍 Entry: <code>7358.48</code> → Stop: <code>7415.00</code> → TP: <code>7180.00</code>
-⚖️ R:R = 1:3.2
-💡 <i>Index broke below both SMAs and retest of falling SMA20 offers short entry with 0.7% distance.</i>
-
-🟢 <b>Google</b> -- Long
-📊 <code>285.81</code> | RSI <code>45.1</code>
-📍 Entry: <code>285.30</code> → Stop: <code>278.00</code> → TP: <code>311.36</code>
-⚖️ R:R = 1:3.5
-💡 <i>Price holding just above SMA20 while SMA50 at 311.36 remains the upside magnet.</i>
-
-🔴 <b>Apple</b> -- Short
-📊 <code>345.88</code> | RSI <code>38.0</code>
-📍 Entry: <code>351.17</code> → Stop: <code>358.00</code> → TP: <code>332.00</code>
-⚖️ R:R = 1:2.8
-💡 <i>Price lost SMA20 with weak RSI, bounce into 351.17 resistance keeps the bearish structure intact.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
 ===1796434688===commodities
 <b>Gold</b> - mixed (above SMA20, below SMA50)
 
@@ -797,6 +776,23 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 ⚠️ <i>Risk: failure below 800 opens the way to the 52w low area near 770.</i>
 
 <i>Note: Broadcom RSI 73.6 is overbought - avoid chasing longs there.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797614125===commodities
+🔴 <b>XAU/USD</b> -- Short
+📊 <code>3665.60</code> | RSI <code>50.0</code>
+📍 Entry: <code>3688.56</code> → Stop: <code>3750.00</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:4.3
+💡 <i>Bearish structure below both SMAs on gold repatriation into ingots and Newmont's 23% slide, but the upcoming Fed decision is a sharp reversal risk.</i>
+
+🔴 <b>XAG/USD</b> -- Short
+📊 <code>42.9550</code> | RSI <code>50.1</code>
+📍 Entry: <code>43.2134</code> → Stop: <code>43.9000</code> → TP: <code>40.0500</code>
+⚖️ R:R = 1:4.6
+💡 <i>Lower highs under declining SMA20/SMA50 as falling oil cools inflation-hedge demand, while the Fed decision this week keeps reversal risk elevated.</i>
+
+<i>Brent skipped: SMA20 entry sits 3.07% from price, exceeding the 2% limit.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
