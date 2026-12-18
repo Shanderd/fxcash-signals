@@ -1,20 +1,3 @@
-===1796423158===commodities
-🟢 <b>Gold</b> -- Long <i>(gemischtes Signal: Preis unter SMA50)</i>
-📊 <code>3820.10</code> | RSI <code>46.7</code>
-📍 Entry: <code>3780.22</code> → Stop: <code>3745.00</code> → TP: <code>3984.45</code>
-⚖️ R:R = 1:5.8
-💡 <i>SMA20-Retracement nach Erholung über dem SMA20, Katalysator sind die überraschend schwachen US-Arbeitsmarktdaten mit Gold-Rally, Risiko bleibt der Abpraller am SMA50 als Widerstand.</i>
-
-🟢 <b>Silber</b> -- Long <i>(gemischtes Signal: Preis unter SMA50)</i>
-📊 <code>46.50</code> | RSI <code>44.1</code>
-📍 Entry: <code>46.01</code> → Stop: <code>44.90</code> → TP: <code>52.52</code>
-⚖️ R:R = 1:5.4
-💡 <i>SMA20-Retracement innerhalb der Erholung über dem SMA20, Katalysator ist die Edelmetall-Stärke nach dem Gold-Rebound, Risiko ist der große Abstand zum SMA50 als Fernziel.</i>
-
-<b>Brent</b>: <i>Kein Signal - das SMA20-Retracement bei <code>93.49</code> läge <code>2.24%</code> über dem aktuellen Preis und verstößt damit gegen die 2%-Distanzregel, zudem bleibt das Setup unter beiden SMAs rein bärisch ohne sauberen Retracement-Einstieg.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796496309===crypto_expanded
 🔴 <b>Kryptomarkt-Lage</b> - kein Short-Setups
 📊 <code>BTC 43384</code> | RSI <code>11.8</code> | <code>-50% in 1 Monat</code>
@@ -840,3 +823,27 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797599433===stocks_expanded
+🟢 <b>S&amp;P 500</b> -- Long
+📊 <code>7196.60</code> | RSI <code>45.2</code>
+📍 Entry: <code>7187.86</code> → Stop: <code>7100.00</code> → TP: <code>7448.30</code>
+⚖️ R:R = 1:3.0
+💡 <i>Erholung über SMA20 nach starkem Tag (+3.19%), Ziel ist SMA50 als nächster Widerstand.</i>
+⚠️ Risiko: Kurs noch unter SMA50 und Monatsverlust-Serie laut Nachrichten nicht gebrochen.
+
+🟢 <b>Google</b> -- Long
+📊 <code>279.920</code> | RSI <code>52.9</code>
+📍 Entry: <code>277.766</code> → Stop: <code>269.151</code> → TP: <code>297.581</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis hält knapp über SMA20, Chance auf Anstieg zur SMA50 bei neutralem RSI.</i>
+⚠️ Risiko: SMA50 über dem Kurs als klarer Widerstand, Abpraller möglich.
+
+🟢 <b>Amazon</b> -- Long
+📊 <code>259.430</code> | RSI <code>55.7</code>
+📍 Entry: <code>257.742</code> → Stop: <code>250.991</code> → TP: <code>273.270</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis über SMA20 und SMA50 - Aufwärtstrend, Ziel am 52-Wochen-Hoch.</i>
+⚠️ Risiko: 52w-Hoch als Verkaufszone, Gewinnmitnahmen nach Anstieg möglich.
+
+<i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
