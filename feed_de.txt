@@ -1,26 +1,3 @@
-===1796410616===crypto_expanded
-🟢 <b>BTC/USD</b> -- Long
-📊 <code>49102.64</code> | RSI <code>22.2</code>
-📍 Entry: <code>48800.00</code> → Stop: <code>47000.00</code> → TP: <code>60043.33</code> (SMA20)
-⚖️ R:R = 1:6.2
-💡 <i>RSI massiv überverkauft direkt am 52-Wochen-Tief, Retracement-Long auf SMA20-Ziel.</i>
-
-🟢 <b>XRP/USD</b> -- Long
-📊 <code>0.7776</code> | RSI <code>24.8</code>
-📍 Entry: <code>0.7600</code> → Stop: <code>0.7200</code> → TP: <code>0.9311</code> (SMA20)
-⚖️ R:R = 1:4.3
-💡 <i>Überverkauft am 52-Wochen-Minimum, Abpraller Richtung SMA20 als Fernziel.</i>
-
-🟢 <b>LTC/USD</b> -- Long
-📊 <code>38.0260</code> | RSI <code>41.5</code>
-📍 Entry: <code>37.80</code> → Stop: <code>36.60</code> → TP: <code>42.49</code> (SMA20)
-⚖️ R:R = 1:3.9
-💡 <i>Preis punktgenau am 52-Wochen-Tief, Korrektur-Long zur SMA20 als Ausgleich.</i>
-
-⚠️ <b>Risiko:</b> Gesamter Kryptomarkt im Abverkauf (BTC −6,9 %, Fed-Zinserhöhungen anvisiert) -- Longs sind gegen den übergeordneten Trend und nur mit engem Stop traden.
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
 ===1796423158===commodities
 🟢 <b>Gold</b> -- Long <i>(gemischtes Signal: Preis unter SMA50)</i>
 📊 <code>3820.10</code> | RSI <code>46.7</code>
@@ -840,3 +817,26 @@ Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Dre
 
 ⚠️ <i>Keine Anlageberatung. Positionen absichern, Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797599151===crypto_expanded
+📊 <b>CRYPTO-UPDATE</b> -- 18.12.2026
+
+Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin überkauft (RSI 71+).
+
+🟢 <b>Avalanche (AVAX)</b> -- Long
+📊 <code>5.858</code> | RSI <code>62.2</code>
+📍 Entry: <code>5.840</code> → Stop: <code>5.650</code> → TP: <code>6.900</code>
+⚖️ R:R = 1:5.6
+💡 <i>Einziger großer Coin klar über SMA20 mit Platz bis SMA50 -- Pullback an den SMA20 als Einstieg.</i>
+⚠️ Risiko: SMA50 bei 6.90 bleibt starkes dynamisches Hindernis im Abwärtstrend.
+
+🟢 <b>Tron (TRX)</b> -- Long
+📊 <code>0.2809</code> | RSI <code>65.7</code>
+📍 Entry: <code>0.2763</code> → Stop: <code>0.2680</code> → TP: <code>0.2972</code>
+⚖️ R:R = 1:2.5
+💡 <i>Stabil über SMA20 mit SMA50 als nächstes Ziel -- Retracement an den SMA20 abwarten.</i>
+⚠️ Risiko: RSI nähert sich Überkauft-Zone, Kurs noch unter SMA50 = Trendumkehr nicht bestätigt.
+
+<i>Keine Signale für BTC, ETH, SOL &amp; Co -- alle unter SMA20/SMA50, Retracement-Levels zu weit entfernt (&gt;3%).</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
