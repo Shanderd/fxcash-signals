@@ -1,18 +1,3 @@
-===1796661481===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0871</code> | RSI <code>33.0</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0750</code> → TP: <code>1.1121</code>
-⚖️ R:R = 1:6.4
-💡 <i>Preis am 52-Wochen-Tief 1.08, Long auf Rücksetzer an diese Marke mit Fernziel SMA50. Risiko: Dollar stark (DXY an 21-Monats-Hoch), Trend ist abwärts gerichtet.</i>
-
-🔴 <b>NZD/USD</b> -- Short
-📊 <code>1.8524</code> | RSI <code>73.0</code>
-📍 Entry: <code>1.8600</code> → Stop: <code>1.8700</code> → TP: <code>1.7944</code>
-⚖️ R:R = 1:6.6
-💡 <i>RSI überkauft am 52-Wochen-Hoch, Short per Korrektur nach oben auf die 1.86. Risiko: Aufwärtsmomentum intakt über beiden SMAs - Reversal-Setup gegen den Trend.</i>
-
-⚠️ <i>Analyse, keine Signale. RSI-Extreme an 52w-Marken deuten auf mögliche Umkehr hin - Positionen klein halten.</i>
-💡 <i>Cashback bei jedem Trade → </i><a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1796675605===stocks_expanded
 ⚠️ <b>Analyse, keine Signale</b> -- Risikomanagement beachten!
 
@@ -839,3 +824,27 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797771948===crypto_expanded
+🔴 <b>BTC/USDT</b> -- Short
+📊 <code>46531.74</code> | RSI <code>50.4</code>
+📍 Entry: <code>47906.28</code> → Stop: <code>49200.00</code> → TP: <code>40863.93</code>
+⚖️ R:R = 1:5.9
+💡 <i>Kurs unter SMA20 und SMA50 - Rücklauf an SMA20 als Widerstand für Fortsetzung Richtung 52w-Tief.</i>
+⚠️ Risiko: Abstand zum Entry ~2.95%, Stop liegt über SMA20 - bei Bruch über 49200 ist die Short-These invalidiert.
+
+🔴 <b>XRP/USDT</b> -- Short
+📊 <code>0.7852</code> | RSI <code>53.4</code>
+📍 Entry: <code>0.7902</code> → Stop: <code>0.8150</code> → TP: <code>0.6800</code>
+⚖️ R:R = 1:4.4
+💡 <i>Preis knapp unter SMA20 und deutlich unter SMA50 - Retracement an SMA20 als Einstieg für Abwärtsbewegung zum 52w-Tief 0.68.</i>
+⚠️ Risiko: Stop nur 3.1% über Entry, enge Handelsspanne - Volatilitätsspitze kann Stop auslösen.
+
+🟢 <b>SOL/USDT</b> -- Long
+📊 <code>60.09</code> | RSI <code>47.2</code>
+📍 Entry: <code>59.84</code> → Stop: <code>57.80</code> → TP: <code>71.08</code>
+⚖️ R:R = 1:5.5
+💡 <i>SMA20 hält als kurzfristige Unterstützung, Ziel ist der Rücklauf an SMA50 bei 71.08.</i>
+⚠️ Risiko: Übergeordneter Trend bleibt abwärts (unter SMA50) - bei Verlust der 59.84 fällt der Kurs Richtung 52w-Tief 53.00.
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
