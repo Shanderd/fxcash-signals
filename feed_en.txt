@@ -1,27 +1,3 @@
-===1796683055===forex_expanded
-⚠️ <b>Analysis, not signals.</b> Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0873</code> | RSI <code>33.4</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0760</code> → TP: <code>1.0974</code>
-⚖️ R:R = 1:4.3
-💡 <i>Price presses the 52w minimum at 1.0800 while trading below both SMAs - pullback into that base offers a bounce toward SMA20.</i>
-⚠️ <i>Risk: downtrend is intact below SMA20/SMA50, so a break of 1.0760 opens the way for new lows.</i>
-
-🟢 <b>AUD/USD</b> -- Long
-📊 <code>0.6585</code> | RSI <code>19.5</code>
-📍 Entry: <code>0.6550</code> → Stop: <code>0.6495</code> → TP: <code>0.6698</code>
-⚖️ R:R = 1:2.7
-💡 <i>RSI 19.5 shows deep oversold conditions at the 52w low zone, with SMA20 at 0.6698 as the first magnet.</i>
-⚠️ <i>Risk: heavy bearish momentum below all SMAs means the oversold state can persist if 0.6495 fails.</i>
-
-🔴 <b>GBP/JPY</b> -- Short
-📊 <code>208.20</code> | RSI <code>37.2</code>
-📍 Entry: <code>209.61</code> → Stop: <code>210.60</code> → TP: <code>206.59</code>
-⚖️ R:R = 1:3.0
-💡 <i>Price sits below SMA20 and SMA50 near the 52w low - a bounce into the 209.61 SMA20 cluster is a retracement sell toward the 206.59 extreme.</i>
-⚠️ <i>Risk: 52w low at 206.59 may trigger profit-taking and a double-bottom bounce before the target.</i>
 ===1796689426===stocks_expanded
 🟢 <b>Google</b> -- Long
 📊 <code>287.75</code> | RSI <code>52.2</code>
@@ -812,3 +788,28 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
+===1797873048===stocks_expanded
+⚠️ <b>ANALYSIS 21.12.2026 -- not signals, manage your risk!</b>
+
+🟢 <b>S&P 500</b> -- Long
+📊 <code>7323.810</code> | RSI <code>46.2</code>
+📍 Entry: <code>7296.74</code> → Stop: <code>7188.47</code> → TP: <code>7545.77</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price holds above SMA20 after bouncing from it, with room to the SMA50 ceiling. Risk: rejection of the SMA50 keeps the index capped in the 7214-7429 range.</i>
+
+🟢 <b>Goldman Sachs</b> -- Long
+📊 <code>819.300</code> | RSI <code>40.8</code>
+📍 Entry: <code>814.314</code> → Stop: <code>794.369</code> → TP: <code>860.187</code>
+⚖️ R:R = 1:2.3
+💡 <i>Pullback entry at the rising SMA20 with the SMA50 as the upside magnet. Risk: break below 799 invalidates the SMA20 support and opens the way to the 52w low zone.</i>
+
+🟢 <b>NVIDIA</b> -- Long
+📊 <code>141.600</code> | RSI <code>39.2</code>
+📍 Entry: <code>140.154</code> → Stop: <code>134.370</code> → TP: <code>153.458</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price reclaimed SMA20, retest of 140.20 keeps the long path to SMA50 open. Risk: heavy gap to SMA50 means the trade can stall well before the target.</i>
+
+<i>Note: Meta (RSI 69.6) and Broadcom (RSI 69.9) are at overbought extremes -- reversal risk elevated.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
