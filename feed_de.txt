@@ -1,28 +1,3 @@
-===1796675605===stocks_expanded
-⚠️ <b>Analyse, keine Signale</b> -- Risikomanagement beachten!
-
-🟢 <b>Google</b> -- Long
-📊 <code>288.19</code> | RSI <code>52.4</code>
-📍 Entry: <code>285.45</code> (SMA20) → Stop: <code>277.00</code> → TP: <code>310.24</code> (SMA50)
-⚖️ R:R = 1:2.9
-💡 <i>Kurs über SMA20 mit Retracement an das Momentumband, Ziel ist die SMA50 als Fernziel.</i>
-⚠️ Risiko: Rückfall unter SMA20 nimmt das Setup sofort zurück.
-
-🔴 <b>Meta</b> -- Short
-📊 <code>651.19</code> | RSI <code>55.7</code>
-📍 Entry: <code>659.65</code> (SMA50) → Stop: <code>672.50</code> → TP: <code>622.70</code> (SMA20)
-⚖️ R:R = 1:2.9
-💡 <i>Erholung über dem SMA20 stößt an die abwärts gerichtete SMA50 als Widerstand.</i>
-⚠️ Risiko: Ausbruch über SMA50 öffnet den Weg in Richtung 52w-Hoch.
-
-🔴 <b>FTSE 100</b> -- Short
-📊 <code>10976.93</code> | RSI <code>63.2</code>
-📍 Entry: <code>11022.97</code> (52w-Hoch) → Stop: <code>11125.00</code> → TP: <code>10712.09</code> (SMA20)
-⚖️ R:R = 1:3.0
-💡 <i>Index direkt am 52w-Hoch -- Umkehrwarnung laut Regel 9, SMA20 als Rückkehrziel.</i>
-⚠️ Risiko: Rekordjagd kann ohne Rücksicht weiterlaufen.
-
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
 ===1796687285===crypto_expanded
 ⚠️ <b>Krypto-Marktlage 08.12.2026</b>: Fast alle Coins unter SMA20 und SMA50, mehrere mit RSI &lt; 30 - breite Überverkauft-Situation, Trend weiter abwärts. Nachrichtenlage gemischt (Chamath „Short Crypto" vs. Binance beruhigt Quantum-Sorgen).
 
@@ -848,3 +823,26 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1797858033===forex_expanded
+⚠️ <b>Technische Analyse - keine Signale</b>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.2787</code> | RSI <code>25.1</code>
+📍 Entry: <code>1.28029</code> (SMA20) → Stop: <code>1.28664</code> → TP: <code>1.26568</code> (52w-Tief)
+⚖️ R:R = 1:2.2
+💡 <i>Klärung unter beiden SMAs angesichts des 52w-Tiefs als Abwärtsziel; RSI überverkauft, daher nur per Limit am SMA20.</i>
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>161.608</code> | RSI <code>69.7</code>
+📍 Entry: <code>161.425</code> (SMA20) → Stop: <code>160.692</code> → TP: <code>163.111</code> (52w-Hoch)
+⚖️ R:R = 1:2.2
+💡 <i>Aufwärtstrend über SMA20/SMA50 mit Kursziel am 52w-Hoch; RSI knapp unter 70, Umkehrgefahr bei Überschreitung beachten.</i>
+
+🔴 <b>EUR/USD</b> -- Short
+📊 <code>1.0711</code> | RSI <code>34.0</code>
+📍 Entry: <code>1.07260</code> (SMA20) → Stop: <code>1.07858</code> → TP: <code>1.05884</code> (52w-Tief)
+⚖️ R:R = 1:2.2
+💡 <i>Preis unter SMA20/SMA50 mit Fokus auf das 52w-Tief laut Wochenprognose; Kurs direkt am Extrem, daher nur Retracement-Short mit engem Stop.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
