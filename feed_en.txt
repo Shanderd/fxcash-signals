@@ -1,26 +1,3 @@
-===1796670264===crypto_expanded
-⚠️ <b>Analysis, not signals.</b> Market-wide capitulation: most majors below both SMAs with RSI in deep oversold territory.
-
-🟢 <b>BTC/USD</b> -- Long
-📊 <code>47559.53</code> | RSI <code>23.4</code>
-📍 Entry: <code>46500</code> → Stop: <code>43000</code> → TP: <code>56952</code> (SMA20)
-⚖️ R:R = 1:3.0
-💡 <i>Pattern: RSI 23.4 with reports of "every bottom signal flashing" suggests seller exhaustion, first rebound target is the distant SMA20; Risk: break of 52w low 40864 opens a new leg down.</i>
-
-🟢 <b>TRX/USD</b> -- Long
-📊 <code>0.2662</code> | RSI <code>19.9</code>
-📍 Entry: <code>0.2600</code> → Stop: <code>0.2480</code> → TP: <code>0.2930</code> (SMA20)
-⚖️ R:R = 1:2.75
-💡 <i>Pattern: extreme RSI 19.9 with price sitting just above the 52w low 0.25 favours a mean-reversion bounce to SMA20; Risk: loss of 0.2500 support invalidates the setup.</i>
-
-🟢 <b>ETH/USD</b> -- Long
-📊 <code>1457.58</code> | RSI <code>28.0</code>
-📍 Entry: <code>1420.00</code> → Stop: <code>1340.00</code> → TP: <code>1624.46</code> (SMA20)
-⚖️ R:R = 1:2.55
-💡 <i>Pattern: oversold RSI 28.0 with price 20% below SMA20 sets up a technical retracement toward the mean; Risk: a close below 1340 re-tests the 52w low 1245.52.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
 ===1796683055===forex_expanded
 ⚠️ <b>Analysis, not signals.</b> Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
@@ -814,3 +791,24 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ Manage your risk - position size matters more than any single setup.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797872718===crypto_expanded
+🟢 <b>ETH/USD</b> -- Long
+📊 <code>1482.16</code> | RSI <code>53.5</code>
+📍 Entry: <code>1464.48</code> → Stop: <code>1420.00</code> → TP: <code>1721.86</code>
+⚖️ R:R = 1:5.8
+💡 <i>Price reclaimed SMA20 while ETFs posted $47.8M weekly inflow and Bitmine crossed 5% of ETH supply, so a pullback to SMA20 offers a long toward SMA50 resistance.</i>
+
+🟢 <b>LINK/USD</b> -- Long
+📊 <code>7.668</code> | RSI <code>54.5</code>
+📍 Entry: <code>7.512</code> → Stop: <code>7.150</code> → TP: <code>8.800</code>
+⚖️ R:R = 1:3.6
+💡 <i>Price holds above SMA20 with neutral RSI, and a retest of that average keeps the recovery structure intact toward SMA50.</i>
+
+🔴 <b>SOL/USD</b> -- Short
+📊 <code>57.57</code> | RSI <code>46.0</code>
+📍 Entry: <code>59.07</code> → Stop: <code>61.20</code> → TP: <code>53.00</code>
+⚖️ R:R = 1:2.8
+💡 <i>Solana trades below both moving averages in a broad drawdown, so a bounce into SMA20 is a shorting opportunity toward the 52-week low.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
