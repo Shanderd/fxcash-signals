@@ -1,19 +1,3 @@
-===1796703128===commodities
-🟢 <b>Gold</b> -- Long
-📊 <code>3811.70</code> | RSI <code>47.2</code>
-📍 Entry: <code>3748.74</code> → Stop: <code>3700.00</code> → TP: <code>3965.85</code>
-⚖️ R:R = 1:4.5
-💡 <i>Gemischtes Signal: Retracement an SMA20 mit Fed-Sitzung als Katalysator, doch Preis unter SMA50 bleibt Risiko für die Fortsetzung nach oben.</i>
-
-🟢 <b>Silber</b> -- Long
-📊 <code>46.09</code> | RSI <code>47.1</code>
-📍 Entry: <code>45.29</code> → Stop: <code>44.00</code> → TP: <code>51.81</code>
-⚖️ R:R = 1:5.0
-💡 <i>Gemischtes Signal: Retracement an SMA20 nach +3.26%-Impuls mit Gold-Rallye als Katalysator, jedoch schwächt der Abstand zur SMA50 bei <code>51.81</code> die Long-These.</i>
-
-⚠️ <b>Brent</b> - kein Signal: SMA20-Einstieg bei <code>92.93</code> liegt über <code>2%</code> vom aktuellen Preis entfernt.
-
-<i>Analyse, keine Anlageberatung. Risikomanagement beachten.</i>
 ===1796734865===forex_expanded
 🔍 <b>Markt-Überblick 08.12.2026</b> -- ⚠️ reine Analyse, keine Signale
 
@@ -841,3 +825,27 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1797858695===stocks_expanded
+⚠️ <b>Analyse, keine Signale.</b> Risikomanagement beachten.
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8225.690</code> | RSI <code>50.5</code>
+📍 Entry: <code>8204.88</code> → Stop: <code>8121.65</code> → TP: <code>8396.31</code>
+⚖️ R:R = 1:2.3
+💡 <i>Kurs über SMA20/50, Kursziel ist das 52w-Hoch - Rücksetzer an den SMA20 als Einstieg; Bruch unter SMA50 stoppt die Idee.</i>
+
+🟢 <b>DAX</b> -- Long
+📊 <code>25801.930</code> | RSI <code>54.1</code>
+📍 Entry: <code>25735.20</code> → Stop: <code>25468.26</code> → TP: <code>26349.15</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis über beiden SMAs mit Fernziel am 52w-Hoch - Einstieg am SMA25735.20als Korrekturzone; Unterschreitung SMA20 ist ein Warnsignal.</i>
+
+🔴 <b>Russell 2000</b> -- Short
+📊 <code>2687.168</code> | RSI <code>41.2</code>
+📍 Entry: <code>2697.38</code> → Stop: <code>2738.22</code> → TP: <code>2603.44</code>
+⚖️ R:R = 1:2.3
+💡 <i>Schwäche unter SMA20/50 mit Pullback an den SMA20 als Widerstand; Überwindung der SMA50 stoppt die Short-Idee.</i>
+
+⚠️ <b>Hinweis:</b> RSI Meta (69.2) und Broadcom (73.4) nähern sich dem Überkauft-Bereich - dort Umkehrgefahr. PCE-Daten und dünne Urlaubsliquidität können Kursausschläge verstärken.
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
