@@ -1,20 +1,3 @@
-===1796735738===commodities
-🟢 <b>Gold</b> -- Long (gemischtes Signal: über SMA20, unter SMA50)
-📊 <code>3797.40</code> | RSI <code>46.4</code>
-📍 Entry: <code>3748.02</code> → Stop: <code>3705.00</code> → TP: <code>3965.56</code>
-⚖️ R:R = 1:5.1
-💡 <i>Hämmertest am SMA20 als Rücksetzer-Einstieg Richtung SMA50, doch Fed-Entscheid heute Abend und die gemischte Lage unter SMA50 bergen Abwärtsrisiko.</i>
-
-🟢 <b>Silber</b> -- Long (gemischtes Signal: über SMA20, unter SMA50)
-📊 <code>45.61</code> | RSI <code>45.9</code>
-📍 Entry: <code>45.27</code> → Stop: <code>43.96</code> → TP: <code>51.80</code>
-⚖️ R:R = 1:5.0
-💡 <i>Silber hält frisch den SMA20 als Unterstützung nach Tagesplus von <code>+2.19%</code>, doch Fed-Entscheid und der deutlich entfernte SMA50 als Widerstand begrenzen das Aufwärtspotenzial.</i>
-
-<i>Brent: Kein Signal -- SMA20 bei <code>92.997</code> liegt <code>2.32%</code> über dem Kurs und überschreitet die 2%-Entry-Grenze; Positionierung nur mit Warnung: Trend klar abwärts unter beiden SMAs.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796829174===forex_expanded
 🟢 <b>USD/CHF</b> -- Long
 📊 <code>0.8535</code> | RSI <code>62.7</code>
@@ -841,3 +824,31 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1797945468===stocks_expanded
+⚠️ <b>ANALYSE - KEINE SIGNALE</b> ⚠️
+<i>Datenlage 22.12.2026 - nur zur Information</i>
+
+🟢 <b>DAX</b> -- Long
+📊 <code>25925.440</code> | RSI <code>52.2</code>
+📍 Entry: <code>25860.62</code> → Stop: <code>25601.32</code> → TP: <code>26456.99</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis über SMA20 und SMA50 - Einstieg beim Rücksetzer an SMA50 im Aufwärtstrend.</i>
+🔍 <i>Risiko: R:R ambitioniert, Stop an SMA20 kann bei Volatilität erreicht werden.</i>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8274.320</code> | RSI <code>44.4</code>
+📍 Entry: <code>8254.93</code> → Stop: <code>8177.39</code> → TP: <code>8433.28</code>
+⚖️ R:R = 1:2.3
+💡 <i>Sauberer Aufwärtstrend mit Preis &gt; SMA20 &gt; SMA50 - Retracement-Long an SMA20.</i>
+🔍 <i>Risiko: Fernziel am 52w-Hoch erfordert ~6,5% Anstieg - Geduld nötig.</i>
+
+🔴 <b>Chevron</b> -- Short
+📊 <code>204.290</code> | RSI <code>38.4</code>
+📍 Entry: <code>205.139</code> → Stop: <code>208.537</code> → TP: <code>197.324</code>
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20 und SMA50 - Short-Einstieg am Rücksetzer an SMA20.</i>
+🔍 <i>Risiko: Heutiger Anstieg +1,85% zeigt Erholungsdynamik; RSI 38,4 bietet potenzielle Stütze.</i>
+
+⚠️ <i>Reine Marktanalyse, keine Anlageberatung. Risikomanagement und eigenes Due Diligence beachten.</i>
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
