@@ -1,30 +1,3 @@
-===1796735325===crypto_expanded
-⚠️ <b>Krypto-Update 08.12.2026</b>
-
-<i>Alle Coins unter SMA20/SMA50 -- tiefe Übersoldung, erste Erholungsversuche. Long-Setups auf Rücksetzer begrenzt.</i>
-
-🟢 <b>Tron (TRX)</b> -- Long
-📊 <code>0.2673</code> | RSI <code>21.7</code>
-📍 Entry: <code>0.2600</code> → Stop: <code>0.2500</code> → TP: <code>0.3085</code>
-⚖️ R:R = 1:4.9
-💡 <i>RSI 21.7 signalisiert extreme Übersoldung mit Abpraller-Potenzial Richtung SMA50. Stop direkt unter 52w-Tief -- bei Bruch ist das Setup hinfällig.</i>
-
-🟢 <b>Bitcoin (BTC)</b> -- Long
-📊 <code>47559.73</code> | RSI <code>24.8</code>
-📍 Entry: <code>46800.00</code> → Stop: <code>40863.93</code> → TP: <code>67749.59</code>
-⚖️ R:R = 1:3.5
-💡 <i>Längster Abwärtstrend historisch plus RSI 24.8 deuten auf überschüssige Verkaufslage hin. Stop am 52w-Tief ist weit entfernt -- Positionsgröße entsprechend klein halten.</i>
-
-🟢 <b>Ethereum (ETH)</b> -- Long
-📊 <code>1448.35</code> | RSI <code>28.4</code>
-📍 Entry: <code>1420.00</code> → Stop: <code>1245.52</code> → TP: <code>1950.69</code>
-⚖️ R:R = 1:3.0
-💡 <i>RSI 28.4 zeigt Übersoldung, Kurs stabilisiert sich leicht über dem 52w-Tief. Stop am 52w-Tief -- Verlustpotenzial über 12 %, daher geringe Hebel nutzen.</i>
-
-<i>Alle Long-Ideen spekulieren auf eine Erholung nach extremem Abverkauf -- Trend ist weiterhin abwärts gerichtet.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796735544===stocks_expanded
 ⚠️ <b>Marktlage 08.12.2026</b> - US-Indizes unter SMA20/SMA50, Fed-Sitzung im Fokus. Keine Empfehlungen ohne eigenes Risikomanagement.
 
@@ -848,3 +821,27 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1797944430===forex_expanded
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2785</code> | RSI <code>26.5</code>
+📍 Entry: <code>1.27686</code> → Stop: <code>1.27028</code> → TP: <code>1.29198</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI überverkauft am 52-Wochen-Tief, Rücksetzer an 1.2700 als Long-Einstieg Richtung SMA50.</i>
+⚠️ <i>Risiko: Gegen den Abwärtstrend unter beiden SMAs -- Stop unter 52w-Minimum halten.</i>
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.86480</code> | RSI <code>68.3</code>
+📍 Entry: <code>0.86621</code> → Stop: <code>0.87183</code> → TP: <code>0.85327</code>
+⚖️ R:R = 1:2.2
+💡 <i>Kurs am 52-Wochen-Hoch mit RSI nahe 70, Korrektur nach oben an 0.8700 als Short-Einstieg Richtung SMA50.</i>
+⚠️ <i>Risiko: RSI noch nicht überkauft und Aufwärtstrend intakt -- Abpraller am Hoch möglich.</i>
+
+🟢 <b>EUR/JPY</b> -- Long
+📊 <code>172.824</code> | RSI <code>37.1</code>
+📍 Entry: <code>172.625</code> → Stop: <code>171.827</code> → TP: <code>174.459</code>
+⚖️ R:R = 1:2.2
+💡 <i>Direkt am 52-Wochen-Tief bildet 172.45 das Retracement-Level für einen Einstieg Richtung SMA172.625</i>
+⚠️ <i>Risiko: Kurs unter SMA20 und SMA50 -- Abwärtstrend kann das Tief brechen.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade → </i><a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
