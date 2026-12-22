@@ -1,5 +1,3 @@
-===1796749582===crypto_expanded
-⚠️ <b>Market note:</b> broad crypto breakdown - all coins below SMA20/SMA50, BTC RSI 23.2. Key retracement levels sit 4-8% away, so entries below are <i>watch levels only</i>, beyond the standard 3% distance limit.
 ===1796749859===stocks_expanded
 🟢 <b>Meta (META)</b> -- Long
 📊 <code>664.39</code> | RSI <code>60.3</code>
@@ -809,3 +807,24 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
+===1797959444===stocks_expanded
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8267.090</code> | RSI <code>43.8</code>
+📍 Entry: <code>8247.49</code> → Stop: <code>8169.10</code> → TP: <code>8427.80</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price holds above both SMA20 and SMA50 with the pullback entry placed on the rising SMA20 support.</i>
+
+🔴 <b>Dow Jones</b> -- Short
+📊 <code>49627.330</code> | RSI <code>37.3</code>
+📍 Entry: <code>49797.58</code> → Stop: <code>50478.57</code> → TP: <code>48231.29</code>
+⚖️ R:R = 1:2.3
+💡 <i>Index trades below both moving averages with the bounce entry into SMA20 resistance as the downtrend stays intact.</i>
+
+🔴 <b>JPMorgan</b> -- Short
+📊 <code>306.070</code> | RSI <code>31.9</code>
+📍 Entry: <code>307.683</code> → Stop: <code>314.135</code> → TP: <code>292.843</code>
+⚖️ R:R = 1:2.3
+💡 <i>Price stays below SMA20 and SMA50 with consumer confidence posting its largest monthly drop since 2020, but RSI 31.9 signals downside exhaustion risk.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
