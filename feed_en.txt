@@ -1,28 +1,3 @@
-===1796922067===forex_expanded
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-
-🟢 <b>AUD/USD</b> -- Long
-📊 <code>0.6529</code> | RSI <code>21.0</code>
-📍 Entry: <code>0.6500</code> → Stop: <code>0.6450</code> → TP: <code>0.6651</code>
-⚖️ R:R = 1:3
-💡 <i>Price sits at the 52-week low with RSI deeply oversold at 21, so a pullback into 0.6500 support offers a mean-reversion bounce toward the SMA20.</i>
-⚠️ <i>Risk: despite the oversold signal, the pair trades below both SMAs, so the downtrend can extend through the 0.6500 floor.</i>
-
-🔴 <b>USD/JPY</b> -- Short
-📊 <code>161.4560</code> | RSI <code>68.0</code>
-📍 Entry: <code>163.9800</code> → Stop: <code>164.8000</code> → TP: <code>159.9100</code>
-⚖️ R:R = 1:5
-💡 <i>A bounce into the 52-week high at 163.98 would extend the pair to a major supply zone with RSI near overbought, favoring a rejection back to the SMA20.</i>
-⚠️ <i>Risk: RSI at 68 and strong dollar momentum mean the 52-week high can break instead of holding, so the stop must stay above 164.80.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.2953</code> | RSI <code>33.8</code>
-📍 Entry: <code>1.2900</code> → Stop: <code>1.2850</code> → TP: <code>1.3081</code>
-⚖️ R:R = 1:3.6
-💡 <i>The pair presses the 52-week low with RSI at 33.8, so a dip to 1.2900 support sets up a corrective rebound toward the SMA20 at 1.3081.</i>
-⚠️ <i>Risk: price remains under both SMAs and the dollar index is at its own 52-week high, so any long is counter-trend until 1.3081 reclaims.</i>
-
-💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796922387===crypto_expanded
 ⚠️ <b>Market Analysis</b> - No Valid Setups Today
 
@@ -819,3 +794,20 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798046138===commodities
+🔴 <b>XAU/USD (Gold)</b> -- Short
+📊 <code>3610.50</code> | RSI <code>34.5</code>
+📍 Entry: <code>3650.00</code> → Stop: <code>3695.43</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:5
+💡 <i>Price stays below SMA20 and SMA50 with the round 3650 zone acting as pullback resistance into the 52-week low, pressured by the Fed decision and risk-on equity flows, while a dollar weakness surprise or gold-mining news (KSM certificate reaffirmed) could trigger a squeeze.</i>
+
+🔴 <b>XAG/USD (Silver)</b> -- Short
+📊 <code>41.69</code> | RSI <code>34.5</code>
+📍 Entry: <code>42.50</code> → Stop: <code>43.19</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:3.5
+💡 <i>Bearish structure below both moving averages with a bounce into the 42.50 round resistance targeting the 52-week low as silver follows weaker gold and sinking oil, but the +1.74% rebound and depressed RSI raise short-squeeze risk.</i>
+
+<i>Brent skipped: no valid setup - the next real level (52w low 59.45) is too far for R:R 1:2-1:8 and entry near SMA20 exceeds the 2% distance limit.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
