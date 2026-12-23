@@ -1,30 +1,3 @@
-===1796829955===stocks_expanded
-⚠️ <b>Marktüberblick 09.12.2026</b> -- Fed-Meeting-Wochen: Volatilität erwartet
-
-🟢 <b>DAX</b> -- Long
-📊 <code>26032.30</code> | RSI <code>57.9</code>
-📍 Entry: <code>25700</code> → Stop: <code>25550</code> → TP: <code>26500</code>
-⚖️ R:R = 1:5.3
-💡 <i>Starker Aufwärtstrend über SMA20 und SMA50 mit gesundem RSI. Break unter SMA50 bei 25635 würde Setup invalidieren.</i>
-
-🟢 <b>Amazon</b> -- Long
-📊 <code>259.25</code> | RSI <code>44.1</code>
-📍 Entry: <code>258.25</code> → Stop: <code>253.00</code> → TP: <code>287.00</code>
-⚖️ R:R = 1:5.5
-💡 <i>Über SMA20 und SMA50 mit Neutral-RSI, Ziel am 52w-Hoch. Fehlender Trendimpuls -- Seitwärtsphase möglich.</i>
-
-🟢 <b>CAC 40</b> -- Long
-📊 <code>8378.79</code> | RSI <code>67.4</code>
-📍 Entry: <code>8213</code> → Stop: <code>8020</code> → TP: <code>8750</code>
-⚖️ R:R = 1:2.8
-💡 <i>Aufwärtstrend über beiden SMAs mit Ziel am 52w-Hoch. RSI bei 67.4 erhöht -- Korrekturgefahr vor Zielerreichung.</i>
-
-⚠️ <b>FTSE 100</b> bei RSI <code>79.9</code> direkt am 52w-Hoch <code>11025.60</code> -- extreme Umkehrgefahr!
-⚠️ <b>Microsoft</b> und <b>NVIDIA</b> tief unter beiden SMAs -- keine Retracement-Levels im 2%-Radius verfügbar.
-
-<i>Analyse, keine Signale. Risikomanagement beachten!</i>
-
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796846024===crypto_expanded
 ⚠️ <b>ANALYSE</b> -- Markt stark überverkauft (RSI 21-40), alle Top-Krypto unter SMA20/SMA50, Bounce heute (+1-5%) könnte Retracement-Longs erlauben.
 
@@ -878,3 +851,27 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798031465===stocks_expanded
+🔴 <b>Dow Jones</b> -- Short
+📊 <code>49781.230</code> | RSI <code>41.4</code>
+📍 Entry: <code>49952.06</code> (SMA20) → Stop: <code>50635.38</code> (SMA50) → TP: <code>48380.42</code> (52w-Tief)
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20 und SMA50 mit Rücksetzer an die SMA20 als Widerstand.</i>
+⚠️ <i>Risiko: Erholung über die SMA20 würde den Abwärtstrend vorerst neutralisieren.</i>
+
+🔴 <b>Microsoft</b> -- Short
+📊 <code>458.910</code> | RSI <code>44.3</code>
+📍 Entry: <code>461.902</code> (SMA20) → Stop: <code>473.872</code> (SMA50) → TP: <code>434.373</code> (52w-Tief)
+⚖️ R:R = 1:2.3
+💡 <i>Preis unter beiden SMAs, Rücksetzer an die nahe SMA20 als Einstiegszone.</i>
+⚠️ <i>Risiko: Tech-Erholung nach den Chip-Schlagzeilen kann den Abverkauf stoppen.</i>
+
+🔴 <b>Intel</b> -- Short
+📊 <code>56.8700</code> | RSI <code>44.7</code>
+📍 Entry: <code>57.5730</code> (SMA20) → Stop: <code>60.3870</code> (SMA50) → TP: <code>51.1030</code> (52w-Tief)
+⚖️ R:R = 1:2.3
+💡 <i>Durchgehender Abwärtstrend unter SMA20/SMA50, Retracement direkt an die SMA20.</i>
+⚠️ <i>Risiko: RSI nahe 45 lässt kurzfristige Gegenreaktionen zu.</i>
+
+⚠️ <i>Keine Anlageberatung. Eigenes Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
