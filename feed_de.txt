@@ -1,7 +1,3 @@
-===1796829637===crypto_expanded
-📊 <b>Krypto-Marktlage 09.12.2026</b>
-
-Alle Coins unter SMA20 und SMA50 - Abwärtstrend. Heute starke Erholungsrally (+2-7%), RSI 27-43. Retracement-Levels liegen bei den meisten Coins >3% entfernt - daher nur die zwei besten verfügbaren Setups. Fed-Entscheidung vor der Tür ⚡
 ===1796829955===stocks_expanded
 ⚠️ <b>Marktüberblick 09.12.2026</b> -- Fed-Meeting-Wochen: Volatilität erwartet
 
@@ -852,3 +848,33 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>USD-Indizes laufen in Extreme -- DXY am 52w-Hoch, PCE-Daten als Katalysator für Umkehr.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798031163===crypto_expanded
+🟢 <b>BTC/USDT</b> -- Long
+📊 <code>47237.94</code> | RSI <code>40.5</code>
+📍 Entry: <code>46347.77</code> (SMA20) → Stop: <code>44000.00</code> → TP: <code>57755.48</code> (SMA50)
+⚖️ R:R = 1:4.9
+💡 <i>Preis hält über SMA20 mit Anthropic-Quantum-News als Katalysator; Rücksetzer an SMA20 als Long-Einstieg, TP an SMA50 als Fernziel.</i>
+⚠️ <i>Risiko: Preis unter SMA50 = mittelfristiger Abwärtstrend, Stop muss deutlich unter SMA20 liegen.</i>
+
+---
+
+🔴 <b>AVAX/USDT</b> -- Short
+📊 <code>5.7030</code> | RSI <code>47.9</code>
+📍 Entry: <code>5.7142</code> (SMA20) → Stop: <code>6.0000</code> → TP: <code>5.0400</code> (52w Tief)
+⚖️ R:R = 1:2.4
+💡 <i>Unter beiden SMAs mit SMA20 als Widerstand → Retracement nach oben in den Short.</i>
+⚠️ <i>Risiko: BTC-Rally durch Anthropic-News könnte gesamten Krypto-Markt mitziehen.</i>
+
+---
+
+🟢 <b>DOT/USDT</b> -- Long
+📊 <code>0.5514</code> | RSI <code>53.4</code>
+📍 Entry: <code>0.5449</code> (SMA20) → Stop: <code>0.5100</code> → TP: <code>0.6633</code> (SMA50)
+⚖️ R:R = 1:3.4
+💡 <i>Stabil über SMA20 mit neutral-mäßigem RSI, SMA50 als magnetisches Kursziel nach oben.</i>
+⚠️ <i>Risiko: China-Mining-Verbot und Inflationsdaten können Risk-off auslösen.</i>
+
+---
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
