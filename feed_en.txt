@@ -1,25 +1,3 @@
-===1796839750===stocks_expanded
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-
-🔴 <b>Google</b> -- Short
-📊 <code>280.60</code> | RSI <code>49.0</code>
-📍 Entry: <code>284.91</code> → Stop: <code>289.00</code> → TP: <code>262.73</code>
-⚖️ R:R = 1:5
-💡 <i>Trend is bearish below both SMAs, so a bounce back to the falling SMA20 offers a short entry toward the 52w low.</i>
-
-🔴 <b>Meta</b> -- Short
-📊 <code>647.68</code> | RSI <code>56.9</code>
-📍 Entry: <code>656.72</code> → Stop: <code>665.00</code> → TP: <code>623.95</code>
-⚖️ R:R = 1:4
-💡 <i>Price is capped under the SMA50 after a failed push, so a retest of that average is a short zone back to the SMA20.</i>
-
-🟢 <b>ExxonMobil</b> -- Long
-📊 <code>163.35</code> | RSI <code>58.5</code>
-📍 Entry: <code>162.63</code> → Stop: <code>160.00</code> → TP: <code>168.99</code>
-⚖️ R:R = 1:2.4
-💡 <i>Price holds above the SMA20 in a rising structure, so a dip to that average is a buy toward the SMA50 resistance.</i>
-
-💡 <i>Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
 ===1796922067===forex_expanded
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 
@@ -820,3 +798,24 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade →</i> <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1798045870===stocks_expanded
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8355.680</code> | RSI <code>49.8</code>
+📍 Entry: <code>8335.77</code> (SMA20) → Stop: <code>8256.14</code> (SMA50) → TP: <code>8518.93</code> (52w high)
+⚖️ R:R = 1:2.3
+💡 <i>Uptrend above both SMAs with a pullback entry at SMA20 aiming at the 52w high; risk is a loss of SMA50 support invalidating the bullish structure.</i>
+
+🔴 <b>JPMorgan</b> -- Short
+📊 <code>308.160</code> | RSI <code>34.5</code>
+📍 Entry: <code>309.754</code> (SMA20) → Stop: <code>316.132</code> (SMA50) → TP: <code>295.085</code> (52w low)
+⚖️ R:R = 1:2.3
+💡 <i>Price below both SMAs with all Big Bank stocks losing this year, so a bounce into SMA20 is a short entry; risk is RSI 34.5 nearing oversold and triggering a reversal.</i>
+
+🔴 <b>Microsoft</b> -- Short
+📊 <code>457.800</code> | RSI <code>43.6</code>
+📍 Entry: <code>460.764</code> (SMA20) → Stop: <code>472.621</code> (SMA50) → TP: <code>433.494</code> (52w low)
+⚖️ R:R = 1:2.3
+💡 <i>Downtrend below SMA20 and SMA50 with a bounce into SMA20 as resistance toward the 52w low; risk is the wide 8.5% stop requiring high conviction in the bearish bias.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
