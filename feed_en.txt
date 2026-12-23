@@ -1,20 +1,3 @@
-===1796750188===commodities
-🟢 <b>Gold</b> -- Long (mixed signal)
-📊 <code>3794.90</code> | RSI <code>46.3</code>
-📍 Entry: <code>3747.90</code> → Stop: <code>3700.00</code> → TP: <code>3965.51</code>
-⚖️ R:R = 1:4.5
-💡 <i>Price holds above SMA20 with retracement entry as dip-buying interest emerges after gold's steep decline, though price below SMA50 confirms broader downtrend risk.</i>
-
-🔴 <b>Silver</b> -- Short
-📊 <code>45.16</code> | RSI <code>44.7</code>
-📍 Entry: <code>45.24</code> → Stop: <code>46.50</code> → TP: <code>40.05</code>
-⚖️ R:R = 1:4.1
-💡 <i>Silver rejects SMA20 while staying below both moving averages as gold's 30% plunge pressures the precious metals complex, though neutral RSI near 45 limits strong bearish momentum.</i>
-
-<b>Brent</b> <code>89.85</code> - no signal, SMA20 entry zone is <code>3.4%</code> away, exceeding the <code>2%</code> limit.
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796829955===stocks_expanded
 ⚠️ <b>Marktüberblick 09.12.2026</b> -- Fed-Meeting-Wochen: Volatilität erwartet
 
@@ -816,3 +799,27 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 <i>Gold & Silver excluded - SMA20 entry levels exceed the 2% maximum distance.</i>
 
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798045256===forex_expanded
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2746</code> | RSI <code>24.1</code>
+📍 Entry: <code>1.27293</code> → Stop: <code>1.26626</code> → TP: <code>1.28827</code>
+⚖️ R:R = 1:2.2
+💡 <i>Oversold RSI 24.1 at 52w low 1.27 gives a high-conviction reversal bounce toward SMA20.</i>
+⚠️ <i>Strong downtrend below both SMAs - a break under 1.2640 invalidates the reversal thesis.</i>
+
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.86640</code> | RSI <code>69.2</code>
+📍 Entry: <code>0.86780</code> → Stop: <code>0.87339</code> → TP: <code>0.85493</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 69.2 near overbought at the 52w high 0.87 sets up a fade back to SMA20.</i>
+⚠️ <i>Dollar strength is broad (DXY at 52w high) - do not fight the trend if 0.87 breaks.</i>
+
+🟢 <b>GBP/JPY</b> -- Long
+📊 <code>206.332</code> | RSI <code>30.0</code>
+📍 Entry: <code>206.070</code> → Stop: <code>204.815</code> → TP: <code>208.958</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 30.0 at the 52w low 205.44 offers a retracement long toward SMA20.</i>
+⚠️ <i>Cross is below both SMAs in a firm downtrend - a close under 204.50 cancels the setup.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
