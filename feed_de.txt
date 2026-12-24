@@ -1,28 +1,3 @@
-===1796994040===forex_expanded
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0830</code> | RSI <code>33.8</code>
-📍 Entry: <code>1.0800</code> → Stop: <code>1.0765</code> → TP: <code>1.0918</code>
-⚖️ R:R = 1:3.4
-💡 <i>Preis direkt am 52w-Minimum (1.08) mit RSI unter 35 - Retracement-Long an der Marke, Ziel zurück zur SMA20.</i>
-⚠️ <i>Risiko: DXY notiert nahe 52w-Hoch und hält über SMA20/SMA50 - Dollar-Stärke kann das Tief brechen.</i>
-
-🟢 <b>AUD/USD</b> -- Long
-📊 <code>0.6537</code> | RSI <code>28.7</code>
-📍 Entry: <code>0.6500</code> → Stop: <code>0.6472</code> → TP: <code>0.6641</code>
-⚖️ R:R = 1:5.0
-💡 <i>RSI übersverkauft bei 28.7 an der 52w-Untergrenze 0.65 - Kandidat für technische Erholung bis SMA20.</i>
-⚠️ <i>Risiko: Klare Abwärtsstruktur unter SMA20 und SMA50, Ausschlag -0.97% - Trendfolge kann weiter nach unten drücken.</i>
-
-🔴 <b>USD/JPY</b> -- Short
-📊 <code>161.1830</code> | RSI <code>79.5</code>
-📍 Entry: <code>162.50</code> → Stop: <code>164.20</code> → TP: <code>158.84</code>
-⚖️ R:R = 1:2.2
-💡 <i>RSI massiv überkauft (79.5) nahe 52w-Hoch 163.98 - Short beim Rücklauf in den Widerstandsbereich, Ziel SMA50.</i>
-⚠️ <i>Risiko: Starker Aufwärtstrend über SMA20 und SMA50, Einbruch des Ölpreises stützt den Yen-Abschwung nicht garantiert - Stop über dem 52w-Hoch zwingend.</i>
-
-💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a></i>
 ===1796994345===crypto_expanded
 🟢 <b>Chainlink</b> -- Long
 📊 <code>7.061</code> | RSI <code>20.0</code>
@@ -858,3 +833,30 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 ⚠️ <i>LTC und TRX mit RSI > 70 -- Umkehrgefahr beachten. Enges Risk-Management empfohlen.</i>
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798117854===stocks_expanded
+🔎 <b>Markt-Update 24.12.2026</b> -- Retracement-Setups
+
+🔴 <b>JPMorgan</b> -- Short
+📊 <code>308.990</code> | RSI <code>38.4</code>
+📍 Entry: <code>310.574</code> (SMA20) → Stop: <code>316.909</code> (SMA50) → TP: <code>296.003</code> (52w Tief)
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20 und SMA50 -- Rücklauf an die abwärts gerichtete SMA20 als Verkaufszone.</i>
+⚠️ <i>Risiko: Gegenläufige Erholung im Bankensektor stoppt kurz vor dem 52w-Tief.</i>
+
+🟢 <b>Microsoft</b> -- Long
+📊 <code>460.210</code> | RSI <code>47.5</code>
+📍 Entry: <code>457.201</code> (SMA20) → Stop: <code>445.166</code> → TP: <code>484.882</code> (SMA50)
+⚖️ R:R = 1:2.3
+💡 <i>Kurs stabilisiert sich über der SMA20, Fernziel ist die SMA50 als Widerstand.</i>
+⚠️ <i>Risiko: Übergeordneter Abwärtstrend unter der SMA50 -- Bruch unter 450.00 negiert das Setup.</i>
+
+🟢 <b>Intel</b> -- Long
+📊 <code>58.0000</code> | RSI <code>41.6</code>
+📍 Entry: <code>57.2960</code> (SMA20) → Stop: <code>54.4820</code> → TP: <code>63.7690</code> (SMA50)
+⚖️ R:R = 1:2.3
+💡 <i>Kurs über der SMA20 mit Rücklauf-Potenzial, Ziel ist die nächste echte Barriere bei der SMA50.</i>
+⚠️ <i>Risiko: Kurs noch deutlich unter SMA50 -- Abprallen dort wahrscheinlich, Stop unter SMA20 halten.</i>
+
+⚠️ <i>Hinweis: Meta mit RSI 76.8 überkauft nahe 52w-Hoch (779.82) -- Umkehrgefahr, keine Long-Positionen.</i>
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
