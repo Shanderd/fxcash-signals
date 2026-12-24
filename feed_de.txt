@@ -1,26 +1,3 @@
-===1796907634===forex_expanded
-🔴 <b>EUR/USD</b> -- Short
-📊 <code>1.0859</code> | RSI <code>34.6</code>
-📍 Entry: <code>1.0927</code> → Stop: <code>1.0980</code> → TP: <code>1.0800</code>
-⚖️ R:R = 1:2.4
-💡 <i>Kurs läuft unter SMA20/SMA50, Retracement an die SMA20 als Widerstand für die Fortsetzung zum 52w-Tief.</i>
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>161.21</code> | RSI <code>66.3</code>
-📍 Entry: <code>159.89</code> → Stop: <code>158.70</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:3.4
-💡 <i>Aufwärtstrend über SMA20/SMA50, Rücksetzer an die SMA20 als Einstieg Richtung 52w-Hoch.</i>
-
-🔴 <b>GBP/USD</b> -- Short
-📊 <code>1.3013</code> | RSI <code>39.5</code>
-📍 Entry: <code>1.3084</code> → Stop: <code>1.3150</code> → TP: <code>1.2900</code>
-⚖️ R:R = 1:2.8
-💡 <i>Preis unter beiden SMAs, Pullback zur SMA20 als Verkaufszone vor dem Test des 52w-Tiefs.</i>
-
-⚠️ <i>Risiko: EUR/USD und GBP/USD korrelieren stark -- Positionen nicht doppelt aufbauen; USD/JPY nahe 52w-Max/RSI 66 birgt Umkehrgefahr.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1796908586===crypto_expanded
 Krypto-Markt flächendeckend überverkauft - alle Coins unter SMA20 & SMA50. Drei Long-Setups an 52w-Support-Zonen mit Retracement-Entry.
 
@@ -860,3 +837,24 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Keine Anlageberatung. Risikomanagement beachten -- maximal 1-2% Risiko pro Trade.</i>
 💡 Cashback bei jedem Trade → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1798117255===forex_expanded
+🔴 <b>USD/CHF</b> -- Short
+📊 <code>0.86490</code> | RSI <code>64.1</code>
+📍 Entry: <code>0.86624</code> → Stop: <code>0.87161</code> → TP: <code>0.85390</code>
+⚖️ R:R = 1:2.1
+💡 <i>Kurs testiert das 52w-Maximum 0.87 mit RSI über 64 -- Warnung vor Umkehr, Umkehrzone an 52w-Hoch.</i>
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>161.958</code> | RSI <code>62.8</code>
+📍 Entry: <code>162.116</code> → Stop: <code>162.749</code> → TP: <code>160.661</code>
+⚖️ R:R = 1:2.2
+💡 <i>Preis läuft am 52w-Maximum 163.98 mit deutlich überkauftem Momentum -- Rücksetzer an der Extremzone erwartbar.</i>
+
+🟢 <b>GBP/JPY</b> -- Long
+📊 <code>206.871</code> | RSI <code>36.1</code>
+📍 Entry: <code>206.609</code> → Stop: <code>205.350</code> → TP: <code>209.504</code>
+⚖️ R:R = 1:2.2
+💡 <i>Kurs hält das 52w-Tief 205.44 bei RSI 36.1 -- Abpraller von der Extremzone Richtung SMA50.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade → </i><a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
