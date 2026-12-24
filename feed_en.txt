@@ -1,20 +1,3 @@
-===1796922387===crypto_expanded
-⚠️ <b>Market Analysis</b> - No Valid Setups Today
-
-<b>Situation:</b> All major cryptocurrencies are trading below both SMA20 and SMA50 with widespread oversold conditions (RSI 21-37), confirming a strong bearish regime across the board.
-
-<b>Problem:</b> Every nearest support level (52w lows) and resistance level (SMA20) sits more than 3% from current price - no valid retracement entry exists within the allowed distance.
-
-<b>Closest observations (not tradeable):</b>
-• <b>Polygon</b> - price <code>0.0620</code>, 52w low <code>0.06</code>, distance <code>3.2%</code> (marginally too far). RSI <code>21.2</code> extremely oversold.
-• <b>Bitcoin</b> - price <code>47641</code>, RSI <code>28.1</code>, SMA20 <code>55028</code> is <code>15.5%</code> above - no short retracement entry possible.
-
-<b>Risk:</b> Entering without a proper retracement level in a trend this strong carries excessive drawdown risk - stay in cash or wait for price to reach SMA20/52w-low zones.
-
-<i>Patience is a position. No setup is also a setup.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
 ===1796922644===stocks_expanded
 🔴 <b>FTSE 100</b> -- Short
 📊 <code>10877.32</code> | RSI <code>79.6</code>
@@ -811,3 +794,30 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1798131625===forex_expanded
+📊 <b>GBP/USD</b>
+🟢 GBP/USD -- Long
+📊 <code>1.2796</code> | RSI <code>31.6</code>
+📍 Entry: <code>1.27796</code> → Stop: <code>1.27141</code> → TP: <code>1.29303</code>
+⚖️ R:R = 1:2.2
+💡 <i>Price sits at the 52w low with RSI 31.6 deeply oversold below both SMAs, signaling a bounce setup toward SMA20.</i>
+⚠️ Risk: <i>Break under 1.27 opens the way to further downside as the broader downtrend below SMA50 stays intact.</i>
+
+📊 <b>USD/JPY</b>
+🔴 USD/JPY -- Short
+📊 <code>161.820</code> | RSI <code>61.5</code>
+📍 Entry: <code>161.979</code> → Stop: <code>162.615</code> → TP: <code>160.516</code>
+⚖️ R:R = 1:2.2
+💡 <i>Price presses into the 52w max 163.98 with RSI 61.5 elevated, offering a short on a push into that ceiling toward SMA50.</i>
+⚠️ Risk: <i>A clean break above 163.98 invalidates the reversal thesis and resumes the USD/JPY uptrend.</i>
+
+📊 <b>USD/CHF</b>
+🔴 USD/CHF -- Short
+📊 <code>0.86210</code> | RSI <code>60.2</code>
+📍 Entry: <code>0.86348</code> → Stop: <code>0.86901</code> → TP: <code>0.85077</code>
+⚖️ R:R = 1:2.2
+💡 <i>Pair trades at the 52w max 0.87 with RSI 60.2, so a retest of that extreme gives a short entry back toward SMA50.</i>
+⚠️ Risk: <i>Momentum above both SMAs is strong - only the 52w ceiling caps the move, so a breakout risks stop-out.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
