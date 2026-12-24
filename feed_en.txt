@@ -1,19 +1,3 @@
-===1796922644===stocks_expanded
-🔴 <b>FTSE 100</b> -- Short
-📊 <code>10877.32</code> | RSI <code>79.6</code>
-📍 Entry: <code>11025.60</code> → Stop: <code>11090.00</code> → TP: <code>10729.94</code>
-⚖️ R:R = 1:4.6
-💡 <i>RSI 79.6 at the 52-week high signals an exhausted rally, so a bounce back into the 11025 extreme offers a short with SMA20 as the target.</i>
-⚠️ Risk: <i>Overbought can persist in strong momentum - a daily close above 11100 invalidates the reversal idea.</i>
-
-🔴 <b>FTSE 100</b> -- Short
-📊 <code>326.32</code> | RSI <code>43.7</code>
-📍 Entry: <code>327.60</code> → Stop: <code>335.50</code> → TP: <code>278.00</code>
-⚖️ R:R = 1:6.3
-💡 <i>Price stays below both moving averages despite the +3.14% bounce, so a retest of SMA20 near 327.60 is a short entry toward the 52-week low.</i>
-⚠️ Risk: <i>Today's strong green candle shows buyers stepping in - a break above SMA50 (~334.5) cancels the bearish structure.</i>
-
-🟢 <b>NVIDIA</b> -- Long
 ===1796922932===commodities
 ⚠️ <b>Commodities Overview</b> -- 10.12.2026
 
@@ -821,3 +805,29 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798131967===crypto_expanded
+📊 <b>Market recap:</b> broad crypto bounce, but most majors remain capped below SMA50 - longs only on pullbacks, shorts at SMA50 rejections.
+
+🟢 <b>BCH/USDT</b> -- Long
+📊 <code>185.92</code> | RSI <code>54.0</code>
+📍 Entry: <code>181.61</code> → Stop: <code>176.00</code> → TP: <code>201.97</code>
+⚖️ R:R = 1:3.6
+💡 <i>Price reclaimed SMA20 with RSI at 54.0 leaving upside room, while the SMA50 remains the untested magnet overhead.</i>
+⚠️ <i>Loss of the SMA20 on the pullback cancels the bounce setup.</i>
+
+🔴 <b>LTC/USDT</b> -- Short
+📊 <code>42.23</code> | RSI <code>73.5</code>
+📍 Entry: <code>42.68</code> → Stop: <code>44.30</code> → TP: <code>39.33</code>
+⚖️ R:R = 1:2.1
+💡 <i>Price is pressing into the SMA50 from below with RSI at 73.5 already in overbought territory.</i>
+⚠️ <i>Overbought readings can persist in a squeeze - a close above 44.30 invalidates the rejection.</i>
+
+🔴 <b>TRX/USDT</b> -- Short
+📊 <code>0.2869</code> | RSI <code>77.9</code>
+📍 Entry: <code>0.2931</code> → Stop: <code>0.3000</code> → TP: <code>0.2751</code>
+⚖️ R:R = 1:2.6
+💡 <i>RSI at 77.9 marks the most overbought reading in the pack right as price meets the SMA50 ceiling.</i>
+⚠️ <i>Strong momentum can push through the round 0.30 handle despite the overbought signal.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
