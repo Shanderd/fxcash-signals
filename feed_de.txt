@@ -1,26 +1,3 @@
-===1796994678===stocks_expanded
-⚠️ <b>Marktlage 11.12.2026</b> -- breiter Risk-Off, US-Indizes -2,9% bis -3,1% unter SMA20/SMA50. Nur selektive Retracement-Setups.
-
-🟢 <b>FTSE 100</b> -- Long
-📊 <code>10766.77</code> | RSI <code>66.4</code>
-📍 Entry: <code>10723.15</code> → Stop: <code>10650.00</code> → TP: <code>11025.60</code>
-⚖️ R:R = 1:4.1
-💡 <i>Einzigster Index über SMA20 und SMA50 -- Retracement an die SMA20 bei relativer Stärke im Crash.</i> Risiko: RSI bereits 66.4, Rücksetzer unter 10650 stoppt die Long-Idee sofort.
-
-🔴 <b>Meta</b> -- Short
-📊 <code>649.34</code> | RSI <code>62.9</code>
-📍 Entry: <code>655.27</code> → Stop: <code>668.00</code> → TP: <code>625.15</code>
-⚖️ R:R = 1:2.4
-💡 <i>Preis fängt sich an der SMA50 von unten -- Abpraller als Short-Einstieg Richtung SMA20.</i> Risiko: Meta zeigt Gegenläufigkeit zum Markt (-0,28%), ein Bruch über 668 negiert das Muster.
-
-🟢 <b>NVIDIA</b> -- Long
-📊 <code>125.57</code> | RSI <code>41.5</code>
-📍 Entry: <code>124.50</code> → Stop: <code>119.50</code> → TP: <code>147.64</code>
-⚖️ R:R = 1:4.6
-💡 <i>Preis direkt am 52w-Tief 124.50 -- Chance auf technische Rückführung zur SMA20.</i> Risiko: Messerfänger-Setup im Abwärtsimpuls (-5,46% am Tag), Unterkreuzung 124.50 bedeutet neue Preiszone.
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1796994934===commodities
 🟢 <b>Gold</b> -- Long
 📊 <code>3741.70</code> | RSI <code>67.3</code>
@@ -855,3 +832,33 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798203625===forex_expanded
+📊 <b>Marktübersicht 25.12.2026</b> -- Forex-Analyse
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten!</i>
+
+🔴 <b>EUR/USD</b> -- Short
+📊 <code>1.0716</code> | RSI <code>41.0</code>
+📍 Entry: <code>1.07301</code> → Stop: <code>1.07866</code> → TP: <code>1.06002</code>
+⚖️ R:R = 1:2.2
+💡 <i>Kurs unter SMA20/SMA50 an 52w-Minimum -- Retracement-Short an SMA20.</i>
+⚠️ <i>Risiko: Preis direkt am 52w-Tief 1.07 -- Abpraller möglich.</i>
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>161.800</code> | RSI <code>64.5</code>
+📍 Entry: <code>161.650</code> → Stop: <code>161.048</code> → TP: <code>163.033</code>
+⚖️ R:R = 1:2.2
+💡 <i>Aufwärtsstruktur über SMA20/SMA50 -- Pullback-Long an SMA20 Richtung 52w-Hoch.</i>
+⚠️ <i>Risiko: RSI 64.5 und Nähe zum 52w-Maximum -- Umkehrgefahr steigt.</i>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.2792</code> | RSI <code>31.7</code>
+📍 Entry: <code>1.28081</code> → Stop: <code>1.28723</code> → TP: <code>1.26603</code>
+⚖️ R:R = 1:2.2
+💡 <i>Klare Abwärtslage unter beiden SMAs -- Retracement-Short an SMA20 (Distanz 0.9%).</i>
+⚠️ <i>Risiko: RSI 31.7 nahe Überverkauft und Kurs an 52w-Minimum -- Rebound-Gefahr.</i>
+
+💡 <i>DXY hält über SMA20/SMA50 (106.06, RSI 62.3) -- USD bleibt gestützt, was Shorts auf EUR und GBP stützt.</i>
+
+⚠️ <b>Analyse, keine Signale. Risikomanagement beachten!</b>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
