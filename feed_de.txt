@@ -1,24 +1,3 @@
-===1797167164===crypto_expanded
-📊 <b>Krypto-Markt 13.12.2026</b> -- Angst dominieren, RSI übersverkauft bei mehreren Coins.
-
-🟢 <b>Litecoin</b> -- Long
-📊 <code>40.14</code> | RSI <code>41.3</code>
-📍 Entry: <code>39.46</code> → Stop: <code>38.00</code> → TP: <code>45.81</code>
-⚖️ R:R = 1:4.3
-💡 <i>Einziges Asset über SMA20 im gesamten Set -- Rücksetzer an SMA20 als Einstieg Richtung SMA50.</i>
-⚠️ Risiko: Marktumfeld extrem negativ, SMA50 fällt deutlich über Entry.
-
-🔴 <b>Tron</b> -- Short
-📊 <code>0.2752</code> | RSI <code>35.2</code>
-📍 Entry: <code>0.2821</code> → Stop: <code>0.2900</code> → TP: <code>0.2500</code>
-⚖️ R:R = 1:4.1
-💡 <i>Abpraller am SMA20 als Widerstand im klaren Abwärtstrend unter beiden SMAs.</i>
-⚠️ Risiko: RSI nicht übersverkauft, aber Trendfortsetzung wahrscheinlich Richtung 52w-Tief.
-
-<i>Kein Setup bei BTC, SOL, XRP, LINK -- Eintrittslevels alle >3% vom Preis entfernt trotz Überverkauf.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797253234===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0761</code> | RSI <code>33.4</code>
@@ -870,3 +849,20 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798204526===commodities
+🔴 <b>Gold</b> -- Short
+📊 <code>3646.70</code> | RSI <code>37.4</code>
+📍 Entry: <code>3701.38</code> → Stop: <code>3745.00</code> → TP: <code>3425.20</code>
+⚖️ R:R = 1:6.3
+💡 <i>Retracement an das SMA20 bei anhaltendem Abwärtstrend unter SMA50, Katalysator ist der schwächere Dollar, Risiko ist eine Erholung der Goldnachfrage und eine Umkehr über dem SMA20.</i>
+
+🔴 <b>Silber</b> -- Short
+📊 <code>42.753</code> | RSI <code>38.5</code>
+📍 Entry: <code>43.293</code> → Stop: <code>43.800</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:6.4
+💡 <i>Korrektur an das SMA20 im Abwärtstrend unter SMA50, Katalysator ist die schwache Industrienachfrage trotz heutiger Erholung, Risiko ist eine Umkehr am 52-Wochen-Tief bei <code>40.05</code>.</i>
+
+<i>Brent ohne Signal -- das SMA20 bei <code>90.54</code> liegt über 2% vom aktuellen Preis entfernt, ein Retracement-Entry wäre regelwidrig.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
