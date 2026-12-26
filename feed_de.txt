@@ -1,27 +1,3 @@
-===1797253234===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0761</code> | RSI <code>33.4</code>
-📍 Entry: <code>1.0750</code> → Stop: <code>1.0700</code> → TP: <code>1.1072</code>
-⚖️ R:R = 1:6.4
-💡 <i>Preis an 52w-Tief mit RSI 33.4, Retracement auf 1.0750 vor Erholung Richtung SMA50.</i>
-⚠️ <i>Risiko: Fortsetzung des USD-Stärke-Trends kann das 52w-Tief brechen.</i>
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.8651</code> | RSI <code>73.0</code>
-📍 Entry: <code>0.8700</code> → Stop: <code>0.8780</code> → TP: <code>0.8345</code>
-⚖️ R:R = 1:4.4
-💡 <i>RSI 73 überkauft am 52w-Maximum, Short-Einstieg erst auf Korrektur bis 0.8700.</i>
-⚠️ <i>Risiko: USD-Momentum bleibt stark vor der G7-Zinswoche.</i>
-
-🔴 <b>USD/JPY</b> -- Short
-📊 <code>161.86</code> | RSI <code>82.3</code>
-📍 Entry: <code>163.00</code> → Stop: <code>164.30</code> → TP: <code>158.93</code>
-⚖️ R:R = 1:3.1
-💡 <i>Extrem überkauft (RSI 82.3) an 52w-Hoch, Short erst bei Korrektur nach 163.00.</i>
-⚠️ <i>Risiko: Bei RSI über 80 kann der Anstieg noch weiterlaufen, Stop eng halten.</i>
-
-⚠️ <i>Alle Werte sind Analyse-Setups, keine Anlageberatung.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797253549===crypto_expanded
 🟢 <b>Polygon (MATIC)</b> -- Long
 📊 <code>0.0609</code> | RSI <code>23.9</code>
@@ -866,3 +842,19 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1798290409===crypto_expanded
+⚠️ <b>Krypto-Update 26.12.2026</b> - keine gültigen Retracement-Setups heute.
+
+<i>Grund: Bei allen Kandidaten liegt der Stop an realen Levels (52w-Tief bzw. SMA50) so weit entfernt, dass R:R unter 1:2 fällt. Entry-Levels sind technisch korrekt, aber das CRV trägt nicht.</i>
+
+<b>Nächste Beobachtungs-Levels (keine Signale!):</b>
+
+🟢 <b>SOL</b> - Long-Idee
+📊 <code>60.02</code> | RSI <code>57.6</code>
+📍 Entry: <code>58.47</code> (SMA20) → Stop: <code>53.00</code> (52w Tief) → TP: <code>67.19</code> (SMA50)
+⚖️ R:R = nur <code>1:1,6</code> - unter Mindestmaß, deshalb kein Einstieg.
+
+🔴 <b>AVAX</b> - Short-Idee
+📊 <code>5.72</code> | RSI <code>50.1</code>
+📍 Entry: <code>5.78</code> (SMA20) → Stop: <code>6.49</code> (SMA50) → TP: <code>5.04</code> (52w Tief)
+⚖️ R:R = nur <code>1:1,0</code> - Stop zu weit, kein Signal.
