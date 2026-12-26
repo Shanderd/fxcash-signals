@@ -1,13 +1,3 @@
-===1797181634===crypto_expanded
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-
-Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI near or below 30. Only two setups fit retracement rules within 3% distance.
-
-🟢 <b>POL/USD</b> -- Long
-📊 <code>0.0614</code> | RSI <code>24.1</code>
-📍 Entry: <code>0.0600</code> → Stop: <code>0.0570</code> → TP: <code>0.0683</code>
-⚖️ R:R = 1:2.8
-💡 <i>Double-bottom attempt at 52w low with extreme oversold RSI 24.1 - bounce toward SMA20 is the only counter-trend play; a break below invalidates everything.</i>
 ===1797267679===forex_expanded
 🔴 <b>USD/JPY</b> -- Short
 📊 <code>161.79</code> | RSI <code>82.0</code>
@@ -833,3 +823,28 @@ Crypto market in deep correction - most assets trade 10-30% below SMAs with RSI 
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798304788===crypto_expanded
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+
+🟢 <b>SOL/USDT</b> -- Long
+📊 <code>60.07</code> | RSI <code>57.7</code>
+📍 Entry: <code>58.47</code> → Stop: <code>55.50</code> → TP: <code>67.20</code>
+⚖️ R:R = 1:2.9
+💡 <i>Price holding above SMA20 with room to recover toward SMA50 resistance as the next magnet.</i>
+⚠️ <i>Downtrend below SMA50 caps upside; breakdown under 55.50 invalidates the setup.</i>
+
+🟢 <b>XRP/USDT</b> -- Long
+📊 <code>0.8027</code> | RSI <code>55.0</code>
+📍 Entry: <code>0.7787</code> → Stop: <code>0.7450</code> → TP: <code>0.8820</code>
+⚖️ R:R = 1:3.1
+💡 <i>Bullish consolidation above SMA20 with the SMA50 acting as overhead resistance target.</i>
+⚠️ <i>Overall structure remains bearish below SMA50; loss of 0.7450 shifts momentum to sellers.</i>
+
+🟢 <b>BCH/USDT</b> -- Long
+📊 <code>185.47</code> | RSI <code>49.6</code>
+📍 Entry: <code>183.33</code> → Stop: <code>178.00</code> → TP: <code>198.71</code>
+⚖️ R:R = 1:2.9
+💡 <i>Tight consolidation around SMA20 support with SMA50 as the next major resistance level.</i>
+⚠️ <i>RSI near 50 signals weak momentum; break below 178 reopens downside toward 52w low at 149.82.</i>
+
+💡 <i>Cashback on every trade →</i> <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
