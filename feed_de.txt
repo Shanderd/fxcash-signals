@@ -1,20 +1,3 @@
-===1797253549===crypto_expanded
-🟢 <b>Polygon (MATIC)</b> -- Long
-📊 <code>0.0609</code> | RSI <code>23.9</code>
-📍 Entry: <code>0.0600</code> → Stop: <code>0.0585</code> → TP: <code>0.0675</code>
-⚖️ R:R = 1:5
-💡 <i>Doppelter Boden am 52w-Tief mit stark überschauem RSI, Ziel zurück zur SMA20.</i>
-⚠️ Risiko: Bruch unter das 52w-Tief läutet Trendfortsetzung nach unten ein.
-
-🔴 <b>Tron (TRX)</b> -- Short
-📊 <code>0.2778</code> | RSI <code>40.0</code>
-📍 Entry: <code>0.2807</code> → Stop: <code>0.2900</code> → TP: <code>0.2500</code>
-⚖️ R:R = 1:3,3
-💡 <i>Rücklauf an die SMA20 im Abwärtstrend unter SMA50, Ziel am 52w-Tief.</i>
-⚠️ Risiko: Ausbruch über die SMA50 bei <code>0.3017</code> negiert das Abwärtsszenario.
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797254132===stocks_expanded
 📊 <b>Marktüberblick 14.12.2026</b> - Die US-Indizes liegen klar unter SMA20/SMA50. Nur CAC 40 und FTSE 100 zeigen nachhaltige Stärke über beiden Durchschnitten. Die meisten Einzelwerte sind zu weit vom SMA20 entfernt für ein sauberes Retracement-Setup.
 
@@ -858,3 +841,33 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 📊 <code>5.72</code> | RSI <code>50.1</code>
 📍 Entry: <code>5.78</code> (SMA20) → Stop: <code>6.49</code> (SMA50) → TP: <code>5.04</code> (52w Tief)
 ⚖️ R:R = nur <code>1:1,0</code> - Stop zu weit, kein Signal.
+===1798376762===crypto_expanded
+🟢 <b>Cardano (ADA)</b> -- Long
+📊 <code>0.1271</code> | RSI <code>53.7</code>
+📍 Entry: <code>0.1268</code> → Stop: <code>0.1200</code> → TP: <code>0.1406</code>
+⚖️ R:R = 1:2.0
+💡 <i>Long an SMA20-Support mit Kursziel am SMA50-Widerstand - Rücksetzer unter den aktuellen Kurs.</i>
+⚠️ Kurs über SMA20, aber unter SMA50 - mittelfristiger Abwärtstrend, kurzfristige Erholung.
+
+---
+
+🟢 <b>Dogecoin (DOGE)</b> -- Long
+📊 <code>0.0487</code> | RSI <code>52.2</code>
+📍 Entry: <code>0.0480</code> → Stop: <code>0.0460</code> → TP: <code>0.0540</code>
+⚖️ R:R = 1:3.0
+💡 <i>Retracement an SMA20 mit Fernziel SMA50 - Stop über dem 52w-Tief bei 0.04 abgesichert.</i>
+⚠️ Kurs knapp über SMA20 - Bruch darunter würde Setup invalidieren.
+
+---
+
+🟢 <b>Bitcoin Cash (BCH)</b> -- Long
+📊 <code>187.08</code> | RSI <code>50.6</code>
+📍 Entry: <code>183.39</code> → Stop: <code>180.00</code> → TP: <code>197.47</code>
+⚖️ R:R = 1:4.2
+💡 <i>Zieht an SMA20 zurück mit Kursziel am SMA50 - SMA50 als nächster Widerstand über dem Kurs.</i>
+⚠️ Kurs noch deutlich unter SMA50 - Abpraller dort wahrscheinlich.
+
+---
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
