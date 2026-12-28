@@ -1,26 +1,3 @@
-===1797254132===stocks_expanded
-📊 <b>Marktüberblick 14.12.2026</b> - Die US-Indizes liegen klar unter SMA20/SMA50. Nur CAC 40 und FTSE 100 zeigen nachhaltige Stärke über beiden Durchschnitten. Die meisten Einzelwerte sind zu weit vom SMA20 entfernt für ein sauberes Retracement-Setup.
-
-🟢 <b>CAC 40</b> -- Long
-📊 <code>8246.78</code> | RSI <code>64.0</code>
-📍 Entry: <code>8195.68</code> → Stop: <code>8070.00</code> → TP: <code>8755.03</code>
-⚖️ R:R = 1:4.5
-💡 <i>Preis über SMA20 und SMA50, Retracement an den SMA20 als Long-Einstieg. Risiko: Abbruch unter SMA50 bei 8076 negiert das Setup.</i>
-
-🟢 <b>FTSE 100</b> -- Long
-📊 <code>10792.36</code> | RSI <code>69.4</code>
-📍 Entry: <code>10719.89</code> → Stop: <code>10650.00</code> → TP: <code>11025.60</code>
-⚖️ R:R = 1:4.4
-💡 <i>Aufwärtstrend über beiden SMAs mit Einstieg am SMA20, RSI nähert sich der 70er-Marke. Risiko: RSI-Überkauft und Bruch unter 10650 killt das Setup.</i>
-
-🔴 <b>DAX</b> -- Short
-📊 <code>25395.12</code> | RSI <code>56.8</code>
-📍 Entry: <code>25503.75</code> → Stop: <code>27001.67</code> → TP: <code>21863.81</code>
-⚖️ R:R = 1:2.4
-💡 <i>Preis unter SMA20 und SMA50 - Short-Retracement an den SMA20 in Abwärtsstruktur. Risiko: Sehr weiter Stop am 52-Wochen-Hoch erfordert extrem kleine Positionsgröße.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten - Stop-Loss konsequent setzen.</i>
-💡 <i>Cashback bei jedem Trade</i> → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1797339644===forex_expanded
 🔍 <b>Markt-Überblick 15.12.2026</b> -- DXY an 1-Jahres-Hoch, breite USD-Stärke belastet die Majors.
 
@@ -871,3 +848,29 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798462841===forex_expanded
+📈 <b>Forex-Setup-Übersicht -- 28.12.2026</b>
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>162.615</code> | RSI <code>71.1</code>
+📍 Entry: <code>162.788</code> → Stop: <code>163.480</code> → TP: <code>161.196</code>
+⚖️ R:R = 1:2.2
+💡 <i>Muster: Preis am 52-Wochen-Hoch mit überkauftem RSI 71.1 -- Short-Einstieg per Limit am Widerstand 163.98 auf Umkehr.</i>
+⚠️ <i>Risiko: Yen-Interventionsgerüchte, aber ein Bruch über 163.98 macht den Setup invalide.</i>
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2779</code> | RSI <code>30.0</code>
+📍 Entry: <code>1.27621</code> → Stop: <code>1.26945</code> → TP: <code>1.29175</code>
+⚖️ R:R = 1:2.2
+💡 <i>Muster: RSI 30.0 an der 52-Wochen-Marke 1.27 -- Long-Entry beim Retracement auf den Support 1.2748, Ziel zurück zur SMA20.</i>
+⚠️ <i>Risiko: Klare Abwärtsstruktur unter SMA20/SMA50 -- bei Bruch der 1.27 droht Trendfortsetzung.</i>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0681</code> | RSI <code>37.4</code>
+📍 Entry: <code>1.06665</code> → Stop: <code>1.06083</code> → TP: <code>1.08002</code>
+⚖️ R:R = 1:2.2
+💡 <i>Muster: Marke 1.0656 hält als Support am 52-Wochen-Tief -- Limit-Long auf Rücksetzer, Ziel SMA20.</i>
+⚠️ <i>Risiko: Notiert unter beiden SMAs, der Dollar ist zuletzt stark -- nur ein Retracement-Trade gegen den Trend.</i>
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
