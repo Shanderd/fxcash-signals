@@ -1,29 +1,3 @@
-===1797340279===stocks_expanded
-⚠️ <b>Marktlage 15.12.2026</b> -- Alle US-Indizes unter SMA20/SMA50, S&amp;P 500 zurück in der Korrektur. Gewählte Setups sind übersold-Bounces an 52w-Tiefs gegen den Abwärtstrend.
-
-🟢 <b>NVIDIA</b> -- Long
-📊 <code>123.62</code> | RSI <code>18.6</code>
-📍 Entry: <code>123.54</code> → Stop: <code>120.00</code> → TP: <code>143.74</code>
-⚖️ R:R = 1:5.7
-💡 <i>Muster: Kurs direkt am 52w-Tief mit RSI 18.6 extrem überverkauft, Ziel ist die SMA20 bei 143.74.</i>
-⚠️ <i>Risiko: Klares Fallendes-Messer-Muster -- unter 123.54 ist das 52w-Tief gebrochen und der Abverkauf setzt sich fort.</i>
-
-🟢 <b>Google</b> -- Long
-📊 <code>266.59</code> | RSI <code>39.5</code>
-📍 Entry: <code>262.07</code> → Stop: <code>255.00</code> → TP: <code>280.98</code>
-⚖️ R:R = 1:2.7
-💡 <i>Muster: Kurs prägt gerade das 52w-Tief bei 262.07 an, Fernziel ist die SMA20 bei 280.98.</i>
-⚠️ <i>Risiko: Kein überverkaufter RSI -- fällt 262.07, fehlt jede Unterstützung bis 243/206-Niveau.</i>
-
-🟢 <b>Goldman Sachs</b> -- Long
-📊 <code>778.32</code> | RSI <code>37.0</code>
-📍 Entry: <code>772.74</code> → Stop: <code>760.00</code> → TP: <code>824.90</code>
-⚖️ R:R = 1:4.1
-💡 <i>Muster: Kurs liegt nur 0.7% über dem 52w-Tief, Ziel ist der Rückweg zur SMA20 bei 824.90.</i>
-⚠️ <i>Risiko: Banken-Sektor mit JPMorgan-RSI 24.2 unter Druck -- ein Bruch unter 772.74 öffnet den Weg nach unten.</i>
-
-⚠️ <i>Analyse, keine Signale. Positionsgröße max. 1-2% Risiko pro Trade. Bei Bruch des 52w-Tiefs sofort aussteigen.</i>
-💡 <i>Cashback bei jedem Trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797340552===commodities
 🔴 <b>Brent</b> -- Kein Signal
 📊 <code>82.75</code> | RSI <code>29.4</code>
@@ -878,3 +852,14 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1798463726===commodities
+<b>🔴 <b>Brent</b> -- Short</b>
+<b>📊 <code>88.46</code> | RSI <code>47.2</code></b>
+<b>📍 Entry: <code>90.19</code> → Stop: <code>91.60</code> → TP: <code>85.00</code></b>
+<b>⚖️ R:R = 1:3.7</b>
+💡 <i>Kurs unter SMA20/SMA50 mit Retracement-Einstieg an den SMA20, Katalysator sind die fallenden Ölpreise laut Analysten, Risiko ist die Erholung durch geopolitische Spannungen nach den US-Schlägen auf Kuba.</i>
+
+<i>Gold (Entry-Distanz <code>2.63%</code> zum SMA20) und Silber (Entry-Distanz <code>3.28%</code>) überschreiten die 2%-Grenze -- kein Signal; zudem RSI <code>34.5</code> bei Gold nahe Überverkauf mit Umkehrgefahr.</i>
+
+<i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
