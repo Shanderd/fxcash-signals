@@ -1,26 +1,3 @@
-===1797339644===forex_expanded
-🔍 <b>Markt-Überblick 15.12.2026</b> -- DXY an 1-Jahres-Hoch, breite USD-Stärke belastet die Majors.
-
-🔴 <b>EUR/USD</b> -- Short
-📊 <code>1.0737</code> | RSI <code>25.5</code>
-📍 Entry: <code>1.0889</code> → Stop: <code>1.0975</code> → TP: <code>1.0700</code>
-⚖️ R:R = 1:2.2
-💡 <i>Kurs unter SMA20/SMA50 mit Retracement-Short an den SMA20 (1,42 % über Kurs); Risiko: RSI übersverkauft nahe 52w-Tief 1.07 begrenzt die Abwärtsdynamik.</i>
-
-🔴 <b>GBP/USD</b> -- Short
-📊 <code>1.2825</code> | RSI <code>20.2</code>
-📍 Entry: <code>1.3037</code> → Stop: <code>1.3125</code> → TP: <code>1.2750</code>
-⚖️ R:R = 1:3.3
-💡 <i>Starker Abwärtstrend unter beiden SMAs, Retracement-Short am SMA20 (1,65 %); Risiko: RSI 20.2 zeigt extreme Übersverkauft-Situation mit Rücklaufgefahr.</i>
-
-🟢 <b>USD/JPY</b> -- Long
-📊 <code>162.0360</code> | RSI <code>79.9</code>
-📍 Entry: <code>160.18</code> → Stop: <code>159.20</code> → TP: <code>163.98</code>
-⚖️ R:R = 1:3.9
-💡 <i>Aufwärtstrend über SMA20/SMA50, Pullback-Long am SMA20 (1,15 % unter Kurs); Risiko: RSI 79.9 an der 52w-Marke 163.98 -- Umkehrwarnung!</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797339950===crypto_expanded
 🟢 <b>Litecoin</b> -- Long
 📊 <code>39.57</code> | RSI <code>41.5</code>
@@ -874,3 +851,28 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798463132===crypto_expanded
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+
+🟢 <b>Bitcoin</b> -- Long
+📊 <code>48283.120</code> | RSI <code>58.5</code>
+📍 Entry: <code>47725.16</code> → Stop: <code>43261.46</code> → TP: <code>57991.67</code>
+⚖️ R:R = 1:2.3
+💡 <i>Kurs hält über SMA20, Retracement an SMA20 als Einstieg Richtung SMA47725.16</i>
+⚠️ <i>Risiko: Kurs noch unter SMA50, Erholung im übergreifenden Abwärtstrend nicht bestätigt.</i>
+
+🔴 <b>Chainlink</b> -- Short
+📊 <code>7.4460</code> | RSI <code>62.0</code>
+📍 Entry: <code>7.53666</code> → Stop: <code>7.89931</code> → TP: <code>6.70256</code>
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20 und SMA50, Rücklauf an SMA20 als Verkaufszone bis 52w-Tief.</i>
+⚠️ <i>Risiko: RSI noch nicht überverkauft, Short-Rally über SMA20 Richtung SMA50 möglich.</i>
+
+🔴 <b>XRP</b> -- Short
+📊 <code>0.76460</code> | RSI <code>54.1</code>
+📍 Entry: <code>0.77306</code> → Stop: <code>0.85764</code> → TP: <code>0.57852</code>
+⚖️ R:R = 1:2.1
+💡 <i>Doppelte Abwärtsstruktur unter beiden SMAs, Retracement an SMA20 vor weiterer Abgabe.</i>
+⚠️ <i>Risiko: Erholung über SMA20 würde Short-Setup vorzeitig invalidieren.</i>
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage"><a href="https://fxcash.net/en/?id=homepage">fxcash</a></a>
