@@ -1,22 +1,3 @@
-===1797340552===commodities
-🔴 <b>Brent</b> -- Kein Signal
-📊 <code>82.75</code> | RSI <code>29.4</code>
-🚫 Entry am SMA20 <code>91.18</code> läge <code>10.2%</code> vom Preis entfernt → über der 2%-Grenze, <i>RSI-Überverkauf allein ist ohne Retracement-Entry kein Einstieg</i>
-
-🟢 <b>Gold</b> -- Long (gemischtes Signal)
-📊 <code>3729.80</code> | RSI <code>66.1</code>
-📍 Entry: <code>3700.78</code> → Stop: <code>3650.00</code> → TP: <code>3922.01</code>
-⚖️ R:R = 1:4.3
-💡 <i>Muster: Rücksetzer an den SMA20 bei Kurs über SMA20, Katalysator: UBS-Edelmetall-Ausblick 2027 stützt die Goldnachfrage, Risiko: Kurs bleibt unter dem SMA50 und RSI 66.1 nähert sich dem Überkauft-Bereich.</i>
-
-🔴 <b>Silber</b> -- Short
-📊 <code>43.13</code> | RSI <code>58.1</code>
-📍 Entry: <code>43.67</code> → Stop: <code>44.40</code> → TP: <code>40.05</code>
-⚖️ R:R = 1:5.0
-💡 <i>Muster: Retracement an den SMA20 im Abwärtstrend unter SMA20 und SMA50, Katalysator: der Ölpreisverfall deutet auf nachlassende Rohstoffnachfrage hin, Risiko: der UBS-Ausblick 2027 für Edelmetalle könnte Käufer anlocken.</i>
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797426036===forex_expanded
 🟢 <b>GBP/USD</b> -- Long
 📊 <code>1.2761</code> | RSI <code>17.7</code>
@@ -863,3 +844,23 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 <i>⚠️ Analyse, keine Signale. Risikomanagement beachten.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798549247===forex_expanded
+🟢 <b>USD/CHF</b> -- Long
+📊 <b>Marktüberblick 29.12.2026</b> -- DXY auf 52w-Hoch, EUR und GBP unter Druck
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>162.740</code> | RSI <code>78.9</code>
+📍 Entry: <code>162.897</code> → Stop: <code>163.525</code> → TP: <code>161.452</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI überkauft am 52w-Hoch 163.98 -- Short-Einstieg beim Re-Test des Extrems, Ziel der SMA50.</i>
+⚠️ <i>Starker Momentum-Trend, Stop bewusst über dem 52w-Hoch gesetzt.</i>
+
+🔴 <b>GBP/USD</b> -- Short
+📊 <code>1.2785</code> | RSI <code>29.1</code>
+📍 Entry: <code>1.28015</code> → Stop: <code>1.28673</code> → TP: <code>1.26501</code>
+⚖️ R:R = 1:2.2
+💡 <i>Kurs unter SMA20 und SMA50 -- Retracement an den SMA20 (1.2892) für den Short Richtung 52w-Tief.</i>
+⚠️ <i>RSI übersverkauft (29.1) -- Gegenwind für Fortsetzung möglich.</i>
+
+⚠️ <i>Analysen, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
