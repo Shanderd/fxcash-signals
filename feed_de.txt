@@ -1,24 +1,3 @@
-===1797426875===stocks_expanded
-🟢 <b>Meta Platforms</b> -- Long
-📊 <code>657.72</code> | RSI <code>65.3</code>
-📍 Entry: <code>653.12</code> → Stop: <code>629.21</code> → TP: <code>779.82</code>
-⚖️ R:R = 1:5.3
-💡 <i>Retracement an den SMA50 im intakten Aufwärtstrend nach -4.3% Abverkauf. Risiko: breiter Marktverkauf kann SMA50 dynamisch durchbrechen.</i>
-
-🟢 <b>NVIDIA</b> -- Long
-📊 <code>119.220</code> | RSI <code>18.6</code>
-📍 Entry: <code>117.772</code> → Stop: <code>111.982</code> → TP: <code>131.090</code>
-⚖️ R:R = 1:2.3
-💡 <i>Extreme Überverkauft-Situation (RSI 18.6) direkt am 52-Wochen-Tief (119.11) als Chance auf Gegenreaktion bis SMA20. Risiko: anhaltender Chipsektor-Abverkauf kann das 52w-Tief brechen.</i>
-
-🟢 <b>Goldman Sachs</b> -- Long
-📊 <code>773.760</code> | RSI <code>37.0</code>
-📍 Entry: <code>768.590</code> → Stop: <code>747.910</code> → TP: <code>816.154</code>
-⚖️ R:R = 1:2.3
-💡 <i>Long am 52-Wochen-Tief (770.09) mit SMA20 als Fernziel nach -2.37% Rücksetzer. Risiko: Druck auf Bankenwerte kann das Jahrestief nach unten durchbrechen.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade → </i><a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797426931===commodities
 ⚠️ <b>Rohstoff-Update 16.12.2026</b> -- <i>Analyse, keine Signale</i>
 
@@ -865,3 +844,24 @@ Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin üb
 
 ⚠️ <i>Analyse, keine Signale. Risikomanagement beachten -- höhere Anleiherenditen belasten laut Nachrichtenlage die Märkte.</i>
 💡 <i>Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">FXCash</a></i>
+===1798550167===commodities
+⚠️ <b>Rohstoff-Scan 29.12.2026 - kein gültiges Signal</b>
+
+Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code> vom Kurs) nicht:
+
+🔴 <b>Gold</b> -- Short-Kandidat blockiert
+📊 <code>3601.00</code> | RSI <code>32.9</code>
+⛔ SMA20 <code>3696.31</code> liegt <code>2.65%</code> über Kurs → Entry-Distanz überschreitet Limit, kein Entry.
+
+🔴 <b>Brent</b> -- Short-Kandidat blockiert
+📊 <code>87.95</code> | RSI <code>44.5</code>
+⛔ SMA20 <code>89.89</code> liegt <code>2.21%</code> über Kurs → Entry-Distanz überschreitet Limit, kein Entry.
+
+🔴 <b>Silber</b> -- Short-Kandidat blockiert
+📊 <code>42.32</code> | RSI <code>41.0</code>
+⛔ SMA20 <code>43.18</code> liegt <code>2.04%</code> über Kurs → Entry-Distanz marginal über Limit, kein Entry.
+
+💡 <i>Drei Short-Trends unter SMA20/SMA50 ohne brauchbaren Retracement-Einstieg - kein Setup ohne gültiges Level, keine Signale erzwungen.</i>
+
+<i>Risikomanagement beachten - keine Anlageberatung.</i>
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
