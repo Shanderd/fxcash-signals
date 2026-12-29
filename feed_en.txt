@@ -1,14 +1,3 @@
-===1797441346===commodities
-<b>🔴 <b>Gold</b> -- Short</b>
-<b>📊 <code>3645.00</code> | RSI <code>59.2</code></b>
-<b>📍 Entry: <code>3690.23</code> → Stop: <code>3740.00</code> → TP: <code>3425.20</code></b>
-<b>⚖️ R:R = 1:5.3</b>
-💡 <i>Bearish rejection below both SMAs keeps sellers in control as equities rebound into the Fed decision and gold futures trade heavy, but a dovish Fed surprise could squeeze price back above <code>3690</code> and stop shorts out.</i>
-
-<i>Silver skipped: SMA20 entry <code>43.39</code> is <code>3.5%</code> away (>2% limit). Brent skipped: SMA20 entry <code>90.76</code> is <code>7.8%</code> away despite RSI <code>21.7</code> oversold - no valid retracement level within range.</i>
-
-<i>⚠️ Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797526840===forex_expanded
 ⚠️ <b>Market Analysis - 17.12.2026</b>
 
@@ -863,6 +852,21 @@
 ⚖️ R:R = 1:2.3
 💡 <i>Neutral RSI with price clinging to the SMA20 sets up a pullback entry targeting the wide gap up to the SMA50.</i>
 ⚠️ <i>Price is still below the SMA50, so a rejection here risks a slide back toward the 52w low zone.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798564581===commodities
+🔴 <b>NO VALID SIGNALS TODAY</b>
+
+⚠️ All three commodities are below SMA20 and SMA50, but the nearest resistance (SMA20) lies <b>beyond the 2% entry limit</b> for every instrument:
+
+🥇 <b>Gold</b> - <code>3569.00</code> | RSI <code>31.1</code> | SMA20 <code>3694.71</code> → distance <code>3.52%</code> ❌
+🛢 <b>Brent</b> - <code>87.59</code> | RSI <code>43.9</code> | SMA20 <code>89.87</code> → distance <code>2.61%</code> ❌
+🥈 <b>Silver</b> - <code>41.62</code> | RSI <code>38.0</code> | SMA20 <code>43.15</code> → distance <code>3.67%</code> ❌
+
+<i>Gold slid to a yearly deficit after the Cuba airstrikes and RSI at 31.1 signals near-oversold bounce risk, while Brent keeps falling on supply-driven weakness but no pullback level sits within 2% of price, so any short entry here would be a chase, not a retracement.</i>
+
+<i>Wait for a bounce toward SMA20 or a fresh local high to form before the next setup.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
