@@ -1,20 +1,3 @@
-===1797440744===crypto_expanded
-🟢 <b>SOL/USDT</b> -- Long
-📊 <code>53.80</code> | RSI <code>24.9</code>
-📍 Entry: <code>53.33</code> → Stop: <code>51.20</code> → TP: <code>62.42</code>
-⚖️ R:R = 1:4.3
-💡 <i>Price is retesting the 52-week low at 53.33 with RSI 24.9 deeply oversold, setting up a support-bounce long toward SMA20.</i>
-⚠️ <i>Risk: a clean break under the 52w low leaves no support below and invalidates the setup.</i>
-
-🟢 <b>LINK/USDT</b> -- Long
-📊 <code>6.736</code> | RSI <code>21.1</code>
-📍 Entry: <code>6.72</code> → Stop: <code>6.40</code> → TP: <code>7.85</code>
-⚖️ R:R = 1:3.5
-💡 <i>LINK is pinned to the 52-week low at 6.72 with RSI 21.1 at the most oversold reading in the basket, favoring a mean-reversion push back to SMA20.</i>
-⚠️ <i>Risk: RSI this low confirms strong bearish momentum - a loss of 6.72 likely accelerates the sell-off.</i>
-
-<i>⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b></i>
 ===1797441045===stocks_expanded
 🟢 <b>NVIDIA</b> -- Long
 📊 <code>119.815</code> | RSI <code>23.3</code>
@@ -857,3 +840,29 @@
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 Cashback on every trade → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1798563977===crypto_expanded
+📊 <b>Market overview 29.12.2026</b> -- BTC holds above SMA20 while the broad market trades under SMA50; ETF inflows continue despite the 10-year yield topping 5%.
+
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>48117.31</code> | RSI <code>63.9</code>
+📍 Entry: <code>47073.51</code> → Stop: <code>45000.00</code> → TP: <code>54490.92</code>
+⚖️ R:R = 1:3.6
+💡 <i>Price reclaimed SMA20 and is correcting from the 52w low zone toward the SMA50 gap, so the pullback to SMA20 is the retracement entry.</i>
+⚠️ <i>Rejection at SMA20 would cancel the setup and open the way back to the 52w low area.</i>
+
+🔴 <b>BCH/USD</b> -- Short
+📊 <code>180.32</code> | RSI <code>51.5</code>
+📍 Entry: <code>182.75</code> → Stop: <code>195.18</code> → TP: <code>149.82</code>
+⚖️ R:R = 1:2.7
+💡 <i>Price is below both SMAs, so a bounce into the SMA20 confluence with the falling SMA50 caps the retracement.</i>
+⚠️ <i>A break and close above the SMA50 at 195.18 invalidates the bearish structure.</i>
+
+🔴 <b>LTC/USD</b> -- Short
+📊 <code>40.15</code> | RSI <code>47.4</code>
+📍 Entry: <code>41.02</code> → Stop: <code>43.00</code> → TP: <code>31.29</code>
+⚖️ R:R = 1:4.9
+💡 <i>Downtrend below SMA20 and SMA50 with a bounce into the SMA20 as the short trigger toward the 52w low.</i>
+⚠️ <i>Stops sit above the SMA50 resistance zone, so a push through 43.00 turns momentum bullish.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
