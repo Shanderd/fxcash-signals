@@ -1,27 +1,3 @@
-===1797441045===stocks_expanded
-🟢 <b>NVIDIA</b> -- Long
-📊 <code>119.815</code> | RSI <code>23.3</code>
-📍 Entry: <code>118.432</code> → Stop: <code>112.900</code> → TP: <code>131.156</code>
-⚖️ R:R = 1:2.3
-💡 <i>Oversold price pinned at 52-week low 118.25 with bullish reversal day (+0.50%), long entry on retest of that floor targeting SMA20.</i>
-⚠️ Risk: <i>Trend is down below both SMAs, so this is a counter-trend long - a break under 118.25 invalidates the setup.</i>
-
-🟢 <b>Goldman Sachs</b> -- Long
-📊 <code>781.410</code> | RSI <code>44.0</code>
-📍 Entry: <code>776.588</code> → Stop: <code>757.298</code> → TP: <code>820.953</code>
-⚖️ R:R = 1:2.3
-💡 <i>Price sits just 1.2% above its 52-week low 772.31, entry on retest of that support with SMA20 as the recovery target.</i>
-⚠️ Risk: <i>Price remains below both SMA20 and SMA50, so failure at 772.31 opens the way to new lows.</i>
-
-🟢 <b>Google</b> -- Long
-📊 <code>263.125</code> | RSI <code>42.8</code>
-📍 Entry: <code>261.033</code> → Stop: <code>252.663</code> → TP: <code>280.283</code>
-⚖️ R:R = 1:2.3
-💡 <i>Higher low forming just above the 52-week low 259.00, buy limit on a pullback to that base aiming at SMA20.</i>
-⚠️ Risk: <i>Downtrend below both moving averages - a close under 259.00 breaks the base and cancels the idea.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797441346===commodities
 <b>🔴 <b>Gold</b> -- Short</b>
 <b>📊 <code>3645.00</code> | RSI <code>59.2</code></b>
@@ -866,3 +842,27 @@
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <b><a href="https://fxcash.net/en/?id=homepage">fxcash</a></b>
+===1798564262===stocks_expanded
+🟢 <b>S&P 500</b> -- Long
+📊 <code>7388.940</code> | RSI <code>56.3</code>
+📍 Entry: <code>7363.87</code> (SMA20) → Stop: <code>7263.59</code> → TP: <code>7594.52</code> (SMA50)
+⚖️ R:R = 1:2.3
+💡 <i>Price consolidates just under the SMA50 while holding above the SMA20, so a pullback to the 20-day line offers a retest of the 50-day average.</i>
+⚠️ <i>Close below the SMA50 warns that momentum is fading and dip-buying stays risky.</i>
+
+🟢 <b>Microsoft</b> -- Long
+📊 <code>461.300</code> | RSI <code>42.5</code>
+📍 Entry: <code>458.746</code> (SMA20) → Stop: <code>448.530</code> → TP: <code>482.242</code> (SMA50)
+⚖️ R:R = 1:2.3
+💡 <i>Price rides above the SMA20 with RSI at 42.5 leaving room for a rebound toward the distant SMA50 resistance.</i>
+⚠️ <i>Failure at the SMA20 keeps the stock capped under the falling SMA50 in a broader downtrend.</i>
+
+🟢 <b>Goldman Sachs</b> -- Long
+📊 <code>814.660</code> | RSI <code>53.3</code>
+📍 Entry: <code>810.646</code> (SMA20) → Stop: <code>794.591</code> → TP: <code>847.573</code> (SMA50)
+⚖️ R:R = 1:2.3
+💡 <i>Neutral RSI with price clinging to the SMA20 sets up a pullback entry targeting the wide gap up to the SMA50.</i>
+⚠️ <i>Price is still below the SMA50, so a rejection here risks a slide back toward the 52w low zone.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
