@@ -1,22 +1,3 @@
-===1797527776===commodities
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-
-🟢 <b>XAU/USD (Gold)</b> -- Long (Mixed)
-📊 <code>3706.00</code> | RSI <code>55.9</code>
-📍 Entry: <code>3688.13</code> → Stop: <code>3645.00</code> → TP: <code>3902.52</code>
-⚖️ R:R = 1:5.0
-💡 <i>Reclaim of SMA20 in a mixed setup below SMA50 with RBC's bullish 2027 gold outlook as catalyst, though Fed rate headwinds remain a risk.</i>
-
-🟢 <b>XAG/USD (Silver)</b> -- Long (Mixed)
-📊 <code>43.3850</code> | RSI <code>50.8</code>
-📍 Entry: <code>43.28</code> → Stop: <code>42.00</code> → TP: <code>49.36</code>
-⚖️ R:R = 1:4.8
-💡 <i>Reclaim of SMA20 on strong +4.84% momentum in a mixed setup below SMA50 with gold's bullish 2027 outlook supporting the complex, though housing sector weakness pressures industrial demand.</i>
-
-<i>Brent: no signal - SMA20 is <code>3.56%</code> above current price, exceeding the <code>2%</code> entry distance limit.</i>
-
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797613219===forex_expanded
 🟢 <b>EUR/USD</b> -- Long
 📊 <code>1.0695</code> | RSI <code>27.6</code>
@@ -859,3 +840,20 @@
 💡 <i>Price rejected below both SMAs with the weakest RSI of all indices, bounce to SMA20 offers short entry toward 52w low; risk: tight 1.7% stop zone between SMAs may trigger on normal volatility.</i>
 
 💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
+===1798651132===commodities
+🟢 <b>Gold</b> -- Long
+📊 <code>3543.70</code> | RSI <code>29.4</code>
+📍 Entry: <code>3500.00</code> → Stop: <code>3415.00</code> → TP: <code>3690.27</code>
+⚖️ R:R = 1:2.2
+💡 <i>Oversold bounce attempt off 3500 support after a slide below both SMAs, with Fed minutes as a possible relief catalyst, but RSI 29.4 keeps downside momentum alive and a break of 52-week low <code>3425.20</code> kills the setup - mixed signal since price sits below SMA50.</i>
+
+🟢 <b>Silver</b> -- Long
+📊 <code>40.88</code> | RSI <code>33.4</code>
+📍 Entry: <code>40.10</code> → Stop: <code>39.30</code> → TP: <code>43.03</code>
+⚖️ R:R = 1:3.7
+💡 <i>Retest of 52-week support near <code>40.05</code> hints at a double-bottom with RSI near oversold, while easing Fed expectations could fuel a relief bounce, but a clean break below <code>40.05</code> confirms continuation - mixed signal as price remains below SMA50.</i>
+
+<i>Brent: no valid setup - nearest entry level SMA20 <code>89.47</code> is over 5% from price.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
