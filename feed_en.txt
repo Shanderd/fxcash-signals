@@ -1,27 +1,3 @@
-===1797527166===crypto_expanded
-🟢 <b>AVAX</b> -- Long
-📊 <code>6.0060</code> | RSI <code>45.5</code>
-📍 Entry: <code>5.875</code> → Stop: <code>5.55</code> → TP: <code>6.95</code>
-⚖️ R:R = 1:3.3
-💡 <i>Price reclaimed SMA20 with room below toward SMA50 - plan is to buy the pullback into the SMA20, not chase the +5.85% candle.</i>
-⚠️ Still below SMA50 in a broader downtrend (52w high 14.91), so this is only a counter-trend long - cut if 5.55 breaks.
-
-🔴 <b>LINK</b> -- Short
-📊 <code>7.5910</code> | RSI <code>37.0</code>
-📍 Entry: <code>7.7718</code> → Stop: <code>8.10</code> → TP: <code>6.71</code>
-⚖️ R:R = 1:3.2
-💡 <i>Below both SMA20 and SMA50 with the SMA20 capping the bounce - sell the retest into 7.77.</i>
-⚠️ Today's +9.19% bounce shows buyers stepping in near the 52w low 6.71, so a squeeze back through SMA20 would invalidate the idea.
-
-🔴 <b>ETH</b> -- Short
-📊 <code>1485.79</code> | RSI <code>42.3</code>
-📍 Entry: <code>1493.25</code> → Stop: <code>1550</code> → TP: <code>1245.52</code>
-⚖️ R:R = 1:4.4
-💡 <i>Price is pinned under a falling SMA20 / SMA50 stack - fade the bounce into the 1493 retest, targeting the 52w low.</i>
-⚠️ ETH just printed +9.34% off the lows and Drake's attack warning is headline risk in both directions - size down.
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797527453===stocks_expanded
 ⚠️ <b>Analysis, not signals. Manage your risk.</b>
 
@@ -865,3 +841,24 @@
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798650356===crypto_expanded
+🟢 <b>BTC/USD</b> -- Long
+📊 <code>48566.83</code> | RSI <code>66.0</code>
+📍 Entry: <code>47153.81</code> → Stop: <code>46000</code> → TP: <code>53986.16</code>
+⚖️ R:R = 1:5.9
+💡 <i>Price reclaimed SMA20 after the December ETF outflows flush, pullback into 47153 keeps the SMA50 magnet as the only upside target.</i>
+
+🟢 <b>SOL/USD</b> -- Long
+📊 <code>59.35</code> | RSI <code>65.3</code>
+📍 Entry: <code>58.43</code> → Stop: <code>56.00</code> → TP: <code>65.05</code>
+⚖️ R:R = 1:2.7
+💡 <i>Reclaim of SMA20 with the Coinbase-Solana bug headline already priced in, retracement to 58.43 targets the SMA50 at 65.05.</i>
+
+🔴 <b>BCH/USD</b> -- Short
+📊 <code>182.41</code> | RSI <code>57.7</code>
+📍 Entry: <code>182.72</code> → Stop: <code>194.18</code> → TP: <code>149.82</code>
+⚖️ R:R = 1:2.9
+💡 <i>BCH stays capped under both SMAs after a +1.9% bounce, a rejection at SMA20 opens the way to the 52w low.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade →</i> <a href="https://fxcash.net/en/?id=homepage">FXCASH</a>
