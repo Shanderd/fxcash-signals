@@ -1,28 +1,3 @@
-===1797527453===stocks_expanded
-⚠️ <b>Analysis, not signals. Manage your risk.</b>
-
-🟢 <b>Amazon</b> -- Long
-📊 <code>259.160</code> | RSI <code>55.5</code>
-📍 Entry: <code>257.485</code> → Stop: <code>250.787</code> → TP: <code>272.892</code>
-⚖️ R:R = 1:2.3
-💡 <i>Price holds above both SMAs with fresh bullish momentum, so a pullback to SMA50 offers a trend-continuation entry toward the 52w high.</i>
-⚠️ <i>TP sits at the 52w high - buyers may stall before it; stop must stay below SMA20 to avoid noise.</i>
-
-🟢 <b>Goldman Sachs</b> -- Long
-📊 <code>817.870</code> | RSI <code>51.3</code>
-📍 Entry: <code>812.848</code> → Stop: <code>792.758</code> → TP: <code>859.054</code>
-⚖️ R:R = 1:2.3
-💡 <i>Reclaim of SMA20 with neutral RSI sets up a retracement long into the falling SMA50 as the first major target.</i>
-⚠️ <i>Price is still capped by SMA50 - failure to break it keeps the broader downtrend intact.</i>
-
-🔴 <b>Russell 2000</b> -- Short
-📊 <code>2662.356</code> | RSI <code>37.1</code>
-📍 Entry: <code>2672.12</code> → Stop: <code>2711.16</code> → TP: <code>2582.31</code>
-⚖️ R:R = 1:2.3
-💡 <i>Index remains below SMA20 and SMA50, so a bounce into the SMA20 resistance zone keeps the bearish structure valid toward the 52w low.</i>
-⚠️ <i>Shorting a +2.13% rebound day carries squeeze risk - invalidation above SMA50 is mandatory.</i>
-
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797527776===commodities
 ⚠️ <b>Analysis, not signals. Manage your risk.</b>
 
@@ -862,3 +837,25 @@
 
 ⚠️ <i>Analysis, not signals. Manage your risk.</i>
 💡 <i>Cashback on every trade →</i> <a href="https://fxcash.net/en/?id=homepage">FXCASH</a>
+===1798650750===stocks_expanded
+⚠️ <b>Analysis, not signals. Manage your risk.</b>
+
+🟢 <b>CAC 40</b> -- Long
+📊 <code>8405.010</code> | RSI <code>51.9</code>
+📍 Entry: <code>8387.83</code> (SMA20) → Stop: <code>8319.11</code> (SMA50) → TP: <code>8545.89</code> (52w high)
+⚖️ R:R = 1:2.3
+💡 <i>Price holds firmly above both SMAs with neutral RSI and clear upside to 52w high; a close below SMA50 invalidates the bullish structure.</i>
+
+🟢 <b>FTSE 100</b> -- Long
+📊 <code>10948.630</code> | RSI <code>49.8</code>
+📍 Entry: <code>10922.70</code> (SMA20) → Stop: <code>10819.01</code> (SMA50) → TP: <code>11161.21</code> (52w high)
+⚖️ R:R = 1:2.3
+💡 <i>Uptrend intact above both SMAs with long win streak momentum, pullback to SMA20 offers value; risk: price sits just 0.7% below 52w high so limited room before resistance.</i>
+
+🔴 <b>Russell 2000</b> -- Short
+📊 <code>2647.836</code> | RSI <code>37.8</code>
+📍 Entry: <code>2656.51</code> (SMA20) → Stop: <code>2691.21</code> (SMA50) → TP: <code>2576.71</code> (52w low)
+⚖️ R:R = 1:2.3
+💡 <i>Price rejected below both SMAs with the weakest RSI of all indices, bounce to SMA20 offers short entry toward 52w low; risk: tight 1.7% stop zone between SMAs may trigger on normal volatility.</i>
+
+💡 Cashback on every trade → <i><a href="https://fxcash.net/en/?id=homepage">fxcash</a></i>
