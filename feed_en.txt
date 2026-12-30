@@ -1,29 +1,3 @@
-===1797526840===forex_expanded
-⚠️ <b>Market Analysis - 17.12.2026</b>
-
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0716</code> | RSI <code>24.6</code>
-📍 Entry: <code>1.07007</code> → Stop: <code>1.06397</code> → TP: <code>1.08412</code>
-⚖️ R:R = 1:2.2
-💡 <i>Price sits at the 52-week low with RSI deeply oversold, so a bounce toward SMA20 is the play.</i>
-⚠️ RSI 24.6 and 52w minimum - reversal risk is elevated, trend is still bearish below both SMAs.
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.2776</code> | RSI <code>18.4</code>
-📍 Entry: <code>1.27588</code> → Stop: <code>1.26901</code> → TP: <code>1.29169</code>
-⚖️ R:R = 1:2.2
-💡 <i>Extreme RSI 18.4 at the 52-week low sets up a retracement toward SMA20 at 1.3001.</i>
-⚠️ Strong dollar momentum and ECB/BoE uncertainty can push price below the 52w floor before any bounce.
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.86870</code> | RSI <code>86.9</code>
-📍 Entry: <code>0.87029</code> → Stop: <code>0.87663</code> → TP: <code>0.85569</code>
-⚖️ R:R = 1:2.2
-💡 <i>RSI 86.9 at the 52-week high points to an exhausted rally with SMA20 as the downside magnet.</i>
-⚠️ Price is at the 52w maximum - a continued USD squeeze can trigger the stop before any reversal.
-
-⚠️ <b>Analysis, not signals.</b> Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797527166===crypto_expanded
 🟢 <b>AVAX</b> -- Long
 📊 <code>6.0060</code> | RSI <code>45.5</code>
@@ -870,3 +844,24 @@
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798650023===forex_expanded
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>162.428</code> | RSI <code>72.5</code>
+📍 Entry: <code>162.588</code> → Stop: <code>163.227</code> → TP: <code>161.118</code>
+⚖️ R:R = 1:2.2
+💡 <i>Reversal setup from the 52w high (163.98) with RSI overbought, aiming at SMA50.</i>
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2705</code> | RSI <code>22.8</code>
+📍 Entry: <code>1.26885</code> → Stop: <code>1.26223</code> → TP: <code>1.28406</code>
+⚖️ R:R = 1:2.2
+💡 <i>Deeply oversold at the 52w low (1.27), retracement entry targets SMA20 - but the downtrend is strong, so this is a counter-trend reversal attempt only.</i>
+
+🔴 <b>USD/CAD</b> -- Short
+📊 <code>1.4433</code> | RSI <code>66.5</code>
+📍 Entry: <code>1.44477</code> → Stop: <code>1.45065</code> → TP: <code>1.43124</code>
+⚖️ R:R = 1:2.2
+💡 <i>Price pressing the 52w max (1.45), a bounce entry targets SMA50 before any breakout continuation.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade</i> → <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
