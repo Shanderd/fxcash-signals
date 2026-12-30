@@ -1,18 +1,3 @@
-===1797426931===commodities
-⚠️ <b>Rohstoff-Update 16.12.2026</b> -- <i>Analyse, keine Signale</i>
-
-🔴 <b>Gold</b> -- Short
-📊 <code>3672.40</code> | RSI <code>62.0</code>
-📍 Entry: <code>3691.60</code> → Stop: <code>3730.00</code> → TP: <code>3425.20</code>
-⚖️ R:R = 1:<code>6.9</code>
-💡 <i>Kurs unter SMA20 und SMA50 mit Rücksetzer an den SMA20 als Entry, Katalysator sind sinkende Ölpreise und die Debatte um Zentralbank-Nettoverkäufe, Risiko ist eine Erholung über den SMA20 bei weiterhin neutralem RSI.</i>
-
-<b>Brent</b> -- kein Signal: RSI <code>19.2</code> überverkauft, nächstes Level (SMA20 <code>90.73</code>) liegt <code>8.4%</code> entfernt und damit deutlich über der 2%-Grenze -- <i>Warnung vor Umkehr nach oben, keine frischen Shorts</i>.
-
-<b>Silber</b> -- kein Signal: SMA20 <code>43.41</code> ist <code>2.5%</code> vom Kurs entfernt, damit Entry zu weit -- <i>Kurs unter SMA20 und SMA50 bleibt bärisch, aber kein sauberes Retracement-Setup.</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797512434===forex_expanded
 🟢 <b>GBP/USD</b> -- Long
 📊 <code>1.2768</code> | RSI <code>18.1</code>
@@ -865,3 +850,24 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 <i>Risikomanagement beachten - keine Anlageberatung.</i>
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798635631===forex_expanded
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2713</code> | RSI <code>23.1</code>
+📍 Entry: <code>1.26966</code> → Stop: <code>1.26309</code> → TP: <code>1.28477</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 23.1 am 52w-Tief 1.27 - extrem überverkauft, Kurs weit unter SMA20/SMA50 (Chance auf Rückkehr zur SMA50); Bruch unter 1.27 gefährdet das gesamte Setup.</i>
+
+🟢 <b>EUR/USD</b> -- Long
+📊 <code>1.0609</code> | RSI <code>28.8</code>
+📍 Entry: <code>1.05945</code> → Stop: <code>1.05364</code> → TP: <code>1.07281</code>
+⚖️ R:R = 1:2.2
+💡 <i>Überverkaufter Kurs direkt am 52w-Minimum 1.06 mit Fernziel SMA50; starker USD-DXY (RSI 72) bleibt Gegenwind für die Long-Seite.</i>
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>162.502</code> | RSI <code>73.9</code>
+📍 Entry: <code>162.662</code> → Stop: <code>163.301</code> → TP: <code>161.192</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 73.9 direkt am 52w-Maximum 163.98 - Warnung vor Umkehr, Ziel ist die SMA20; Ausbruch über 164.80 invalidiert die Short-Idee.</i>
+
+⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
