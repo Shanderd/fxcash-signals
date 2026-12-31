@@ -1,26 +1,3 @@
-===1797599151===crypto_expanded
-📊 <b>CRYPTO-UPDATE</b> -- 18.12.2026
-
-Markt breit schwach: 9 von 12 Coins unter beiden SMAs. Polkadot und Litecoin überkauft (RSI 71+).
-
-🟢 <b>Avalanche (AVAX)</b> -- Long
-📊 <code>5.858</code> | RSI <code>62.2</code>
-📍 Entry: <code>5.840</code> → Stop: <code>5.650</code> → TP: <code>6.900</code>
-⚖️ R:R = 1:5.6
-💡 <i>Einziger großer Coin klar über SMA20 mit Platz bis SMA50 -- Pullback an den SMA20 als Einstieg.</i>
-⚠️ Risiko: SMA50 bei 6.90 bleibt starkes dynamisches Hindernis im Abwärtstrend.
-
-🟢 <b>Tron (TRX)</b> -- Long
-📊 <code>0.2809</code> | RSI <code>65.7</code>
-📍 Entry: <code>0.2763</code> → Stop: <code>0.2680</code> → TP: <code>0.2972</code>
-⚖️ R:R = 1:2.5
-💡 <i>Stabil über SMA20 mit SMA50 als nächstes Ziel -- Retracement an den SMA20 abwarten.</i>
-⚠️ Risiko: RSI nähert sich Überkauft-Zone, Kurs noch unter SMA50 = Trendumkehr nicht bestätigt.
-
-<i>Keine Signale für BTC, ETH, SOL &amp; Co -- alle unter SMA20/SMA50, Retracement-Levels zu weit entfernt (&gt;3%).</i>
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797599433===stocks_expanded
 🟢 <b>S&amp;P 500</b> -- Long
 📊 <code>7196.60</code> | RSI <code>45.2</code>
@@ -895,3 +872,20 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798722955===commodities
+🔴 <b>Silver</b> -- Short
+📊 <code>42.25</code> | RSI <code>44.4</code>
+📍 Entry: <code>42.90</code> → Stop: <code>43.90</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:2.8
+💡 <i>Kurs unter SMA20/SMA50 mit Retracement an den SMA20 bei <code>42.90</code>, doch das kräftige Tagesplus von <code>+4.89%</code> und die Nähe zum 52-Wochen-Tief <code>40.05</code> erhöhen das Umkehrrisiko.</i>
+
+🔴 <b>Brent</b> -- Short
+📊 <code>89.08</code> | RSI <code>48.0</code>
+📍 Entry: <code>89.26</code> → Stop: <code>95.77</code> → TP: <code>59.45</code>
+⚖️ R:R = 1:4.6
+💡 <i>Doppelter Bruch unter SMA20/SMA50 mit Retracement an <code>89.26</code> und fallenden Ölpreisen laut Analysten als Katalysator, aber der breite Stop bis SMA50 <code>95.77</code> bei gleichzeitigem Tagesplus von <code>+2.36%</code> macht die Position riskant.</i>
+
+<i>Gold: kein Setup -- Entry am SMA20 <code>3684.14</code> wäre <code>3.3%</code> vom Kurs entfernt (Limit <code>2%</code>) und Long trotz Kurs unter SMA50 wäre ein gemischtes Signal.</i>
+
+⚠️ <i>Keine Anlageberatung. Stop-Loss konsequent beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
