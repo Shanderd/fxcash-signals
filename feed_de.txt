@@ -1,27 +1,3 @@
-===1797598823===forex_expanded
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>GBP/USD 1.2793</code> | RSI <code>23.0</code>
-📍 Entry: <code>1.27765</code> → Stop: <code>1.27105</code> → TP: <code>1.29283</code>
-⚖️ R:R = 1:2.2
-💡 <i>RSI massiv überverkauft direkt am 52-Week-Tief 1.27 -- Mean-Reversion-Einstieg auf den SMA1.27765</i>
-⚠️ Gegen den Abwärtstrend unter beiden SMAs -- nur mit engem Stop.
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>USD/CHF 0.86830</code> | RSI <code>80.2</code>
-📍 Entry: <code>0.86983</code> → Stop: <code>0.87596</code> → TP: <code>0.85573</code>
-⚖️ R:R = 1:2.2
-💡 <i>RSI extrem überkauft bei 80.2 am 52-Week-Hoch 0.87 -- Abpraller Richtung SMA20 erwartet.</i>
-⚠️ USD-Grundstärke durch BoJ-Hike und hawkish-Zentralbanken kann den Trend prolongieren.
-
-🔴 <b>USD/JPY</b> -- Short
-📊 <code>USD/JPY 161.499</code> | RSI <code>69.4</code>
-📍 Entry: <code>161.688</code> → Stop: <code>162.444</code> → TP: <code>159.948</code>
-⚖️ R:R = 1:2.2
-💡 <i>Kurs stößt an das 52-Week-Hoch 163.98 bei RSI knapp vor überkauft -- Retracement zum SMA20 wahrscheinlich.</i>
-⚠️ Yen pares gains nach BoJ-Hike -- Rallye kann weiterlaufen, Stop über dem 52w-Maximum.
-
-⚠️ <i>Keine Anlageberatung. Positionen absichern, Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797599151===crypto_expanded
 📊 <b>CRYPTO-UPDATE</b> -- 18.12.2026
 
@@ -898,3 +874,24 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 ⚠️ <i>Keine Anlageberatung. Risikomanagement beachten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
+===1798722625===crypto_expanded
+🟢 <b>Ethereum</b> -- Long
+📊 <code>1635.680</code> | RSI <code>70.0</code>
+📍 Entry: <code>1617.31</code> → Stop: <code>1470.38</code> → TP: <code>1955.25</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis über SMA20 und SMA50 mit SMA50 als dynamische Unterstützung im Aufwärtstrend. RSI bei 70.0 an der Warnschwelle -- Umkehrgefahr bei Fortsetzung.</i>
+
+🔴 <b>Polkadot</b> -- Short
+📊 <code>0.54850</code> | RSI <code>43.0</code>
+📍 Entry: <code>0.55522</code> → Stop: <code>0.58212</code> → TP: <code>0.49337</code>
+⚖️ R:R = 1:2.3
+💡 <i>Kurs unter SMA20 und SMA50 im Abwärtstrend Richtung 52w-Tief bei 0.46. Kein überverkaufter Bereich -- weiter Verkaufsdruck möglich.</i>
+
+🔴 <b>Avalanche</b> -- Short
+📊 <code>5.6990</code> | RSI <code>43.5</code>
+📍 Entry: <code>5.75732</code> → Stop: <code>5.99062</code> → TP: <code>5.22075</code>
+⚖️ R:R = 1:2.3
+💡 <i>Preis unter beiden SMAs mit SMA20 als Widerstand und Kurs nur 13% über dem 52w-Tief. RSI 43.5 zeigt anhaltenden Verkaufsdruck ohne Umkehrsignal.</i>
+
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
