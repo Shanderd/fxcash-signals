@@ -1,11 +1,3 @@
-===1797513353===commodities
-<b>Rohstoff-Update 17.12.2026</b> - 2 Setups, Brent übersprungen (SMA20 <code>4.15%</code> entfernt → über Entry-Limit)
-
-🟢 <b>Gold</b> - Long <i>(gemischtes Signal: Preis unter SMA50)</i>
-📊 <code>3711.40</code> | RSI <code>56.3</code>
-📍 Entry: <code>3688.40</code> → Stop: <code>3645.00</code> → TP: <code>3902.63</code>
-⚖️ R:R = 1:4.9
-💡 <i>Retracement an den SMA20 nach +2%-Erholung mit Katalysator Fed-Entscheidung, doch Preis bleibt unter SMA50 und Gold steht unter ökonomischem Druck.</i>
 ===1797598823===forex_expanded
 🟢 <b>GBP/USD</b> -- Long
 📊 <code>GBP/USD 1.2793</code> | RSI <code>23.0</code>
@@ -878,3 +870,31 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798722055===forex_expanded
+📊 <b>Übersicht 31.12.2026</b> -- Jahresend-Session, DXY bei 107.05 knapp unter 52w-Max (107.32), mehrere Paare an Extremen (RSI 18-25 bzw. 70+). Hier die 3 saubersten Retracement-Setups:
+
+🟢 <b>GBP/JPY</b> -- Long
+📊 <code>206.689</code> | RSI <code>24.9</code>
+📍 Entry: <code>206.422</code> → Stop: <code>205.139</code> → TP: <code>209.372</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI massiv überverkauft direkt am 52w-Tief 205.44, dort Rücksetzer auf SMA50 als Fernziel.</i>
+⚠️ Risiko: Bruch des 52w-Tiefs setzt die Abwärtsstruktur fort, GBP bleibt schwach nach Fed-Minutes.
+
+🔴 <b>USD/JPY</b> -- Short
+📊 <code>162.557</code> | RSI <code>70.4</code>
+📍 Entry: <code>162.704</code> → Stop: <code>163.294</code> → TP: <code>161.349</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI überkauft am 52w-Max 163.98 - Korrektur nach oben abwarten, Ziel SMA20.</i>
+⚠️ Risiko: Starker USD-Jahresabschluss (bestes Jahr seit 2015) kann Ausbruch über das Hoch bringen.
+
+🟢 <b>GBP/USD</b> -- Long
+📊 <code>1.2715</code> | RSI <code>18.3</code>
+📍 Entry: <code>1.26994</code> → Stop: <code>1.26371</code> → TP: <code>1.28428</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 18.3 an der 52w-Untergrenze 1.27 - Rücksetzer dort Richtung SMA20.</i>
+⚠️ Risiko: Dollar-Momentum nach Fed-Minutes kann das 52w-Tief direkt durchbrechen.
+
+<i>Kein Einstieg zum aktuellen Preis - alles Limit-Orders am Retracement. Positionierung klein halten, Jahresend-Liquidität dünn.</i>
+
+⚠️ <i>Keine Anlageberatung. Risikomanagement beachten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
