@@ -1,31 +1,3 @@
-===1797613839===stocks_expanded
-⚠️ <b>Market analysis 18.12.2026</b> - broad rebound (+1.5% S&amp;P), but most indices still below SMA50. 3 retracement setups:
-
-🟢 <b>GOOGL</b> -- Long
-📊 <code>281.35</code> | RSI <code>39.5</code>
-📍 Entry: <code>279.52</code> → Stop: <code>275.50</code> → TP: <code>297.47</code>
-⚖️ R:R = 1:4.5
-💡 <i>Price reclaimed SMA20 with RSI near 40, pullback into SMA20 offers a rebound trade toward the SMA50 ceiling.</i>
-⚠️ <i>Risk: rejection at SMA20 keeps the stock capped under the falling SMA50 (297.5).</i>
-
-🔴 <b>JPM</b> -- Short
-📊 <code>305.89</code> | RSI <code>35.1</code>
-📍 Entry: <code>311.13</code> → Stop: <code>317.50</code> → TP: <code>279.10</code>
-⚖️ R:R = 1:5.0
-💡 <i>Below both SMA20 and SMA50 with weak RSI, a bounce into SMA20 is a sell-the-retracement setup toward the 52w low zone.</i>
-⚠️ <i>Risk: banks rallying with the broad market could drive price straight through SMA20.</i>
-
-🟢 <b>GS</b> -- Long
-📊 <code>827.08</code> | RSI <code>49.0</code>
-📍 Entry: <code>810.83</code> → Stop: <code>798.00</code> → TP: <code>861.09</code>
-⚖️ R:R = 1:3.9
-💡 <i>Price holding above SMA20 while still below SMA50, a retest of SMA20 gives a pullback entry for the gap-fill toward SMA50.</i>
-⚠️ <i>Risk: failure below 800 opens the way to the 52w low area near 770.</i>
-
-<i>Note: Broadcom RSI 73.6 is overbought - avoid chasing longs there.</i>
-
-⚠️ Analysis, not signals. Manage your risk.
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797614125===commodities
 🔴 <b>XAU/USD</b> -- Short
 📊 <code>3665.60</code> | RSI <code>50.0</code>
@@ -858,3 +830,29 @@
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798737064===stocks_expanded
+📊 <b>Year-End Setups -- 31.12.2026</b> | Pullback entries only
+
+🟢 <b>CHEVRON</b> -- Long
+📊 <code>214.34</code> | RSI <code>54.7</code>
+📍 Entry: <code>213.58</code> → Stop: <code>206.75</code> → TP: <code>236.48</code>
+⚖️ R:R = 1:3.3
+💡 <i>Oil surged 7% on possible Iran strikes and price holds above SMA20/SMA50, so a dip to SMA50 keeps the uptrend intact.</i>
+⚠️ <i>Geopolitical headlines can reverse the oil bid as quickly as it appeared.</i>
+
+🔴 <b>GOOGLE</b> -- Short
+📊 <code>278.92</code> | RSI <code>56.3</code>
+📍 Entry: <code>281.47</code> → Stop: <code>287.87</code> → TP: <code>259.00</code>
+⚖️ R:R = 1:3.5
+💡 <i>Price sits below both SMAs in a weak tech tape, so a bounce into SMA20 offers a short toward the 52w low at 259.00.</i>
+⚠️ <i>Wall Street still projects index highs in 2027 on AI growth, so a sector-wide squeeze is a live risk.</i>
+
+🟢 <b>META</b> -- Long
+📊 <code>695.34</code> | RSI <code>62.0</code>
+📍 Entry: <code>686.83</code> → Stop: <code>649.02</code> → TP: <code>779.82</code>
+⚖️ R:R = 1:2.5
+💡 <i>Meta holds above SMA20 and SMA50 while the broad market falls, making a retest of SMA20 the clean trend entry.</i>
+⚠️ <i>Stop is wide to SMA50, so size the position small.</i>
+
+⚠️ <i>Analysis, not signals. Manage your risk.</i>
+💡 <i>Cashback on every trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
