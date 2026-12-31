@@ -1,27 +1,3 @@
-===1797613219===forex_expanded
-🟢 <b>EUR/USD</b> -- Long
-📊 <code>1.0695</code> | RSI <code>27.6</code>
-📍 Entry: <code>1.06795</code> → Stop: <code>1.06177</code> → TP: <code>1.08218</code> (SMA20)
-⚖️ R:R = 1:2.2
-💡 <i>RSI oversold at 52-week low zone with price below both SMAs, waiting for a dip into 1.0650 to buy the exhaustion.</i>
-⚠️ <i>Risk: deep oversold can persist in a strong downtrend - confirmation needed before entry fills.</i>
-
-🔴 <b>USD/CHF</b> -- Short
-📊 <code>0.86830</code> | RSI <code>80.2</code>
-📍 Entry: <code>0.86987</code> → Stop: <code>0.87614</code> → TP: <code>0.85545</code> (SMA20)
-⚖️ R:R = 1:2.2
-💡 <i>Price pinned at 52-week max 0.87 with RSI deeply overbought, selling the bounce into 0.8710.</i>
-⚠️ <i>Risk: extreme RSI signals an extended trend - a stop above the 52w high is mandatory.</i>
-
-🟢 <b>GBP/USD</b> -- Long
-📊 <code>1.2786</code> | RSI <code>22.0</code>
-📍 Entry: <code>1.27693</code> → Stop: <code>1.27026</code> → TP: <code>1.29227</code> (SMA20)
-⚖️ R:R = 1:2.2
-💡 <i>Most oversold pair of the set at the 52-week low 1.27, limit-buy on a push to 1.2730 toward SMA20.</i>
-⚠️ <i>Risk: BoE/ECB decisions today can whip price through the stop in seconds.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 <i>Cashback on every trade</i> → <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
 ===1797613608===crypto_expanded
 🟢 <b>ETH/USDT</b> -- Long
 📊 <code>1502.02</code> | RSI <code>57.1</code>
@@ -854,6 +830,28 @@
 💡 <i>Retest of 52-week support near <code>40.05</code> hints at a double-bottom with RSI near oversold, while easing Fed expectations could fuel a relief bounce, but a clean break below <code>40.05</code> confirms continuation - mixed signal as price remains below SMA50.</i>
 
 <i>Brent: no valid setup - nearest entry level SMA20 <code>89.47</code> is over 5% from price.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798736437===forex_expanded
+🔴 <b>USD/CHF</b> - skipped (no resistance above price)
+🟢 <b>GBP/JPY</b> - Long
+📊 <code>206.624</code> | RSI <code>24.7</code>
+📍 Entry: <code>206.357</code> → Stop: <code>205.074</code> → TP: <code>209.307</code>
+⚖️ R:R = 1:2.2
+💡 <i>RSI 24.7 at the 52w low 205.44 offers a retracement long toward SMA50 209.34; risk is a breakdown below the yearly low.</i>
+
+🟢 <b>EUR/JPY</b> - Long
+📊 <code>171.916</code> | RSI <code>26.6</code>
+📍 Entry: <code>171.710</code> → Stop: <code>170.887</code> → TP: <code>173.604</code>
+⚖️ R:R = 1:2.2
+💡 <i>Price sits on the 52w low 171.50 with RSI 26.6, targeting SMA50 174.93; risk is sustained yen strength pushing below 171.00.</i>
+
+🟢 <b>EUR/GBP</b> - Long
+📊 <code>0.83190</code> | RSI <code>29.6</code>
+📍 Entry: <code>0.83124</code> → Stop: <code>0.82859</code> → TP: <code>0.83732</code>
+⚖️ R:R = 1:2.3
+💡 <i>Pair presses the 52w floor 0.83 with RSI 29.6, eyeing SMA50 0.8355; risk is a new yearly low on continued EUR weakness.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
