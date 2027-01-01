@@ -1,27 +1,3 @@
-===1797685524===crypto_expanded
-🔴 <b>Bitcoin (BTC/USDT)</b> -- Short
-📊 <code>47216.67</code> | RSI <code>61.2</code>
-📍 Entry: <code>48565.00</code> → Stop: <code>50500.00</code> → TP: <code>40864.00</code>
-⚖️ R:R = 1:4
-💡 <i>Kurs unter SMA20 und SMA50, Retracement an SMA20 als Widerstand.</i>
-⚠️ Risiko: Krypto extrem volatil, Position klein halten.
-
-🔴 <b>Litecoin (LTC/USDT)</b> -- Short
-📊 <code>43.186</code> | RSI <code>92.3</code>
-📍 Entry: <code>43.93</code> → Stop: <code>46.50</code> → TP: <code>38.79</code>
-⚖️ R:R = 1:2
-💡 <i>RSI 92.3 zeigt extreme Überkauft, Kurs unter SMA50 - Abpraller an SMA50 nach unten erwartet.</i>
-⚠️ Risiko: Extremer RSI kann lange anhalten, Stop nie unterschätzen.
-
-🔴 <b>XRP/USDT</b> -- Short
-📊 <code>0.7971</code> | RSI <code>62.2</code>
-📍 Entry: <code>0.7982</code> → Stop: <code>0.8400</code> → TP: <code>0.6800</code>
-⚖️ R:R = 1:2.8
-💡 <i>Kurs knapp unter SMA20 und deutlich unter SMA50, Retracement an SMA20 als Einstieg.</i>
-⚠️ Risiko: Nachrichten zu XRP können Kurs kurzfristig stark bewegen.
-
-⚠️ Analyse, keine Signale. Risikomanagement beachten.
-💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797771948===crypto_expanded
 🔴 <b>BTC/USDT</b> -- Short
 📊 <code>46531.74</code> | RSI <code>50.4</code>
@@ -889,3 +865,22 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 ⚠️ Analyse, keine Signale. Risikomanagement beachten.
 💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798809341===commodities
+<b>Rohstoff-Update 01.01.2027</b> - 2 Setups, Gold ohne gültiges Entry-Level.
+
+🟢 <b>Brent</b> - Long (gemischtes Signal)
+📊 <code>90.26</code> | RSI <code>50.3</code>
+📍 Entry: <code>89.33</code> → Stop: <code>87.80</code> → TP: <code>95.79</code>
+⚖️ R:R = 1:4.2
+💡 <i>Zurücksetzen an den SMA20 als Retracement-Long mit Kurs noch unter SMA50 und Öl-Preisrückgang-Schlagzeilen als Gegenwind, während UBS die Edelmetall-Rally stützt - Stop unter dem SMA20, da ein Bruch darunter das Setup entkräftet.</i>
+
+🔴 <b>Silber</b> - Short
+📊 <code>42.54</code> | RSI <code>45.1</code>
+📍 Entry: <code>42.91</code> → Stop: <code>43.80</code> → TP: <code>40.05</code>
+⚖️ R:R = 1:3.2
+💡 <i>Short-Retracement an den SMA20 im Abwärtstrend unter SMA20/SMA50 als Muster, doch UBS-Ziel <code>90</code> für Silber und der Sprung von <code>+5.63%</code> heute sind das Hauptrisiko für diese Short-Wette.</i>
+
+<b>Gold</b>: Kein Signal - SMA20 <code>3685.63</code> liegt <code>2.7%</code> über dem Kurs und verstößt gegen die 2%-Entry-Regel, trotz RSI <code>38.4</code> und der UBS-Prognose auf <code>5000</code> zum Jahresende.
+
+⚠️ <i>Analyse, keine Anlageberatung. Positionsgrößen strikt am Risikomanagement ausrichten.</i>
+💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
