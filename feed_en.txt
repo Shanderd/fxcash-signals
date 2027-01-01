@@ -1,29 +1,3 @@
-===1797699944===crypto_expanded
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-
-🔴 <b>BTC/USDT</b> -- Short
-📊 <code>47160</code> | RSI <code>61.1</code>
-📍 Entry: <code>48562</code> → Stop: <code>50200</code> → TP: <code>40864</code>
-⚖️ R:R = 1:4.7
-💡 <i>Price is below SMA20 and SMA50, so a bounce into the falling SMA20 near 48562 offers a re-short opportunity.</i>
-⚠️ <i>Risk: +3.19% rebound may extend, entry sits only 2.9% above price.</i>
-
-🔴 <b>SOL/USDT</b> -- Short
-📊 <code>60.17</code> | RSI <code>57.3</code>
-📍 Entry: <code>60.46</code> → Stop: <code>63.00</code> → TP: <code>53.00</code>
-⚖️ R:R = 1:2.9
-💡 <i>Price is capped under SMA20 and SMA50, so a small push back to SMA20 at 60.46 is a sell zone.</i>
-⚠️ <i>Risk: daily bounce of +4.29% can pierce SMA20 before the downtrend resumes.</i>
-
-🟢 <b>DOGE/USDT</b> -- Long
-📊 <code>0.0502</code> | RSI <code>64.7</code>
-📍 Entry: <code>0.0493</code> → Stop: <code>0.0468</code> → TP: <code>0.0579</code>
-⚖️ R:R = 1:3.4
-💡 <i>Price reclaimed SMA20 and eyes SMA50 at 0.0579, so a pullback to 0.0493 is a buy-the-dip level.</i>
-⚠️ <i>Risk: overall structure is still below SMA50 and the 52w high at 0.16 marks the broader downtrend.</i>
-
-⚠️ <i>Analysis, not signals. Manage your risk.</i>
-💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
 ===1797786318===crypto_expanded
 🔴 <b>BTC/USDT</b> -- Short
 📊 <code>46774.07</code> | RSI <code>51.2</code>
@@ -851,6 +825,30 @@
 📍 Entry: <code>42.91</code> → Stop: <code>44.00</code> → TP: <code>40.05</code>
 ⚖️ R:R = 1:2.6
 💡 <i>Price retesting SMA20 from below after a sharp 5.76% bounce within a downtrend, though gold-to-silver ratio accumulation news could extend the rebound.</i>
+
+⚠️ Analysis, not signals. Manage your risk.
+💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
+===1798822848===forex_expanded
+🟡 <b>GBP/JPY</b> -- Short
+📊 <code>206.30</code> | RSI <code>30.7</code>
+📍 Entry: <code>207.60</code> (SMA20) → Stop: <code>208.40</code> → TP: <code>205.44</code> (52w min)
+⚖️ R:R = 1:2.7
+💡 <i>Price holds below both SMAs in a persistent downtrend, so a pullback into SMA20 offers a short entry toward the yearly low.</i>
+⚠️ <i>RSI 30.7 is oversold and the pair sits near 52w min, so downside may be limited and bounce risk is elevated.</i>
+
+🟡 <b>EUR/JPY</b> -- Short
+📊 <code>171.79</code> | RSI <code>33.0</code>
+📍 Entry: <code>173.47</code> (SMA20) → Stop: <code>174.30</code> → TP: <code>171.54</code> (52w min)
+⚖️ R:R = 1:2.3
+💡 <i>Trading under SMA20 and SMA50 with the yearly low just below, a bounce to 173.47 gives a favorable short re-entry.</i>
+⚠️ <i>RSI 33.0 approaches oversold and price is already at the 52w low zone, so the target leaves little room before reversal.</i>
+
+🟢 <b>USD/JPY</b> -- Long
+📊 <code>162.550</code> | RSI <code>64.7</code>
+📍 Entry: <code>162.405</code> (SMA20) → Stop: <code>161.823</code> → TP: <code>163.742</code> (52w max)
+⚖️ R:R = 1:2.2
+💡 <i>Price is above SMA20 and SMA50 in an uptrend, so a dip to 161.65 is a continuation long toward the yearly high.</i>
+⚠️ <i>Pair trades at the 52w max with RSI 64.7, so a reversal warning is active near the target.</i>
 
 ⚠️ Analysis, not signals. Manage your risk.
 💡 Cashback on every trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
