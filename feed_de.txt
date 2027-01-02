@@ -1,27 +1,3 @@
-===1797771948===crypto_expanded
-🔴 <b>BTC/USDT</b> -- Short
-📊 <code>46531.74</code> | RSI <code>50.4</code>
-📍 Entry: <code>47906.28</code> → Stop: <code>49200.00</code> → TP: <code>40863.93</code>
-⚖️ R:R = 1:5.9
-💡 <i>Kurs unter SMA20 und SMA50 - Rücklauf an SMA20 als Widerstand für Fortsetzung Richtung 52w-Tief.</i>
-⚠️ Risiko: Abstand zum Entry ~2.95%, Stop liegt über SMA20 - bei Bruch über 49200 ist die Short-These invalidiert.
-
-🔴 <b>XRP/USDT</b> -- Short
-📊 <code>0.7852</code> | RSI <code>53.4</code>
-📍 Entry: <code>0.7902</code> → Stop: <code>0.8150</code> → TP: <code>0.6800</code>
-⚖️ R:R = 1:4.4
-💡 <i>Preis knapp unter SMA20 und deutlich unter SMA50 - Retracement an SMA20 als Einstieg für Abwärtsbewegung zum 52w-Tief 0.68.</i>
-⚠️ Risiko: Stop nur 3.1% über Entry, enge Handelsspanne - Volatilitätsspitze kann Stop auslösen.
-
-🟢 <b>SOL/USDT</b> -- Long
-📊 <code>60.09</code> | RSI <code>47.2</code>
-📍 Entry: <code>59.84</code> → Stop: <code>57.80</code> → TP: <code>71.08</code>
-⚖️ R:R = 1:5.5
-💡 <i>SMA20 hält als kurzfristige Unterstützung, Ziel ist der Rücklauf an SMA50 bei 71.08.</i>
-⚠️ Risiko: Übergeordneter Trend bleibt abwärts (unter SMA50) - bei Verlust der 59.84 fällt der Kurs Richtung 52w-Tief 53.00.
-
-⚠️ <i>Analyse, keine Signale. Risikomanagement beachten.</i>
-💡 <i>Cashback bei jedem Trade →</i> <a href="https://fxcash.net/en/?id=homepage">fxcash.net</a>
 ===1797858033===forex_expanded
 ⚠️ <b>Technische Analyse - keine Signale</b>
 
@@ -884,3 +860,25 @@ Alle drei Instrumente erfüllen die Retracement-Regel (Entry max. <code>2%</code
 
 ⚠️ <i>Analyse, keine Anlageberatung. Positionsgrößen strikt am Risikomanagement ausrichten.</i>
 💡 <i>Cashback bei jedem Trade →</i> <code><a href="https://fxcash.net/en/?id=homepage">fxcash</a></code>
+===1798895253===crypto_expanded
+⚠️ Analyse, keine Signale. Risikomanagement beachten.
+
+🟢 <b>Ethereum</b> -- Long
+📊 <code>1526.590</code> | RSI <code>45.5</code>
+📍 Entry: <code>1509.27</code> → Stop: <code>1370.70</code> → TP: <code>1827.98</code>
+⚖️ R:R = 1:2.3
+💡 <i>ETH hält über dem SMA20 mit Kursziel am SMA50 bei 1577.87 als Fernziel. Risiko: Iran-Konflikt könnte den gesamten Kryptomarkt belasten und ETH unter den SMA20 drücken.</i>
+
+🔴 <b>Bitcoin</b> -- Short
+📊 <code>46981.620</code> | RSI <code>49.8</code>
+📍 Entry: <code>47510.58</code> → Stop: <code>51742.26</code> → TP: <code>37777.72</code>
+⚖️ R:R = 1:2.3
+💡 <i>BTC unter beiden SMAs im geopolitischen Risk-Off-Umfeld, Ziel ist das 52w-Tief bei 40864. Risiko: RSI neutral bei 49.8 - ein Schließtag über dem SMA20 würde das Setup invalidieren.</i>
+
+🔴 <b>Solana</b> -- Short
+📊 <code>57.4800</code> | RSI <code>40.5</code>
+📍 Entry: <code>58.1240</code> → Stop: <code>64.5650</code> → TP: <code>43.3100</code>
+⚖️ R:R = 1:2.2
+💡 <i>SOL im Abwärtstrend unter SMA20 und SMA50, Retracement an den SMA20 als Widerstand, Ziel ist das 52w-Tief bei 53.00. Risiko: RSI bei 40.5 zeigt keine extreme Überverkauft-Situation, Erholung jederzeit möglich.</i>
+
+💡 Cashback bei jedem Trade → <a href="https://fxcash.net/en/?id=homepage">fxcash</a>
